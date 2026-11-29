@@ -62,9 +62,9 @@ When I sat down, the Leel felt even softer than our bed. I got curious and looke
 
 I worried ivory would show dirt. In the showroom, the salesperson drew a line on the vegan leather with a pen, then wiped it off right in front of us. Once I saw the ink come off, I felt comfortable choosing ivory.
 
-After ordering the vegan upholstery, I looked up the Leel’s material options. Monocus lists **silicone leather**, which typically gets its leather texture from a silicone layer over a fabric backing. I couldn’t find the backing material or the exact composition of the Leel upholstery in the product details. [Leel upholstery options](https://cdn.imweb.me/upload/S20260422b16fe4780fd0b/2b21caa6b5111.png) · [How silicone leather can be made](https://www.sileather.com/what-is-silicone-fabric)
+The salesperson said the Loyce uses the same new vegan leather and that it holds up well to scratches from cats and dogs. The Leel also came in genuine leather. We ordered the vegan leather we’d seen in the showroom, which the salesperson described as OEKO-TEX Class 2. Genuine leather is often seen as the premium choice here in Korea. The salesperson told us a good vegan leather can be much easier to look after over time.
 
-The showroom mentioned OEKO-TEX Class 2. I couldn't find a certificate number in the product details. **STANDARD 100 Product Class 2** sets limits for harmful substances in items that touch the skin directly, such as bed linen. OEKO-TEX's separate **MADE IN GREEN** label also checks environmental practices in production and supply chain traceability. [STANDARD 100](https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100) · [MADE IN GREEN](https://www.oeko-tex.com/en/our-standards/oeko-tex-made-in-green/)
+**OEKO-TEX STANDARD 100 Product Class 2** sets limits for harmful substances in products that touch the skin directly, such as bed linen.
 
 I love animals, and it felt good to choose upholstery made without animal hide for a sofa we use every day.
 
