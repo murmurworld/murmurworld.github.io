@@ -109,11 +109,15 @@ Amounts are estimates calculated from disclosed mix percentages and can differ t
 | Share repurchases | 0.029 | 0.4 |
 | Cash dividends | 0.153 | 0.168 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Devices, storage and networks
 
 Apple sells finished devices, Seagate sells drives for persistent storage and Cisco supplies equipment that moves data between machines. These are different points of demand, not a claim of a three-company contract.
 
-Companies in this group · [Apple](/en/blog/companies/technology/apple/) · [Cisco](/en/blog/companies/technology/cisco/)
+**Related company guides**
+
+[Apple](/en/blog/companies/technology/apple/) · [Cisco](/en/blog/companies/technology/cisco/)
 
 ## Where to look in the filing
 

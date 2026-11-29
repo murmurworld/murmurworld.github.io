@@ -113,15 +113,25 @@ The installed base includes about 50,000 commercial engines and 30,000 military 
 | Share repurchases | 5.554 | 6.506 |
 | Cash dividends | 1.071 | 1.362 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Aerospace equipment and space services
 
 Engine and aircraft system suppliers serve airframers and airlines. SpaceX sells launch services and access to its satellite communications network.
 
-Companies in this group · [RTX](/en/blog/companies/industry-energy-materials/rtx/) · [SpaceX](/en/blog/companies/industry-energy-materials/spacex/)
+**Related company guides**
 
-Buyer Boeing and Airbus · Supplier Commercial Engines & Services at [GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/). GE names Boeing and Airbus among the airframers and airlines that buy equipment or services from its commercial segment. [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
+[RTX](/en/blog/companies/industry-energy-materials/rtx/) · [SpaceX](/en/blog/companies/industry-energy-materials/spacex/)
 
-A320neo-family engines · CFM’s LEAP-1A ([GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/) and Safran) and the GTF from Pratt & Whitney ([RTX](/en/blog/companies/industry-energy-materials/rtx/)).. [Airbus · A320neo](https://mediaassets.airbus.com/pm_38_914_914157-tlwvtuuhjj.pdf?fileName=airbus-a320-family-facts-and-figures-june-2026.pdf) · [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
+### Trading relationships in filings
+
+**Buyer** Boeing and Airbus · **Supplier** Commercial Engines & Services at [GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/). GE names Boeing and Airbus among the airframers and airlines that buy equipment or services from its commercial segment. [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
+
+### Products and services to compare
+
+**A320neo-family engines**
+
+CFM’s LEAP-1A ([GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/) and Safran) and the GTF from Pratt & Whitney ([RTX](/en/blog/companies/industry-energy-materials/rtx/)). [Airbus · A320neo](https://mediaassets.airbus.com/pm_38_914_914157-tlwvtuuhjj.pdf?fileName=airbus-a320-family-facts-and-figures-june-2026.pdf) · [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
 
 ## Where to look in the filing
 

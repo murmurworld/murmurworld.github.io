@@ -89,11 +89,15 @@ In the first half of 2026, government customers generated 52% of revenue and com
 | Purchases of property, plant and equipment | 0.021 | 0.03 |
 | Share repurchases | 0.056 | — |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Subscriptions, data and security
 
 An organization might subscribe to endpoint protection, secure a network or bring records from separate operating systems into one application.
 
-Companies in this group · [CrowdStrike](/en/blog/companies/technology/crowdstrike/) · [Palo Alto Networks](/en/blog/companies/technology/palo-alto-networks/)
+**Related company guides**
+
+[CrowdStrike](/en/blog/companies/technology/crowdstrike/) · [Palo Alto Networks](/en/blog/companies/technology/palo-alto-networks/)
 
 ## Where to look in the filing
 

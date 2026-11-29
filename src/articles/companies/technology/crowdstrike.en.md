@@ -98,15 +98,25 @@ No channel partner or direct customer reached 10% of revenue during either the t
 | Purchases of property, plant and equipment | 0.116 | 0.222 |
 | Share repurchases | 0 | 0.176 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Subscriptions, data and security
 
 An organization might subscribe to endpoint protection, secure a network or bring records from separate operating systems into one application.
 
-Companies in this group · [Palo Alto Networks](/en/blog/companies/technology/palo-alto-networks/) · [Palantir](/en/blog/companies/technology/palantir/)
+**Related company guides**
 
-Buyer [CrowdStrike](/en/blog/companies/technology/crowdstrike/) · Supplier [Amazon](/en/blog/companies/technology/amazon/) · AWS. Third-party hosting for the Falcon platform, alongside infrastructure in colocation facilities. [CrowdStrike 2026-07 10-Q](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000031/crwd-20260731.htm)
+[Palo Alto Networks](/en/blog/companies/technology/palo-alto-networks/) · [Palantir](/en/blog/companies/technology/palantir/)
 
-Security and compliance platforms · Qualys names both [CrowdStrike](/en/blog/companies/technology/crowdstrike/) and [Palo Alto Networks](/en/blog/companies/technology/palo-alto-networks/) among competitors. Their endpoint and network security products do not overlap in every use case.. [Qualys 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm)
+### Trading relationships in filings
+
+**Buyer** [CrowdStrike](/en/blog/companies/technology/crowdstrike/) · **Supplier** [Amazon](/en/blog/companies/technology/amazon/) · AWS. Third-party hosting for the Falcon platform, alongside infrastructure in colocation facilities. [CrowdStrike 2026-07 10-Q](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000031/crwd-20260731.htm)
+
+### Products and services to compare
+
+**Security and compliance platforms**
+
+Qualys names both [CrowdStrike](/en/blog/companies/technology/crowdstrike/) and [Palo Alto Networks](/en/blog/companies/technology/palo-alto-networks/) among competitors. Their endpoint and network security products do not overlap in every use case. [Qualys 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm)
 
 ## Where to look in the filing
 

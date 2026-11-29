@@ -93,13 +93,15 @@ study:
 | 자사주 매입(현금) | 1.074 | 0.233 |
 | 배당금 지급(현금) | 3.709 | 3.884 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-메모리·위탁 생산·자기 공장의 세 갈래를 본다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [TSMC](/blog/companies/semiconductors/tsmc/) · [삼성전자](/blog/companies/semiconductors/samsung-electronics/) · [SK하이닉스](/blog/companies/semiconductors/sk-hynix/) · [마이크론](/blog/companies/semiconductors/micron/) · [샌디스크](/blog/companies/semiconductors/sandisk/) · [인텔](/blog/companies/semiconductors/intel/) · [아날로그디바이스](/blog/companies/semiconductors/analog-devices/)
+### 아날로그·전력 칩
+TI와 [아날로그디바이스](/blog/companies/semiconductors/analog-devices/) 모두 온도나 압력 같은 센서 신호를 읽고, 기기 안의 전압을 조절하는 칩을 판다. 자동차와 공장 장비에 들어가는 제품을 보면 두 회사가 겹치는 부분이 드러난다. · [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
-아날로그 · TI·ADI. [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
+### 자체 생산과 위탁 생산
+TI는 칩을 대부분 자체 공장에서 만든다. ADI도 자체 공장을 운영하고, 필요한 웨이퍼의 절반 넘게는 외부 파운드리에서 조달한다. · [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
 ## 공시에서 볼 곳
 

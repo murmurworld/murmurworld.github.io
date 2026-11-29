@@ -101,13 +101,21 @@ Two distributors each accounted for at least 10% of FY2026 revenue and together 
 | Cash from operations | 1.771 | 1.929 |
 | Capital expenditure | 0.084 | 0.087 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Subscriptions, data and security
 
 An organization might subscribe to endpoint protection, secure a network or bring records from separate operating systems into one application.
 
-Companies in this group · [CrowdStrike](/en/blog/companies/technology/crowdstrike/) · [Palantir](/en/blog/companies/technology/palantir/)
+**Related company guides**
 
-Security and compliance platforms · Qualys names both [CrowdStrike](/en/blog/companies/technology/crowdstrike/) and [Palo Alto Networks](/en/blog/companies/technology/palo-alto-networks/) among competitors. Their endpoint and network security products do not overlap in every use case.. [Qualys 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm)
+[CrowdStrike](/en/blog/companies/technology/crowdstrike/) · [Palantir](/en/blog/companies/technology/palantir/)
+
+### Products and services to compare
+
+**Security and compliance platforms**
+
+Qualys names both [CrowdStrike](/en/blog/companies/technology/crowdstrike/) and [Palo Alto Networks](/en/blog/companies/technology/palo-alto-networks/) among competitors. Their endpoint and network security products do not overlap in every use case. [Qualys 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm)
 
 ## Where to look in the filing
 

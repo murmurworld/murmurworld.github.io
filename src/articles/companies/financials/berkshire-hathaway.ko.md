@@ -117,11 +117,15 @@ study:
 | 설비투자(유형자산 취득) | 14.725 | 16.137 |
 | 자사주 매입(현금) | — | 13.757 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 보험·자산운용·수탁
 
 보험료를 받고 손해를 보상하는 일, 고객 돈을 투자하는 일, 펀드의 현금과 증권을 관리하는 일은 수입의 성격이 다르다.
 
-같은 역할의 기업 · [블랙록](/blog/companies/financials/blackrock/) · [스테이트스트리트](/blog/companies/financials/state-street/)
+**함께 읽기**
+
+[블랙록](/blog/companies/financials/blackrock/) · [스테이트스트리트](/blog/companies/financials/state-street/)
 
 ## 공시에서 볼 곳
 

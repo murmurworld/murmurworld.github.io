@@ -79,11 +79,15 @@ Includes intersegment amounts eliminated in consolidation. [Original segment dis
 | Share repurchases | 0 | 2.992 | 3.5 | 9 |
 | Cash dividends | 0 | 1.366 | 1.803 | 2.634 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Content and streaming
 
 Netflix and Disney sell subscriptions and advertising on ad-supported services. Disney also earns revenue from businesses such as theme parks.
 
-Companies in this group · [Netflix](/en/blog/companies/consumer-telecom/netflix/)
+**Related company guides**
+
+[Netflix](/en/blog/companies/consumer-telecom/netflix/)
 
 ## Where to look in the filing
 

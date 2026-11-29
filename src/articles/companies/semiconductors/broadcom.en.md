@@ -113,13 +113,15 @@ One semiconductor distributor represented 32% of consolidated net revenue in FY2
 | Share repurchases | 2.45 | 8.45 |
 | Cash dividends | 8.345 | 9.281 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-NVIDIA, AMD and Qualcomm outsource wafer production. Broadcom relies principally on external foundries but also operates some manufacturing facilities.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [NVIDIA](/en/blog/companies/semiconductors/nvidia/) · [AMD](/en/blog/companies/semiconductors/amd/) · [Qualcomm](/en/blog/companies/semiconductors/qualcomm/)
+### AI processors and networking
+Broadcom helps cloud operators design custom AI chips and sells networking chips that move data between servers and switches. [NVIDIA](/en/blog/companies/semiconductors/nvidia/) also sells accelerators and networking products for AI data centers. Custom designs for specific customers and accelerator products sold across customers are different ways to serve that market. · [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm) · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
-Buyer Broadcom · Supplier TSMC. About 95% of wafers produced by its contract manufacturers in FY2025 came from TSMC. [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)
+### Who makes the chips
+Broadcom operates some manufacturing facilities and contracts out wafer fabrication for many chips. In FY2025, about 95% of its outsourced wafers came from [TSMC](/en/blog/companies/semiconductors/tsmc/). · [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)
 
 ## Where to look in the filing
 

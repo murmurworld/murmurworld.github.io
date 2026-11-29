@@ -118,27 +118,19 @@ GPU 옆에 붙은 HBM으로 신호가 어떻게 건너갈까? TSMC의 CoWoS-S는
 | 영업이익 | 1,371.189 | 2,302.014 |
 | 순이익(지배주주) | 1,212.139 | 2,042.106 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-메모리·위탁 생산·자기 공장의 세 갈래를 본다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [삼성전자](/blog/companies/semiconductors/samsung-electronics/) · [SK하이닉스](/blog/companies/semiconductors/sk-hynix/) · [마이크론](/blog/companies/semiconductors/micron/) · [샌디스크](/blog/companies/semiconductors/sandisk/) · [인텔](/blog/companies/semiconductors/intel/) · [텍사스 인스트루먼트](/blog/companies/semiconductors/texas-instruments/) · [아날로그디바이스](/blog/companies/semiconductors/analog-devices/)
+### 칩 위탁 생산(파운드리)
+TSMC는 다른 회사가 설계한 칩을 공장에서 생산하는 데 집중한다. [삼성전자](/blog/companies/semiconductors/samsung-electronics/)와 [인텔](/blog/companies/semiconductors/intel/)도 외부 고객에게 위탁 생산을 제공한다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-구매자 엔비디아 · 공급자 TSMC·삼성전자. 웨이퍼 위탁 생산 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### 칩 생산을 맡기는 곳
+- [엔비디아](/blog/companies/semiconductors/nvidia/)와 [AMD](/blog/companies/semiconductors/amd/)는 연산 칩을 설계하고, [퀄컴](/blog/companies/semiconductors/qualcomm/)은 모바일용 반도체를 설계한다. 세 회사는 TSMC를 웨이퍼 생산 업체로 공시에 적었다. AMD는 글로벌파운드리·UMC·삼성전자에도 일부 생산을 맡긴다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
+- [브로드컴](/blog/companies/semiconductors/broadcom/)은 2025 회계연도에 외부에 맡긴 웨이퍼 생산의 약 95%를 TSMC에 맡겼다. [아날로그디바이스](/blog/companies/semiconductors/analog-devices/)는 필요한 웨이퍼의 절반 넘게를 TSMC를 포함한 외부 파운드리에서 조달한다. · [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
-구매자 AMD · 공급자 TSMC 등. 웨이퍼 [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
-
-구매자 브로드컴 · 공급자 TSMC. 웨이퍼 [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)
-
-구매자 퀄컴 · 공급자 TSMC 등. 생산 [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
-
-구매자 ADI · 공급자 TSMC 등. 웨이퍼 [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
-
-구매자 메모리 업체와 TSMC · 공급자 램리서치. 제조 장비 [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
-
-구매자 TSMC · 공급자 KLA. 검사 계측 장비 [KLA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
-
-파운드리 · TSMC·삼성전자·인텔. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
+### 공장에 장비를 파는 곳
+[램리서치](/blog/companies/semiconductors/lam-research/)는 막을 쌓거나 깎는 장비를, [KLA](/blog/companies/semiconductors/kla/)는 결함을 찾고 치수를 재는 장비를 판다. 두 회사 모두 TSMC를 공시에 고객으로 적었고, KLA 매출에서 TSMC 몫은 10%를 넘었다. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm) · [KLA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
 
 ## 공시에서 볼 곳
 

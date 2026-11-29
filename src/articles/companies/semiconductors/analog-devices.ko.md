@@ -101,15 +101,15 @@ study:
 | 자사주 매입(현금) | 2.964 | 0.616 | 2.165 | 3.324 |
 | 배당금 지급(현금) | 1.679 | 1.795 | 1.924 | 2.088 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-메모리·위탁 생산·자기 공장의 세 갈래를 본다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [TSMC](/blog/companies/semiconductors/tsmc/) · [삼성전자](/blog/companies/semiconductors/samsung-electronics/) · [SK하이닉스](/blog/companies/semiconductors/sk-hynix/) · [마이크론](/blog/companies/semiconductors/micron/) · [샌디스크](/blog/companies/semiconductors/sandisk/) · [인텔](/blog/companies/semiconductors/intel/) · [텍사스 인스트루먼트](/blog/companies/semiconductors/texas-instruments/)
+### 아날로그·전력 칩
+센서 신호를 읽거나 기기 안의 전압을 조절하는 칩은 [텍사스 인스트루먼트](/blog/companies/semiconductors/texas-instruments/)도 판다. 두 회사의 제품은 공장 장비와 자동차처럼 실제 신호를 읽고 전력을 제어해야 하는 곳에 들어간다. · [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
-구매자 ADI · 공급자 TSMC 등. 웨이퍼 [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
-
-아날로그 · TI·ADI. [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
+### 자체 생산과 위탁 생산
+TI는 대부분을 자체 생산한다. ADI는 자체 공장도 운영하고, 필요한 웨이퍼의 절반 넘게를 [TSMC](/blog/companies/semiconductors/tsmc/) 등 외부 파운드리에서 조달한다. · [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
 ## 공시에서 볼 곳
 

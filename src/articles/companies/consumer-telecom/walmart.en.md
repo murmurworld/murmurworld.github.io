@@ -110,15 +110,21 @@ Walmart U.S. sells consumer goods in stores, on its website and through its app.
 | Share repurchases | 7.008 | 7.83 |
 | Cash dividends | 5.63 | 5.913 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Retailers and marketplaces
 
 Walmart and Costco purchase goods for resale. Home Depot specializes in home improvement and serves tradespeople as well as households. Alibaba operates marketplaces that collect merchant service fees.
 
-Companies in this group · [Costco](/en/blog/companies/consumer-telecom/costco/) · [Home Depot](/en/blog/companies/consumer-telecom/home-depot/) · [Alibaba](/en/blog/companies/consumer-telecom/alibaba/)
+**Related company guides**
 
-Buyer [Walmart](/en/blog/companies/consumer-telecom/walmart/) and affiliates · Supplier [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/). Food and beverages. PepsiCo’s FY2025 customer figures include certain concentrate sales through independent bottlers. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+[Costco](/en/blog/companies/consumer-telecom/costco/) · [Home Depot](/en/blog/companies/consumer-telecom/home-depot/) · [Alibaba](/en/blog/companies/consumer-telecom/alibaba/)
 
-Buyer [Walmart](/en/blog/companies/consumer-telecom/walmart/) and affiliates · Supplier [Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/). Branded consumer goods. P&G’s FY2026 consolidated filing identifies Walmart as its largest customer. [P&G FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)
+### Trading relationships in filings
+
+**Buyer** [Walmart](/en/blog/companies/consumer-telecom/walmart/) and affiliates · **Supplier** [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/). Food and beverages. PepsiCo’s FY2025 customer figures include certain concentrate sales through independent bottlers. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+
+**Buyer** [Walmart](/en/blog/companies/consumer-telecom/walmart/) and affiliates · **Supplier** [Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/). Branded consumer goods. P&G’s FY2026 consolidated filing identifies Walmart as its largest customer. [P&G FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)
 
 ## Where to look in the filing
 

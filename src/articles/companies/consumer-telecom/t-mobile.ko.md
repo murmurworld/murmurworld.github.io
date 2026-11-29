@@ -97,13 +97,21 @@ T모바일에는 직접 가입하는 고객 외에 네트워크를 사서 다시
 | 자사주 매입(현금) | 7.528 | 9.564 |
 | 배당금 지급(현금) | 2.986 | 3.31 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 통신망
 
 티모바일과 버라이즌은 이동통신·인터넷 접속을 제공한다. 휴대폰 구매 대금과 매달 내는 통신료를 나눠 읽는다.
 
-같은 역할의 기업 · [버라이즌](/blog/companies/consumer-telecom/verizon/)
+**함께 읽기**
 
-고정형 무선 인터넷 · [T모바일 US](/blog/companies/consumer-telecom/t-mobile/)는 [버라이즌](/blog/companies/consumer-telecom/verizon/)의 고정형 무선 인터넷을 자기 광대역 서비스의 경쟁 상품으로 든다.. [T-Mobile US 2025 10-K](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm)
+[버라이즌](/blog/companies/consumer-telecom/verizon/)
+
+### 비교할 제품과 서비스
+
+**고정형 무선 인터넷**
+
+[T모바일 US](/blog/companies/consumer-telecom/t-mobile/)는 [버라이즌](/blog/companies/consumer-telecom/verizon/)의 고정형 무선 인터넷을 자기 광대역 서비스의 경쟁 상품으로 든다. [T-Mobile US 2025 10-K](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm)
 
 ## 공시에서 볼 곳
 

@@ -83,13 +83,15 @@ Snapdragon 등 칩 플랫폼을 휴대전화·자동차·IoT용으로 팔고, �
 | 자사주 매입(현금) | 4.121 | 8.791 | 7.817 |
 | 배당금 지급(현금) | 3.687 | 3.805 | 3.854 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-파운드리에 생산을 맡긴다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [엔비디아](/blog/companies/semiconductors/nvidia/) · [AMD](/blog/companies/semiconductors/amd/) · [브로드컴](/blog/companies/semiconductors/broadcom/)
+### 스마트폰 칩과 설계 방식
+퀄컴은 스마트폰에 들어가는 스냅드래곤과 통신용 모뎀을 설계한다. [엔비디아](/blog/companies/semiconductors/nvidia/)나 [AMD](/blog/companies/semiconductors/amd/)처럼 웨이퍼 생산을 외부에 맡긴다. 제품을 비교할 때는 스마트폰 칩과 데이터센터용 가속기를 구분해서 볼 필요가 있다. · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
 
-구매자 퀄컴 · 공급자 TSMC 등. 생산 [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
+### 칩을 대신 만드는 곳
+퀄컴은 주요 웨이퍼 생산 업체로 [TSMC](/blog/companies/semiconductors/tsmc/), [삼성전자](/blog/companies/semiconductors/samsung-electronics/), 글로벌파운드리를 공시에 적었다. · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
 
 ## 공시에서 볼 곳
 

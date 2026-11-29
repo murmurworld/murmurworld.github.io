@@ -92,15 +92,25 @@ Segment sales are before eliminations. [Original segment disclosure](https://www
 | Share repurchases | 0.05 | 0 |
 | Cash dividends | 2.66 | 2.882 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Aerospace equipment and space services
 
 Engine and aircraft system suppliers serve airframers and airlines. SpaceX sells launch services and access to its satellite communications network.
 
-Companies in this group · [GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/) · [SpaceX](/en/blog/companies/industry-energy-materials/spacex/)
+**Related company guides**
 
-Buyer Airbus · Supplier Pratt & Whitney ([RTX](/en/blog/companies/industry-energy-materials/rtx/)). RTX identifies Airbus as Pratt & Whitney’s largest commercial customer by sales in 2025. [RTX 2025 10-K](https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm)
+[GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/) · [SpaceX](/en/blog/companies/industry-energy-materials/spacex/)
 
-A320neo-family engines · CFM’s LEAP-1A ([GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/) and Safran) and the GTF from Pratt & Whitney ([RTX](/en/blog/companies/industry-energy-materials/rtx/)).. [Airbus · A320neo](https://mediaassets.airbus.com/pm_38_914_914157-tlwvtuuhjj.pdf?fileName=airbus-a320-family-facts-and-figures-june-2026.pdf) · [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
+### Trading relationships in filings
+
+**Buyer** Airbus · **Supplier** Pratt & Whitney ([RTX](/en/blog/companies/industry-energy-materials/rtx/)). RTX identifies Airbus as Pratt & Whitney’s largest commercial customer by sales in 2025. [RTX 2025 10-K](https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm)
+
+### Products and services to compare
+
+**A320neo-family engines**
+
+CFM’s LEAP-1A ([GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/) and Safran) and the GTF from Pratt & Whitney ([RTX](/en/blog/companies/industry-energy-materials/rtx/)). [Airbus · A320neo](https://mediaassets.airbus.com/pm_38_914_914157-tlwvtuuhjj.pdf?fileName=airbus-a320-family-facts-and-figures-june-2026.pdf) · [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
 
 ## Where to look in the filing
 

@@ -103,23 +103,18 @@ TV·가전·스마트폰 같은 완제품과 메모리 반도체·OLED 패널·�
 | 배당금 지급액 | 7.444 | 8.679 |
 | 자기주식 취득액 | 8.149 | 25.779 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-메모리·위탁 생산·자기 공장의 세 갈래를 본다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [TSMC](/blog/companies/semiconductors/tsmc/) · [SK하이닉스](/blog/companies/semiconductors/sk-hynix/) · [마이크론](/blog/companies/semiconductors/micron/) · [샌디스크](/blog/companies/semiconductors/sandisk/) · [인텔](/blog/companies/semiconductors/intel/) · [텍사스 인스트루먼트](/blog/companies/semiconductors/texas-instruments/) · [아날로그디바이스](/blog/companies/semiconductors/analog-devices/)
+### DRAM·HBM과 낸드
+[SK하이닉스](/blog/companies/semiconductors/sk-hynix/)와 [마이크론](/blog/companies/semiconductors/micron/)도 삼성전자와 같이 DRAM·HBM·낸드를 판다. 낸드에서는 [샌디스크](/blog/companies/semiconductors/sandisk/)와 키옥시아도 비교할 수 있다. [엔비디아](/blog/companies/semiconductors/nvidia/)는 삼성전자·SK하이닉스·마이크론을 메모리 공급사로 적었고, 회사별 납품량은 공개하지 않았다. · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm) · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
-구매자 엔비디아 · 공급자 TSMC·삼성전자. 웨이퍼 위탁 생산 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### 칩 위탁 생산(파운드리)
+삼성 파운드리는 고객이 설계한 칩을 대신 만든다. [TSMC](/blog/companies/semiconductors/tsmc/)와 [인텔](/blog/companies/semiconductors/intel/)도 외부 고객에게 이 서비스를 한다. 엔비디아와 [퀄컴](/blog/companies/semiconductors/qualcomm/)은 웨이퍼 위탁 생산 업체로 삼성전자와 TSMC 등을 공시에 적었다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-구매자 엔비디아 · 공급자 SK하이닉스·마이크론·삼성전자. 메모리 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
-
-구매자 퀄컴 · 공급자 TSMC 등. 생산 [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
-
-구매자 메모리 업체와 TSMC · 공급자 램리서치. 제조 장비 [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
-
-메모리 · 삼성·하이닉스·마이크론. [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
-
-파운드리 · TSMC·삼성전자·인텔. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
+### 공장에 장비를 파는 곳
+웨이퍼에 막을 입히고 깎는 장비를 파는 [램리서치](/blog/companies/semiconductors/lam-research/)는 삼성전자·SK하이닉스·마이크론·TSMC를 주요 고객으로 꼽았다. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
 ## 공시에서 볼 곳
 

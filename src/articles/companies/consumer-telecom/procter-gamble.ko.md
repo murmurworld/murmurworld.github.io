@@ -95,13 +95,19 @@ P&G가 2026년 6월에 마감한 회계연도에는 월마트와 그 계열사�
 | 자사주 매입(현금) | 1.25 | 1.25 |
 | 배당금 지급(현금) | 2.549 | 2.603 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 브랜드 소비재 제조사
 
 세제·기저귀 같은 생활용품, 음료 원액·완제품, 스낵, 담배와 니코틴 제품을 만든다. 제품마다 병입업자나 도매상의 역할이 다르다.
 
-같은 역할의 기업 · [코카콜라](/blog/companies/consumer-telecom/coca-cola/) · [펩시코](/blog/companies/consumer-telecom/pepsico/) · [필립모리스 인터내셔널](/blog/companies/consumer-telecom/philip-morris/)
+**함께 읽기**
 
-구매자 [월마트](/blog/companies/consumer-telecom/walmart/)와 계열사 · 공급자 [P&G](/blog/companies/consumer-telecom/procter-gamble/). 브랜드 소비재. P&G의 FY2026 연결 공시는 월마트를 최대 고객으로 밝힌다. [P&G FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)
+[코카콜라](/blog/companies/consumer-telecom/coca-cola/) · [펩시코](/blog/companies/consumer-telecom/pepsico/) · [필립모리스 인터내셔널](/blog/companies/consumer-telecom/philip-morris/)
+
+### 공시에서 확인한 거래
+
+**구매자** [월마트](/blog/companies/consumer-telecom/walmart/)와 계열사 · **공급자** [P&G](/blog/companies/consumer-telecom/procter-gamble/). 브랜드 소비재. P&G의 FY2026 연결 공시는 월마트를 최대 고객으로 밝힌다. [P&G FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)
 
 ## 공시에서 볼 곳
 

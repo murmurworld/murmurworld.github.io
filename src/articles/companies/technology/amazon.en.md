@@ -113,15 +113,25 @@ When an independent seller sells through Amazon, the seller is the merchant of r
 | Cash from operations | 85.055 | 113.841 |
 | Capital expenditure | 92.297 | 175.67 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Cloud infrastructure and computing
 
 Cloud customers can rent computing and storage in metered units. IonQ also makes quantum computers accessible through cloud marketplaces.
 
-Companies in this group · [Microsoft](/en/blog/companies/technology/microsoft/) · [Alphabet](/en/blog/companies/technology/alphabet/) · [Oracle](/en/blog/companies/technology/oracle/) · [IonQ](/en/blog/companies/technology/ionq/)
+**Related company guides**
 
-Buyer [CrowdStrike](/en/blog/companies/technology/crowdstrike/) · Supplier [Amazon](/en/blog/companies/technology/amazon/) · AWS. Third-party hosting for the Falcon platform, alongside infrastructure in colocation facilities. [CrowdStrike 2026-07 10-Q](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000031/crwd-20260731.htm)
+[Microsoft](/en/blog/companies/technology/microsoft/) · [Alphabet](/en/blog/companies/technology/alphabet/) · [Oracle](/en/blog/companies/technology/oracle/) · [IonQ](/en/blog/companies/technology/ionq/)
 
-Enterprise cloud and software · [Oracle](/en/blog/companies/technology/oracle/) names [Amazon](/en/blog/companies/technology/amazon/), [Microsoft](/en/blog/companies/technology/microsoft/) and [Alphabet](/en/blog/companies/technology/alphabet/) among companies whose offerings overlap with parts of its portfolio.. [Oracle FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
+### Trading relationships in filings
+
+**Buyer** [CrowdStrike](/en/blog/companies/technology/crowdstrike/) · **Supplier** [Amazon](/en/blog/companies/technology/amazon/) · AWS. Third-party hosting for the Falcon platform, alongside infrastructure in colocation facilities. [CrowdStrike 2026-07 10-Q](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000031/crwd-20260731.htm)
+
+### Products and services to compare
+
+**Enterprise cloud and software**
+
+[Oracle](/en/blog/companies/technology/oracle/) names [Amazon](/en/blog/companies/technology/amazon/), [Microsoft](/en/blog/companies/technology/microsoft/) and [Alphabet](/en/blog/companies/technology/alphabet/) among companies whose offerings overlap with parts of its portfolio. [Oracle FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
 
 ## Where to look in the filing
 

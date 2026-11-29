@@ -83,13 +83,15 @@ Customer/licensee x generated 22% of FY2026 revenue and y generated 20%. Qualcom
 | Share repurchases | 4.121 | 8.791 | 7.817 |
 | Cash dividends | 3.687 | 3.805 | 3.854 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-NVIDIA, AMD and Qualcomm outsource wafer production. Broadcom relies principally on external foundries but also operates some manufacturing facilities.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [NVIDIA](/en/blog/companies/semiconductors/nvidia/) · [AMD](/en/blog/companies/semiconductors/amd/) · [Broadcom](/en/blog/companies/semiconductors/broadcom/)
+### Phone chips and fabless design
+Qualcomm designs Snapdragon processors and modems for phones. It outsources wafer fabrication, as do [NVIDIA](/en/blog/companies/semiconductors/nvidia/) and [AMD](/en/blog/companies/semiconductors/amd/). Qualcomm’s phone chips and the other companies’ data center accelerators serve different product markets. · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
 
-Buyer Qualcomm · Supplier TSMC, Samsung and GlobalFoundries. Primary foundry suppliers for wafer fabrication. [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
+### Who makes the chips
+Qualcomm lists [TSMC](/en/blog/companies/semiconductors/tsmc/), [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) and GlobalFoundries among its main wafer suppliers. · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
 
 ## Where to look in the filing
 

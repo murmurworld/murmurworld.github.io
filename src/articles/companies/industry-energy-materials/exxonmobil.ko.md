@@ -89,11 +89,15 @@ study:
 | 자사주 매입(현금) | 14.894 | 15.11 |
 | 배당금 지급(현금) | 12.865 | 12.897 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 연료를 생산하고 가공하는 회사
 
 탐사·생산은 원유·가스를 생산한다. 정유는 원유를 제품으로 바꾸고, LNG는 천연가스를 액화해 선박으로 옮긴다. 회사마다 맡는 단계가 다르다.
 
-같은 역할의 기업 · [셰브런](/blog/companies/industry-energy-materials/chevron/) · [셸](/blog/companies/industry-energy-materials/shell/) · [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/) · [코노코필립스](/blog/companies/industry-energy-materials/conocophillips/)
+**함께 읽기**
+
+[셰브런](/blog/companies/industry-energy-materials/chevron/) · [셸](/blog/companies/industry-energy-materials/shell/) · [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/) · [코노코필립스](/blog/companies/industry-energy-materials/conocophillips/)
 
 ## 공시에서 볼 곳
 

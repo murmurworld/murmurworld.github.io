@@ -87,11 +87,15 @@ study:
 | 설비투자(유형자산 취득) | 13.846 | 48.069 |
 | 자사주 매입(현금) | 0.525 | 4.426 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 항공 엔진·항공 시스템·우주 서비스
 
 엔진과 항공 시스템은 기체 제작사와 항공사에 공급된다. 스페이스X는 위탁 발사와 위성망 접속을 다른 고객에게 판다.
 
-같은 역할의 기업 · [GE 에어로스페이스](/blog/companies/industry-energy-materials/ge-aerospace/) · [RTX](/blog/companies/industry-energy-materials/rtx/)
+**함께 읽기**
+
+[GE 에어로스페이스](/blog/companies/industry-energy-materials/ge-aerospace/) · [RTX](/blog/companies/industry-energy-materials/rtx/)
 
 ## 공시에서 볼 곳
 

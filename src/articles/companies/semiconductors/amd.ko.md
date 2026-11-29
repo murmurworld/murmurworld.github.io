@@ -105,15 +105,18 @@ study:
 | 설비투자(유형자산 취득) | 0.752 | 1.845 |
 | 자사주 매입(현금) | 1.316 | 0.221 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-파운드리에 생산을 맡긴다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [엔비디아](/blog/companies/semiconductors/nvidia/) · [브로드컴](/blog/companies/semiconductors/broadcom/) · [퀄컴](/blog/companies/semiconductors/qualcomm/)
+### PC·서버용 CPU
+AMD는 PC용 Ryzen과 서버용 EPYC를 설계한다. 두 시장에서 비교할 회사는 Core와 Xeon을 파는 [인텔](/blog/companies/semiconductors/intel/)이다. · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-구매자 AMD · 공급자 TSMC 등. 웨이퍼 [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
+### 데이터센터용 AI 가속기
+AMD의 Instinct와 [엔비디아](/blog/companies/semiconductors/nvidia/)의 가속기는 AI 학습과 추론에 쓰인다. 인텔도 Gaudi 제품으로 이 시장에 들어갔고, 일부 클라우드 업체는 자체 가속기를 설계한다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-AI 가속기 · 엔비디아·AMD·인텔. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### 칩을 대신 만드는 곳
+AMD가 설계하면 [TSMC](/blog/companies/semiconductors/tsmc/) 같은 파운드리가 웨이퍼 위에 칩을 만든다. AMD 공시에는 글로벌파운드리, UMC, [삼성전자](/blog/companies/semiconductors/samsung-electronics/)도 일부 제조를 맡는 회사로 나온다. · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
 
 ## 공시에서 볼 곳
 

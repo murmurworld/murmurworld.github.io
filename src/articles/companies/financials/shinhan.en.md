@@ -104,11 +104,15 @@ Households and businesses deal with different subsidiaries for loans, cards, bro
 | Cash dividends | 0.966 | 1.258 |
 | Share repurchases | 0.914 | 1.25 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Banks and card issuers
 
 Banks take deposits and make loans. Card-issuing subsidiaries manage cardholder credit and repayment.
 
-Companies in this group · [JPMorgan Chase](/en/blog/companies/financials/jpmorgan/) · [Bank of America](/en/blog/companies/financials/bank-of-america/) · [KB Financial Group](/en/blog/companies/financials/kb-financial/)
+**Related company guides**
+
+[JPMorgan Chase](/en/blog/companies/financials/jpmorgan/) · [Bank of America](/en/blog/companies/financials/bank-of-america/) · [KB Financial Group](/en/blog/companies/financials/kb-financial/)
 
 ## Where to look in the filing
 

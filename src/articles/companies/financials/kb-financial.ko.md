@@ -102,11 +102,15 @@ study:
 | 배당금 지급액 | 0.967 | 1.384 |
 | 자기주식 취득액 | 1.045 | 1.676 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 예금·대출·카드 발급
 
 은행은 예금을 받고 대출한다. 카드 발급사나 금융그룹 안의 카드사가 고객의 한도와 상환을 관리한다.
 
-같은 역할의 기업 · [JP모건](/blog/companies/financials/jpmorgan/) · [뱅크오브아메리카](/blog/companies/financials/bank-of-america/) · [신한지주](/blog/companies/financials/shinhan/)
+**함께 읽기**
+
+[JP모건](/blog/companies/financials/jpmorgan/) · [뱅크오브아메리카](/blog/companies/financials/bank-of-america/) · [신한지주](/blog/companies/financials/shinhan/)
 
 ## 공시에서 볼 곳
 

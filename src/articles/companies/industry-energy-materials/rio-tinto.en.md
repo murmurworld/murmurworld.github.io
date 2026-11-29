@@ -77,11 +77,15 @@ Segment revenue includes interests in equity-accounted operations. The filing re
 | Net income attributable to the parent | 4.528 | 6.664 |
 | Cash from operations | 6.924 | 9.173 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Mining and metals
 
 Iron ore, copper and gold are sold as different products. Even within copper, concentrate is an intermediate containing copper, while a cathode is refined metal.
 
-Companies in this group · [BHP](/en/blog/companies/industry-energy-materials/bhp/) · [Southern Copper](/en/blog/companies/industry-energy-materials/southern-copper/) · [Newmont](/en/blog/companies/industry-energy-materials/newmont/)
+**Related company guides**
+
+[BHP](/en/blog/companies/industry-energy-materials/bhp/) · [Southern Copper](/en/blog/companies/industry-energy-materials/southern-copper/) · [Newmont](/en/blog/companies/industry-energy-materials/newmont/)
 
 ## Where to look in the filing
 

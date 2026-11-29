@@ -116,15 +116,25 @@ study:
 | 자사주 매입(현금) | 5.65 | 4.379 |
 | 배당금 지급(현금) | 6.169 | 6.757 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 컴퓨팅을 빌려주는 곳
 
 서버와 저장공간을 시간이나 사용량 단위로 빌릴 수 있다. 아이온큐는 양자컴퓨터를 클라우드 마켓플레이스에서도 쓰게 한다.
 
-같은 역할의 기업 · [아마존](/blog/companies/technology/amazon/) · [알파벳](/blog/companies/technology/alphabet/) · [오라클](/blog/companies/technology/oracle/) · [아이온큐](/blog/companies/technology/ionq/)
+**함께 읽기**
 
-구매자 오픈AI · 공급자 [마이크로소프트](/blog/companies/technology/microsoft/). 2026년 9월 분기 공시는 오픈AI와의 상업 계약 매출을 별도로 밝힌다. 수익 배분금이 포함돼 전부를 Azure 사용료로 볼 수 없다. [Microsoft 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm)
+[아마존](/blog/companies/technology/amazon/) · [알파벳](/blog/companies/technology/alphabet/) · [오라클](/blog/companies/technology/oracle/) · [아이온큐](/blog/companies/technology/ionq/)
 
-기업용 클라우드·소프트웨어 · [오라클](/blog/companies/technology/oracle/)은 [아마존](/blog/companies/technology/amazon/), [마이크로소프트](/blog/companies/technology/microsoft/), [알파벳](/blog/companies/technology/alphabet/) 등을 일부 제품에서 경쟁하는 회사로 적는다.. [Oracle FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
+### 공시에서 확인한 거래
+
+**구매자** 오픈AI · **공급자** [마이크로소프트](/blog/companies/technology/microsoft/). 2026년 9월 분기 공시는 오픈AI와의 상업 계약 매출을 별도로 밝힌다. 수익 배분금이 포함돼 전부를 Azure 사용료로 볼 수 없다. [Microsoft 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm)
+
+### 비교할 제품과 서비스
+
+**기업용 클라우드·소프트웨어**
+
+[오라클](/blog/companies/technology/oracle/)은 [아마존](/blog/companies/technology/amazon/), [마이크로소프트](/blog/companies/technology/microsoft/), [알파벳](/blog/companies/technology/alphabet/) 등을 일부 제품에서 경쟁하는 회사로 적는다. [Oracle FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
 
 ## 공시에서 볼 곳
 

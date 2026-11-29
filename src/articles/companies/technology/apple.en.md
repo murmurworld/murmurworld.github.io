@@ -102,11 +102,15 @@ Indirect channels accounted for about 60% of FY2026 net sales. These include car
 | Share repurchases | 94.949 | 90.711 | 86.39 |
 | Cash dividends | 15.234 | 15.421 | 15.721 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Devices, storage and networks
 
 Apple sells finished devices, Seagate sells drives for persistent storage and Cisco supplies equipment that moves data between machines. These are different points of demand, not a claim of a three-company contract.
 
-Companies in this group · [Seagate](/en/blog/companies/technology/seagate/) · [Cisco](/en/blog/companies/technology/cisco/)
+**Related company guides**
+
+[Seagate](/en/blog/companies/technology/seagate/) · [Cisco](/en/blog/companies/technology/cisco/)
 
 ## Where to look in the filing
 

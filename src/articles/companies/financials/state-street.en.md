@@ -86,13 +86,21 @@ Funds, pension plans, insurers and investment managers hire State Street for cus
 | Share repurchases | 0.8 | 1.2 |
 | Cash dividends | 0.824 | 0.873 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Insurance, asset management and custody
 
 An insurer accepts risk for a premium, an asset manager runs a portfolio and a custodian safeguards and accounts for assets.
 
-Companies in this group · [Berkshire Hathaway](/en/blog/companies/financials/berkshire-hathaway/) · [BlackRock](/en/blog/companies/financials/blackrock/)
+**Related company guides**
 
-US large-cap index products · [BlackRock](/en/blog/companies/financials/blackrock/)’s iShares IVV and [State Street](/en/blog/companies/financials/state-street/)’s SPDR SPY both use the S&P 500 as their benchmark.. [iShares IVV](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) · [State Street SPY](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)
+[Berkshire Hathaway](/en/blog/companies/financials/berkshire-hathaway/) · [BlackRock](/en/blog/companies/financials/blackrock/)
+
+### Products and services to compare
+
+**US large-cap index products**
+
+[BlackRock](/en/blog/companies/financials/blackrock/)’s iShares IVV and [State Street](/en/blog/companies/financials/state-street/)’s SPDR SPY both use the S&P 500 as their benchmark. [iShares IVV](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) · [State Street SPY](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)
 
 ## Where to look in the filing
 

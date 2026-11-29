@@ -87,11 +87,15 @@ study:
 | 영업이익 | 40.353 | 44.277 |
 | 순이익(지배주주) | 64.106 | 75.072 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 유통·판매 채널
 
 월마트와 코스트코는 물건을 매입해 재판매한다. 홈디포는 주택 자재와 시공업자 고객의 비중이 크다. 알리바바 마켓플레이스는 다른 상인의 거래를 중개해 서비스 수입도 받는다.
 
-같은 역할의 기업 · [월마트](/blog/companies/consumer-telecom/walmart/) · [코스트코](/blog/companies/consumer-telecom/costco/) · [홈디포](/blog/companies/consumer-telecom/home-depot/)
+**함께 읽기**
+
+[월마트](/blog/companies/consumer-telecom/walmart/) · [코스트코](/blog/companies/consumer-telecom/costco/) · [홈디포](/blog/companies/consumer-telecom/home-depot/)
 
 ## 공시에서 볼 곳
 

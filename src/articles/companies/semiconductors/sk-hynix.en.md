@@ -114,15 +114,21 @@ Purchases and dividends are shown as positive amounts spent. The consolidated st
 
 The Q3 filing cites IDC data published in August 2026 for DRAM and September 2026 for NAND. The last column describes one quarter, while the preceding columns cover full years.
 
-## Its place in semiconductors
+## Roles and comparisons in the industry
 
-**Competitors.** [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) and [Micron](/en/blog/companies/semiconductors/micron/) also sell DRAM, HBM and NAND. [Sandisk](/en/blog/companies/semiconductors/sandisk/) competes in flash storage. Micron lists Samsung, SK hynix, Kioxia, Sandisk and CXMT among its rivals. SK hynix says the industry is concentrating around a few producers with the technology and cost position to compete.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-**Memory buyers and packaging.** [NVIDIA](/en/blog/companies/semiconductors/nvidia/) identifies SK hynix as a memory supplier and describes using [TSMC](/en/blog/companies/semiconductors/tsmc/)'s CoWoS advanced packaging to place the processor and HBM in the same package.
+### Who sells the same memory
+[Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) and [Micron](/en/blog/companies/semiconductors/micron/) also sell DRAM, HBM and NAND. [Sandisk](/en/blog/companies/semiconductors/sandisk/) and Kioxia are peers in NAND. Micron lists Samsung, SK hynix, Kioxia, Sandisk and CXMT among its rivals. SK hynix describes an industry concentrated among a few manufacturers with the technology and cost position to compete. · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
-**Equipment.** [Lam Research](/en/blog/companies/semiconductors/lam-research/) names SK hynix among its significant customers. ASML, Applied Materials and KLA also sell tools to chip factories. The filings cited here do not identify a transaction between these three companies and SK hynix.
+### Who buys the memory and packages it with a processor
+[NVIDIA](/en/blog/companies/semiconductors/nvidia/) identifies SK hynix as a memory supplier. Packaging technologies such as CoWoS from [TSMC](/en/blog/companies/semiconductors/tsmc/) put HBM and the processor into one package. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [TSMC CoWoS](https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20TSMC%20Annual%20Report.E.pdf#page=52)
 
-**Materials.** SK hynix buys 300 mm wafers from suppliers with plants in Japan, Korea, Germany and the US. It buys substrates that carry chips and sources printed circuit boards from six companies in Korea and Greater China.
+### Who supplies equipment to chip fabs
+[Lam Research](/en/blog/companies/semiconductors/lam-research/) names SK hynix as a significant customer. [ASML](/en/blog/companies/semiconductors/asml/), [Applied Materials](/en/blog/companies/semiconductors/applied-materials/) and [KLA](/en/blog/companies/semiconductors/kla/) also sell equipment to chip fabs. The filings cited here do not identify a transaction between these three companies and SK hynix. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
+
+### Wafers, substrates and circuit boards
+SK hynix buys 300 mm wafers from suppliers with plants in Japan, Korea, Germany and the US. It also buys substrates that carry chips and sources printed circuit boards (PCBs) from six companies in Korea and Greater China. [SK hynix Q3 2026 filing](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001715)
 
 ## Where to look in the filings
 

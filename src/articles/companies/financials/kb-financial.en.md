@@ -102,11 +102,15 @@ Retail and corporate customers can use different group subsidiaries for deposits
 | Cash dividends | 0.967 | 1.384 |
 | Share repurchases | 1.045 | 1.676 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Banks and card issuers
 
 Banks take deposits and make loans. Card-issuing subsidiaries manage cardholder credit and repayment.
 
-Companies in this group · [JPMorgan Chase](/en/blog/companies/financials/jpmorgan/) · [Bank of America](/en/blog/companies/financials/bank-of-america/) · [Shinhan Financial Group](/en/blog/companies/financials/shinhan/)
+**Related company guides**
+
+[JPMorgan Chase](/en/blog/companies/financials/jpmorgan/) · [Bank of America](/en/blog/companies/financials/bank-of-america/) · [Shinhan Financial Group](/en/blog/companies/financials/shinhan/)
 
 ## Where to look in the filing
 

@@ -102,11 +102,15 @@ study:
 | 자사주 매입(현금) | 3.832 | 2.284 |
 | 배당금 지급(현금) | 6.158 | 6.348 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 약과 의료기기를 만드는 회사
 
 릴리와 노보 노디스크는 당뇨·비만 영역에서 경쟁한다. 존슨앤드존슨은 의약품과 의료기기를, 애브비와 머크는 각각 면역질환·암 치료제 등 여러 의약품을 판다.
 
-같은 역할의 기업 · [일라이 릴리](/blog/companies/healthcare/eli-lilly/) · [노보 노디스크](/blog/companies/healthcare/novo-nordisk/) · [존슨앤드존슨](/blog/companies/healthcare/johnson-johnson/) · [애브비](/blog/companies/healthcare/abbvie/)
+**함께 읽기**
+
+[일라이 릴리](/blog/companies/healthcare/eli-lilly/) · [노보 노디스크](/blog/companies/healthcare/novo-nordisk/) · [존슨앤드존슨](/blog/companies/healthcare/johnson-johnson/) · [애브비](/blog/companies/healthcare/abbvie/)
 
 ## 공시에서 볼 곳
 

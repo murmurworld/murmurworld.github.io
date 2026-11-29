@@ -103,11 +103,15 @@ In 2025 the three businesses and Corporate together generated $185.581 billion o
 | Share repurchases | 23.327 | 16.222 |
 | Cash dividends | 12.208 | 13.038 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Banks and card issuers
 
 Banks take deposits and make loans. Card-issuing subsidiaries manage cardholder credit and repayment.
 
-Companies in this group · [Bank of America](/en/blog/companies/financials/bank-of-america/) · [Shinhan Financial Group](/en/blog/companies/financials/shinhan/) · [KB Financial Group](/en/blog/companies/financials/kb-financial/)
+**Related company guides**
+
+[Bank of America](/en/blog/companies/financials/bank-of-america/) · [Shinhan Financial Group](/en/blog/companies/financials/shinhan/) · [KB Financial Group](/en/blog/companies/financials/kb-financial/)
 
 ## Where to look in the filing
 

@@ -116,15 +116,25 @@ No single customer accounted for more than 10% of revenue in fiscal 2024, 2025 o
 | Share repurchases | 5.65 | 4.379 |
 | Cash dividends | 6.169 | 6.757 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Cloud infrastructure and computing
 
 Cloud customers can rent computing and storage in metered units. IonQ also makes quantum computers accessible through cloud marketplaces.
 
-Companies in this group · [Amazon](/en/blog/companies/technology/amazon/) · [Alphabet](/en/blog/companies/technology/alphabet/) · [Oracle](/en/blog/companies/technology/oracle/) · [IonQ](/en/blog/companies/technology/ionq/)
+**Related company guides**
 
-Buyer OpenAI · Supplier [Microsoft](/en/blog/companies/technology/microsoft/). Microsoft discloses revenue under commercial arrangements with OpenAI for the September 2026 quarter. That includes revenue sharing, so it is not a pure Azure bill. [Microsoft 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm)
+[Amazon](/en/blog/companies/technology/amazon/) · [Alphabet](/en/blog/companies/technology/alphabet/) · [Oracle](/en/blog/companies/technology/oracle/) · [IonQ](/en/blog/companies/technology/ionq/)
 
-Enterprise cloud and software · [Oracle](/en/blog/companies/technology/oracle/) names [Amazon](/en/blog/companies/technology/amazon/), [Microsoft](/en/blog/companies/technology/microsoft/) and [Alphabet](/en/blog/companies/technology/alphabet/) among companies whose offerings overlap with parts of its portfolio.. [Oracle FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
+### Trading relationships in filings
+
+**Buyer** OpenAI · **Supplier** [Microsoft](/en/blog/companies/technology/microsoft/). Microsoft discloses revenue under commercial arrangements with OpenAI for the September 2026 quarter. That includes revenue sharing, so it is not a pure Azure bill. [Microsoft 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm)
+
+### Products and services to compare
+
+**Enterprise cloud and software**
+
+[Oracle](/en/blog/companies/technology/oracle/) names [Amazon](/en/blog/companies/technology/amazon/), [Microsoft](/en/blog/companies/technology/microsoft/) and [Alphabet](/en/blog/companies/technology/alphabet/) among companies whose offerings overlap with parts of its portfolio. [Oracle FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
 
 ## Where to look in the filing
 

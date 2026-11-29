@@ -108,11 +108,18 @@ study:
 | 영업이익 | 7.87 | 11.787 |
 | 순이익(지배주주) | 6.77 | 10.635 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-칩 공장은 여러 단계의 장비를 쓴다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [어플라이드 머티어리얼즈](/blog/companies/semiconductors/applied-materials/) · [램리서치](/blog/companies/semiconductors/lam-research/) · [KLA](/blog/companies/semiconductors/kla/)
+### 회로 패턴을 옮기는 노광
+ASML 장비는 빛을 쏘아 회로 패턴을 웨이퍼에 입힌 감광막에 옮긴다. 칩을 만들 때 이 작업을 여러 층에 걸쳐 반복한다.
+
+### 박막을 쌓고 깎는 증착·식각
+[어플라이드 머티어리얼즈](/blog/companies/semiconductors/applied-materials/)와 [램리서치](/blog/companies/semiconductors/lam-research/)는 웨이퍼 위에 얇은 막을 입히거나 패턴에 맞춰 재료를 깎는 장비를 판다.
+
+### 잘 만들어졌는지 보는 검사·계측
+[KLA](/blog/companies/semiconductors/kla/)는 제조 중 생긴 결함을 찾거나 회로 패턴이 설계한 치수에 맞는지 재는 장비를 판다.
 
 ## 공시에서 볼 곳
 

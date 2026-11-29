@@ -87,11 +87,15 @@ Before intersegment eliminations. Prior years have been restated to match the ne
 | Operating income | 40.353 | 44.277 |
 | Net income attributable to the parent | 64.106 | 75.072 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Retailers and marketplaces
 
 Walmart and Costco purchase goods for resale. Home Depot specializes in home improvement and serves tradespeople as well as households. Alibaba operates marketplaces that collect merchant service fees.
 
-Companies in this group · [Walmart](/en/blog/companies/consumer-telecom/walmart/) · [Costco](/en/blog/companies/consumer-telecom/costco/) · [Home Depot](/en/blog/companies/consumer-telecom/home-depot/)
+**Related company guides**
+
+[Walmart](/en/blog/companies/consumer-telecom/walmart/) · [Costco](/en/blog/companies/consumer-telecom/costco/) · [Home Depot](/en/blog/companies/consumer-telecom/home-depot/)
 
 ## Where to look in the filing
 

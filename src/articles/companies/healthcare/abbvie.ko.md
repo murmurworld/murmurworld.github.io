@@ -138,17 +138,27 @@ study:
 | 자사주 매입(현금) | 0.977 | 1.503 |
 | 배당금 지급(현금) | 8.746 | 9.227 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 약과 의료기기를 만드는 회사
 
 릴리와 노보 노디스크는 당뇨·비만 영역에서 경쟁한다. 존슨앤드존슨은 의약품과 의료기기를, 애브비와 머크는 각각 면역질환·암 치료제 등 여러 의약품을 판다.
 
-같은 역할의 기업 · [일라이 릴리](/blog/companies/healthcare/eli-lilly/) · [노보 노디스크](/blog/companies/healthcare/novo-nordisk/) · [존슨앤드존슨](/blog/companies/healthcare/johnson-johnson/) · [머크](/blog/companies/healthcare/merck/)
+**함께 읽기**
 
-구매자 맥케슨·카디널헬스·센코라 · 공급자 [애브비](/blog/companies/healthcare/abbvie/). 미국 의약품을 매입·유통하는 도매상. 2025년 공시에 세 곳의 이름이 나온다. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+[일라이 릴리](/blog/companies/healthcare/eli-lilly/) · [노보 노디스크](/blog/companies/healthcare/novo-nordisk/) · [존슨앤드존슨](/blog/companies/healthcare/johnson-johnson/) · [머크](/blog/companies/healthcare/merck/)
 
-구매자 얀센([존슨앤드존슨](/blog/companies/healthcare/johnson-johnson/) 계열, 미국 외 사업) · 공급자 파마사이클릭스([애브비](/blog/companies/healthcare/abbvie/) 계열). 임브루비카 공동 개발·상업화 권리. 미국 밖에서는 얀센이 독점 판매하고 계약에 따라 세전 손익을 나눈다. 완제품 단순 납품과 다른 거래다. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+### 공시에서 확인한 거래
 
-아달리무맙 계열 · [애브비](/blog/companies/healthcare/abbvie/)의 휴미라와 암젠의 암제비타. FDA가 암제비타를 휴미라의 바이오시밀러로 허가했다.. [FDA · Amjevita](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761024s027lbl.pdf) · [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+**구매자** 맥케슨·카디널헬스·센코라 · **공급자** [애브비](/blog/companies/healthcare/abbvie/). 미국 의약품을 매입·유통하는 도매상. 2025년 공시에 세 곳의 이름이 나온다. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+
+**구매자** 얀센([존슨앤드존슨](/blog/companies/healthcare/johnson-johnson/) 계열, 미국 외 사업) · **공급자** 파마사이클릭스([애브비](/blog/companies/healthcare/abbvie/) 계열). 임브루비카 공동 개발·상업화 권리. 미국 밖에서는 얀센이 독점 판매하고 계약에 따라 세전 손익을 나눈다. 완제품 단순 납품과 다른 거래다. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+
+### 비교할 제품과 서비스
+
+**아달리무맙 계열**
+
+[애브비](/blog/companies/healthcare/abbvie/)의 휴미라와 암젠의 암제비타. FDA가 암제비타를 휴미라의 바이오시밀러로 허가했다. [FDA · Amjevita](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761024s027lbl.pdf) · [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
 
 ## 공시에서 볼 곳
 

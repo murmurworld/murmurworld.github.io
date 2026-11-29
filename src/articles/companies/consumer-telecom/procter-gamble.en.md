@@ -95,13 +95,19 @@ Walmart and its affiliates accounted for approximately 16% of P&G’s total sale
 | Share repurchases | 1.25 | 1.25 |
 | Cash dividends | 2.549 | 2.603 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Branded consumer goods
 
 Household products, beverage concentrates, finished drinks, snacks and nicotine products use different routes to market. An independent bottler may sit between a beverage brand and a retailer.
 
-Companies in this group · [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) · [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/) · [Philip Morris International](/en/blog/companies/consumer-telecom/philip-morris/)
+**Related company guides**
 
-Buyer [Walmart](/en/blog/companies/consumer-telecom/walmart/) and affiliates · Supplier [Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/). Branded consumer goods. P&G’s FY2026 consolidated filing identifies Walmart as its largest customer. [P&G FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)
+[Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) · [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/) · [Philip Morris International](/en/blog/companies/consumer-telecom/philip-morris/)
+
+### Trading relationships in filings
+
+**Buyer** [Walmart](/en/blog/companies/consumer-telecom/walmart/) and affiliates · **Supplier** [Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/). Branded consumer goods. P&G’s FY2026 consolidated filing identifies Walmart as its largest customer. [P&G FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)
 
 ## Where to look in the filing
 

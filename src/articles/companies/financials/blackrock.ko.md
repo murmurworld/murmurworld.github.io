@@ -88,15 +88,25 @@ ETF 브랜드 아이셰어즈를 운용하는 큰 자산운용사다. 맡은 돈
 | 영업현금흐름 | 1.65 | 2.953 |
 | 설비투자(유형자산 취득) | 0.245 | 0.316 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 보험·자산운용·수탁
 
 보험료를 받고 손해를 보상하는 일, 고객 돈을 투자하는 일, 펀드의 현금과 증권을 관리하는 일은 수입의 성격이 다르다.
 
-같은 역할의 기업 · [버크셔 해서웨이](/blog/companies/financials/berkshire-hathaway/) · [스테이트스트리트](/blog/companies/financials/state-street/)
+**함께 읽기**
 
-구매자 [서클](/blog/companies/financials/circle/)의 준비금 펀드 · 공급자 [블랙록](/blog/companies/financials/blackrock/). USDC 준비금 일부를 담는 정부형 단기금융펀드 운용. 같은 공시에 수탁사는 BNY라고 적혀 있다. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+[버크셔 해서웨이](/blog/companies/financials/berkshire-hathaway/) · [스테이트스트리트](/blog/companies/financials/state-street/)
 
-미국 대형주 지수상품 · [블랙록](/blog/companies/financials/blackrock/)의 iShares IVV와 [스테이트스트리트](/blog/companies/financials/state-street/)의 SPDR SPY는 모두 S&P 500을 기준으로 삼는다.. [iShares IVV](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) · [State Street SPY](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)
+### 공시에서 확인한 거래
+
+**구매자** [서클](/blog/companies/financials/circle/)의 준비금 펀드 · **공급자** [블랙록](/blog/companies/financials/blackrock/). USDC 준비금 일부를 담는 정부형 단기금융펀드 운용. 같은 공시에 수탁사는 BNY라고 적혀 있다. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+
+### 비교할 제품과 서비스
+
+**미국 대형주 지수상품**
+
+[블랙록](/blog/companies/financials/blackrock/)의 iShares IVV와 [스테이트스트리트](/blog/companies/financials/state-street/)의 SPDR SPY는 모두 S&P 500을 기준으로 삼는다. [iShares IVV](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) · [State Street SPY](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)
 
 ## 공시에서 볼 곳
 

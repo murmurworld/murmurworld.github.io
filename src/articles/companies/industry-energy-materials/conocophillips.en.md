@@ -90,11 +90,15 @@ In 2025, sales and other operating revenues totaled $58.944 billion. Equity earn
 | Share repurchases | 3.996 | 5.407 |
 | Cash dividends | 2.957 | 3.064 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Oil, gas and fuels
 
 Upstream businesses sell oil and gas. Refineries turn crude into products, while LNG plants liquefy gas for shipment. The integrated companies operate across more of those stages than a producer concentrated upstream.
 
-Companies in this group · [ExxonMobil](/en/blog/companies/industry-energy-materials/exxonmobil/) · [Chevron](/en/blog/companies/industry-energy-materials/chevron/) · [Shell](/en/blog/companies/industry-energy-materials/shell/) · [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/)
+**Related company guides**
+
+[ExxonMobil](/en/blog/companies/industry-energy-materials/exxonmobil/) · [Chevron](/en/blog/companies/industry-energy-materials/chevron/) · [Shell](/en/blog/companies/industry-energy-materials/shell/) · [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/)
 
 ## Where to look in the filing
 

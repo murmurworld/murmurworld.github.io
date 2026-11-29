@@ -110,13 +110,21 @@ No customer or group of affiliated customers exceeded 10% of revenue in 2023–2
 | Share repurchases | 39.81 | 0 |
 | Cash dividends | 7.513 | 8.167 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Cloud infrastructure and computing
 
 Cloud customers can rent computing and storage in metered units. IonQ also makes quantum computers accessible through cloud marketplaces.
 
-Companies in this group · [Amazon](/en/blog/companies/technology/amazon/) · [Microsoft](/en/blog/companies/technology/microsoft/) · [Oracle](/en/blog/companies/technology/oracle/) · [IonQ](/en/blog/companies/technology/ionq/)
+**Related company guides**
 
-Enterprise cloud and software · [Oracle](/en/blog/companies/technology/oracle/) names [Amazon](/en/blog/companies/technology/amazon/), [Microsoft](/en/blog/companies/technology/microsoft/) and [Alphabet](/en/blog/companies/technology/alphabet/) among companies whose offerings overlap with parts of its portfolio.. [Oracle FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
+[Amazon](/en/blog/companies/technology/amazon/) · [Microsoft](/en/blog/companies/technology/microsoft/) · [Oracle](/en/blog/companies/technology/oracle/) · [IonQ](/en/blog/companies/technology/ionq/)
+
+### Products and services to compare
+
+**Enterprise cloud and software**
+
+[Oracle](/en/blog/companies/technology/oracle/) names [Amazon](/en/blog/companies/technology/amazon/), [Microsoft](/en/blog/companies/technology/microsoft/) and [Alphabet](/en/blog/companies/technology/alphabet/) among companies whose offerings overlap with parts of its portfolio. [Oracle FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm)
 
 ## Where to look in the filing
 

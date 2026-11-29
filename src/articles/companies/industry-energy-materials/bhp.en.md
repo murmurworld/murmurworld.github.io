@@ -67,11 +67,15 @@ BHP assigns geographic revenue by customer location. In the year ended June 2026
 | Cash from operations | 20.665 | 18.692 | 21.778 |
 | Capital expenditure | 8.816 | 9.398 | 9.849 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Mining and metals
 
 Iron ore, copper and gold are sold as different products. Even within copper, concentrate is an intermediate containing copper, while a cathode is refined metal.
 
-Companies in this group · [Rio Tinto](/en/blog/companies/industry-energy-materials/rio-tinto/) · [Southern Copper](/en/blog/companies/industry-energy-materials/southern-copper/) · [Newmont](/en/blog/companies/industry-energy-materials/newmont/)
+**Related company guides**
+
+[Rio Tinto](/en/blog/companies/industry-energy-materials/rio-tinto/) · [Southern Copper](/en/blog/companies/industry-energy-materials/southern-copper/) · [Newmont](/en/blog/companies/industry-energy-materials/newmont/)
 
 ## Where to look in the filing
 

@@ -129,17 +129,18 @@ AI 학습·추론용 데이터센터 컴퓨팅·네트워킹 제품과 게이밍
 | 자사주 매입(현금) | 36.271 | 61.166 |
 | 배당금 지급(현금) | 0.732 | 12.316 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-파운드리에 생산을 맡긴다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [AMD](/blog/companies/semiconductors/amd/) · [브로드컴](/blog/companies/semiconductors/broadcom/) · [퀄컴](/blog/companies/semiconductors/qualcomm/)
+### AI 가속기
+[AMD](/blog/companies/semiconductors/amd/)의 Instinct와 엔비디아 가속기는 데이터센터에서 AI 모델을 학습시키고 실행하는 데 쓰인다. [인텔](/blog/companies/semiconductors/intel/)도 Gaudi로 이 시장에 도전했고, 일부 클라우드 회사는 가속기를 직접 설계한다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-구매자 엔비디아 · 공급자 TSMC·삼성전자. 웨이퍼 위탁 생산 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### 칩을 대신 만드는 곳
+엔비디아가 연산 칩을 설계하고 [TSMC](/blog/companies/semiconductors/tsmc/)나 [삼성전자](/blog/companies/semiconductors/samsung-electronics/) 같은 파운드리가 웨이퍼 위에 칩을 만든다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
-구매자 엔비디아 · 공급자 SK하이닉스·마이크론·삼성전자. 메모리 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
-
-AI 가속기 · 엔비디아·AMD·인텔. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### 메모리를 파는 곳
+연산 칩 옆에서 데이터를 빠르게 보내려면 메모리가 필요하다. 엔비디아는 [SK하이닉스](/blog/companies/semiconductors/sk-hynix/), [마이크론](/blog/companies/semiconductors/micron/), 삼성전자를 공급사로 밝혔고, 회사마다 얼마나 사는지는 공개하지 않았다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
 ## 공시에서 볼 곳
 

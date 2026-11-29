@@ -95,13 +95,21 @@ study:
 | 자사주 매입(현금) | 0.644 | 0.9 |
 | 배당금 지급(현금) | 4.391 | 6.842 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 브랜드 소비재 제조사
 
 세제·기저귀 같은 생활용품, 음료 원액·완제품, 스낵, 담배와 니코틴 제품을 만든다. 제품마다 병입업자나 도매상의 역할이 다르다.
 
-같은 역할의 기업 · [P&G](/blog/companies/consumer-telecom/procter-gamble/) · [펩시코](/blog/companies/consumer-telecom/pepsico/) · [필립모리스 인터내셔널](/blog/companies/consumer-telecom/philip-morris/)
+**함께 읽기**
 
-음료 · [펩시코](/blog/companies/consumer-telecom/pepsico/)는 미국을 포함한 여러 시장에서 [코카콜라](/blog/companies/consumer-telecom/coca-cola/)를 가장 중요한 음료 경쟁사로 적는다.. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+[P&G](/blog/companies/consumer-telecom/procter-gamble/) · [펩시코](/blog/companies/consumer-telecom/pepsico/) · [필립모리스 인터내셔널](/blog/companies/consumer-telecom/philip-morris/)
+
+### 비교할 제품과 서비스
+
+**음료**
+
+[펩시코](/blog/companies/consumer-telecom/pepsico/)는 미국을 포함한 여러 시장에서 [코카콜라](/blog/companies/consumer-telecom/coca-cola/)를 가장 중요한 음료 경쟁사로 적는다. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
 
 ## 공시에서 볼 곳
 

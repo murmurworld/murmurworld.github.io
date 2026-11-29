@@ -88,15 +88,25 @@ Pension plans and insurers can hire BlackRock to manage assets for a fee. The an
 | Cash from operations | 1.65 | 2.953 |
 | Purchases of property, plant and equipment | 0.245 | 0.316 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Insurance, asset management and custody
 
 An insurer accepts risk for a premium, an asset manager runs a portfolio and a custodian safeguards and accounts for assets.
 
-Companies in this group · [Berkshire Hathaway](/en/blog/companies/financials/berkshire-hathaway/) · [State Street](/en/blog/companies/financials/state-street/)
+**Related company guides**
 
-Buyer [Circle](/en/blog/companies/financials/circle/) reserve fund · Supplier [BlackRock](/en/blog/companies/financials/blackrock/). Management of the government money market fund holding a portion of USDC reserves. The same filing identifies BNY as custodian. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+[Berkshire Hathaway](/en/blog/companies/financials/berkshire-hathaway/) · [State Street](/en/blog/companies/financials/state-street/)
 
-US large-cap index products · [BlackRock](/en/blog/companies/financials/blackrock/)’s iShares IVV and [State Street](/en/blog/companies/financials/state-street/)’s SPDR SPY both use the S&P 500 as their benchmark.. [iShares IVV](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) · [State Street SPY](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)
+### Trading relationships in filings
+
+**Buyer** [Circle](/en/blog/companies/financials/circle/) reserve fund · **Supplier** [BlackRock](/en/blog/companies/financials/blackrock/). Management of the government money market fund holding a portion of USDC reserves. The same filing identifies BNY as custodian. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+
+### Products and services to compare
+
+**US large-cap index products**
+
+[BlackRock](/en/blog/companies/financials/blackrock/)’s iShares IVV and [State Street](/en/blog/companies/financials/state-street/)’s SPDR SPY both use the S&P 500 as their benchmark. [iShares IVV](https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf) · [State Street SPY](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)
 
 ## Where to look in the filing
 

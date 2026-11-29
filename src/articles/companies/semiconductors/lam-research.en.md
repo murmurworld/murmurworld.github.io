@@ -105,15 +105,18 @@ Four customers accounted for approximately 16%, 15%, 12% and 12% of FY2026 reven
 | Share repurchases | 0.976 | 1.025 |
 | Cash dividends | 0.292 | 0.325 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-ASML prints circuit patterns with light. Applied Materials and Lam add or remove material. KLA looks for defects and measures dimensions while a wafer is still in production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [ASML](/en/blog/companies/semiconductors/asml/) · [Applied Materials](/en/blog/companies/semiconductors/applied-materials/) · [KLA](/en/blog/companies/semiconductors/kla/)
+### Tools that build up and etch thin films
+Deposition coats a wafer with a thin film. Etching removes selected material. [Applied Materials](/en/blog/companies/semiconductors/applied-materials/) and Lam Research both sell tools for these processes. · [Applied Materials FY2025 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm) · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
-Buyer Micron, Samsung, SK hynix and TSMC · Supplier Lam Research. Customers named among Lam’s most significant in its FY2026 filing. [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
+### Which chipmakers buy the tools
+Lam names memory companies [Micron](/en/blog/companies/semiconductors/micron/), [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) and [SK hynix](/en/blog/companies/semiconductors/sk-hynix/), and foundry [TSMC](/en/blog/companies/semiconductors/tsmc/), among its significant customers. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
-Deposition and etch equipment · Applied Materials and Lam Research sell tools for adding and removing thin films.. [Applied Materials FY2025 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm) · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
+### Tools for other stages
+[ASML](/en/blog/companies/semiconductors/asml/) sells lithography tools that project circuit patterns. [KLA](/en/blog/companies/semiconductors/kla/) sells tools that look for defects and measure circuit dimensions.
 
 ## Where to look in the filing
 

@@ -110,15 +110,25 @@ Walmart and its affiliates, including Sam’s Club, represented approximately 14
 | Share repurchases | 0.752 | 0.739 |
 | Cash dividends | 5.692 | 5.935 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Branded consumer goods
 
 Household products, beverage concentrates, finished drinks, snacks and nicotine products use different routes to market. An independent bottler may sit between a beverage brand and a retailer.
 
-Companies in this group · [Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/) · [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) · [Philip Morris International](/en/blog/companies/consumer-telecom/philip-morris/)
+**Related company guides**
 
-Buyer [Walmart](/en/blog/companies/consumer-telecom/walmart/) and affiliates · Supplier [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/). Food and beverages. PepsiCo’s FY2025 customer figures include certain concentrate sales through independent bottlers. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+[Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/) · [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) · [Philip Morris International](/en/blog/companies/consumer-telecom/philip-morris/)
 
-Beverages · [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/) identifies [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) as its primary beverage competitor in many markets, including the US.. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+### Trading relationships in filings
+
+**Buyer** [Walmart](/en/blog/companies/consumer-telecom/walmart/) and affiliates · **Supplier** [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/). Food and beverages. PepsiCo’s FY2025 customer figures include certain concentrate sales through independent bottlers. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+
+### Products and services to compare
+
+**Beverages**
+
+[PepsiCo](/en/blog/companies/consumer-telecom/pepsico/) identifies [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) as its primary beverage competitor in many markets, including the US. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
 
 ## Where to look in the filing
 

@@ -102,11 +102,15 @@ Merck supplies medicines through wholesalers including McKesson, Cencora and Car
 | Share repurchases | 3.832 | 2.284 |
 | Cash dividends | 6.158 | 6.348 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Drug and medical device manufacturers
 
 Lilly and Novo overlap in diabetes and obesity. J&J sells both medicines and devices. AbbVie and Merck market multiple lines including immunology and oncology products.
 
-Companies in this group · [Eli Lilly](/en/blog/companies/healthcare/eli-lilly/) · [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) · [Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) · [AbbVie](/en/blog/companies/healthcare/abbvie/)
+**Related company guides**
+
+[Eli Lilly](/en/blog/companies/healthcare/eli-lilly/) · [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) · [Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) · [AbbVie](/en/blog/companies/healthcare/abbvie/)
 
 ## Where to look in the filing
 

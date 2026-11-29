@@ -98,15 +98,25 @@ study:
 | 설비투자(유형자산 취득) | 0.116 | 0.222 |
 | 자사주 매입(현금) | 0 | 0.176 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 구독 소프트웨어와 보안
 
 회사는 노트북·계정의 보안 신호를 살피거나 여러 시스템의 데이터를 연결하기 위해 소프트웨어 이용료를 낸다.
 
-같은 역할의 기업 · [팔로알토 네트웍스](/blog/companies/technology/palo-alto-networks/) · [팔란티어](/blog/companies/technology/palantir/)
+**함께 읽기**
 
-구매자 [크라우드스트라이크](/blog/companies/technology/crowdstrike/) · 공급자 [아마존](/blog/companies/technology/amazon/) · AWS. 팰컨 호스팅에 사용하는 외부 데이터센터 서비스. 자체 시설과 병행한다. [CrowdStrike 2026-07 10-Q](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000031/crwd-20260731.htm)
+[팔로알토 네트웍스](/blog/companies/technology/palo-alto-networks/) · [팔란티어](/blog/companies/technology/palantir/)
 
-보안·컴플라이언스 플랫폼 · 퀄리스는 [크라우드스트라이크](/blog/companies/technology/crowdstrike/)와 [팔로알토 네트웍스](/blog/companies/technology/palo-alto-networks/)를 경쟁사로 열거한다. 방화벽, 엔드포인트 보호 등 개별 품목의 범위는 다르다.. [Qualys 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm)
+### 공시에서 확인한 거래
+
+**구매자** [크라우드스트라이크](/blog/companies/technology/crowdstrike/) · **공급자** [아마존](/blog/companies/technology/amazon/) · AWS. 팰컨 호스팅에 사용하는 외부 데이터센터 서비스. 자체 시설과 병행한다. [CrowdStrike 2026-07 10-Q](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000031/crwd-20260731.htm)
+
+### 비교할 제품과 서비스
+
+**보안·컴플라이언스 플랫폼**
+
+퀄리스는 [크라우드스트라이크](/blog/companies/technology/crowdstrike/)와 [팔로알토 네트웍스](/blog/companies/technology/palo-alto-networks/)를 경쟁사로 열거한다. 방화벽, 엔드포인트 보호 등 개별 품목의 범위는 다르다. [Qualys 2026-09 10-Q](https://www.sec.gov/Archives/edgar/data/1107843/000110784326000044/qlys-20260930.htm)
 
 ## 공시에서 볼 곳
 

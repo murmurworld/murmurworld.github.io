@@ -108,15 +108,15 @@ Two unnamed customers each accounted for 12% of net revenue in the quarter ended
 | Purchases of property, plant and equipment | 0.05 | 0.054 |
 | Share repurchases | 0 | 5 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-TSMC manufactures customer designs. Samsung, SK hynix and Micron make memory, while Sandisk obtains flash wafers through ventures with Kioxia. Intel and Samsung also have foundry businesses. Texas Instruments manufactures most products in-house, while Analog Devices mixes internal and outsourced production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [TSMC](/en/blog/companies/semiconductors/tsmc/) · [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) · [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) · [Micron](/en/blog/companies/semiconductors/micron/) · [Intel](/en/blog/companies/semiconductors/intel/) · [Texas Instruments](/en/blog/companies/semiconductors/texas-instruments/) · [Analog Devices](/en/blog/companies/semiconductors/analog-devices/)
+### NAND and storage
+Sandisk’s NAND retains data even when power is off. [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/), [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) and [Micron](/en/blog/companies/semiconductors/micron/) also sell NAND. They separately sell DRAM, including HBM, which holds data while a machine is running. · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
-Buyer Sandisk · Supplier Business ventures with Kioxia. Substantially all of its flash-memory wafers. [Sandisk 2026-10 10-Q](https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm)
-
-DRAM, HBM and NAND · Samsung, SK hynix and Micron overlap in DRAM and HBM. Sandisk and Kioxia also compete in NAND.. [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
+### Making NAND with Kioxia
+Sandisk obtains substantially all of its flash wafers through joint ventures with Kioxia. The two firms are peers in the NAND market and partners in manufacturing. · [Sandisk 2026-10 10-Q](https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm) · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
 ## Where to look in the filing
 

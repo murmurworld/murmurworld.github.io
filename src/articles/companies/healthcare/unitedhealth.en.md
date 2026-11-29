@@ -106,7 +106,9 @@ Premiums from the U.S. Centers for Medicare & Medicaid Services represented 44% 
 | Share repurchases | 5.545 | 5.031 |
 | Cash dividends | 5.914 | 6.17 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Insurance and pharmacy benefits
 
 UnitedHealthcare provides coverage. Optum Rx administers pharmacy networks and formularies. These are distinct roles inside the same group.
 

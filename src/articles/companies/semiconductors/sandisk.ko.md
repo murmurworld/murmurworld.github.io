@@ -108,15 +108,15 @@ NAND 플래시 기반 SSD·내장 저장장치·메모리 카드·USB 드라이�
 | 설비투자(유형자산 취득) | 0.05 | 0.054 |
 | 자사주 매입(현금) | 0 | 5 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-메모리·위탁 생산·자기 공장의 세 갈래를 본다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [TSMC](/blog/companies/semiconductors/tsmc/) · [삼성전자](/blog/companies/semiconductors/samsung-electronics/) · [SK하이닉스](/blog/companies/semiconductors/sk-hynix/) · [마이크론](/blog/companies/semiconductors/micron/) · [인텔](/blog/companies/semiconductors/intel/) · [텍사스 인스트루먼트](/blog/companies/semiconductors/texas-instruments/) · [아날로그디바이스](/blog/companies/semiconductors/analog-devices/)
+### 낸드와 저장장치
+샌디스크의 낸드는 전원을 꺼도 데이터를 저장한다. [삼성전자](/blog/companies/semiconductors/samsung-electronics/), [SK하이닉스](/blog/companies/semiconductors/sk-hynix/), [마이크론](/blog/companies/semiconductors/micron/)도 낸드를 판다. 이 회사들은 컴퓨터가 켜진 동안 데이터를 담는 DRAM과 그 한 종류인 HBM에도 제품이 있다. · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
-구매자 샌디스크 · 공급자 키옥시아와의 합작사업. 플래시 웨이퍼 [Sandisk 2026-10 10-Q](https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm)
-
-메모리 · 삼성·하이닉스·마이크론. [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
+### 키옥시아와 함께 만드는 낸드
+샌디스크는 키옥시아와의 합작 사업에서 플래시 웨이퍼 대부분을 조달한다. 키옥시아는 낸드 시장에서 비교할 회사이면서 함께 생산하는 상대다. · [Sandisk 2026-10 10-Q](https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm) · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
 ## 공시에서 볼 곳
 

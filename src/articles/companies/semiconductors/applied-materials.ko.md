@@ -91,13 +91,15 @@ study:
 | 자사주 매입(현금) | 2.189 | 3.823 | 4.895 | 3.177 |
 | 배당금 지급(현금) | 0.975 | 1.192 | 1.384 | 1.571 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-칩 공장은 여러 단계의 장비를 쓴다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [ASML](/blog/companies/semiconductors/asml/) · [램리서치](/blog/companies/semiconductors/lam-research/) · [KLA](/blog/companies/semiconductors/kla/)
+### 박막을 쌓고 깎는 장비
+박막을 입히는 증착과 필요한 부분을 깎는 식각에서 [램리서치](/blog/companies/semiconductors/lam-research/)와 제품이 겹친다. 어플라이드는 웨이퍼 표면을 평평하게 만드는 연마 장비도 판다. · [Applied Materials FY2025 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm) · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
-증착·식각 · 어플라이드·램리서치. [Applied Materials FY2025 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm) · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
+### 회로를 새기고 확인하는 장비
+[ASML](/blog/companies/semiconductors/asml/)은 빛으로 회로 패턴을 옮기는 노광 장비를, [KLA](/blog/companies/semiconductors/kla/)는 제조 중 생긴 결함을 찾고 회로 치수를 재는 장비를 판다. 칩 공장은 여러 공정의 장비를 함께 쓴다.
 
 ## 공시에서 볼 곳
 

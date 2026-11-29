@@ -86,13 +86,17 @@ Institutions use Circle for issuance, redemption and payment infrastructure. Res
 | Cash from operations | 0.293 | 0.523 |
 | Purchases of property, plant and equipment | 0.011 | 0.03 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Stablecoin issuance
 
 Circle issues and redeems USDC. External partners help manage the reserve fund and distribute the stablecoin.
 
-Buyer [Circle](/en/blog/companies/financials/circle/) reserve fund · Supplier [BlackRock](/en/blog/companies/financials/blackrock/). Management of the government money market fund holding a portion of USDC reserves. The same filing identifies BNY as custodian. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+### Trading relationships in filings
 
-Buyer [Circle](/en/blog/companies/financials/circle/) · Supplier Coinbase. Distribution payments under an agreement that takes reserve income and balances held on each platform into account. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+**Buyer** [Circle](/en/blog/companies/financials/circle/) reserve fund · **Supplier** [BlackRock](/en/blog/companies/financials/blackrock/). Management of the government money market fund holding a portion of USDC reserves. The same filing identifies BNY as custodian. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+
+**Buyer** [Circle](/en/blog/companies/financials/circle/) · **Supplier** Coinbase. Distribution payments under an agreement that takes reserve income and balances held on each platform into account. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
 
 ## Where to look in the filing
 

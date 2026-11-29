@@ -86,13 +86,17 @@ USDC 같은 스테이블코인 네트워크를 운영하며, 매출은 주로 �
 | 영업현금흐름 | 0.293 | 0.523 |
 | 설비투자(유형자산 취득) | 0.011 | 0.03 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 스테이블코인 발행
 
 서클은 USDC를 발행하고 상환한다. 준비금 펀드 운용과 유통은 외부 파트너에게 맡기는 부분이 있다.
 
-구매자 [서클](/blog/companies/financials/circle/)의 준비금 펀드 · 공급자 [블랙록](/blog/companies/financials/blackrock/). USDC 준비금 일부를 담는 정부형 단기금융펀드 운용. 같은 공시에 수탁사는 BNY라고 적혀 있다. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+### 공시에서 확인한 거래
 
-구매자 [서클](/blog/companies/financials/circle/) · 공급자 코인베이스. 유통 관련 비용. 계약에서 준비금 수익과 플랫폼별 잔액 등을 반영해 지급액을 정한다. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+**구매자** [서클](/blog/companies/financials/circle/)의 준비금 펀드 · **공급자** [블랙록](/blog/companies/financials/blackrock/). USDC 준비금 일부를 담는 정부형 단기금융펀드 운용. 같은 공시에 수탁사는 BNY라고 적혀 있다. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
+
+**구매자** [서클](/blog/companies/financials/circle/) · **공급자** 코인베이스. 유통 관련 비용. 계약에서 준비금 수익과 플랫폼별 잔액 등을 반영해 지급액을 정한다. [Circle 2025 10-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000062/crcl-20251231.htm)
 
 ## 공시에서 볼 곳
 

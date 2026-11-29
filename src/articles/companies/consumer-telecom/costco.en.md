@@ -89,11 +89,15 @@ A Costco member pays for two different things. Merchandise purchases generate sa
 | Share repurchases | 0.7 | 0.903 | 0.848 |
 | Cash dividends | 9.041 | 2.183 | 2.458 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Retailers and marketplaces
 
 Walmart and Costco purchase goods for resale. Home Depot specializes in home improvement and serves tradespeople as well as households. Alibaba operates marketplaces that collect merchant service fees.
 
-Companies in this group · [Walmart](/en/blog/companies/consumer-telecom/walmart/) · [Home Depot](/en/blog/companies/consumer-telecom/home-depot/) · [Alibaba](/en/blog/companies/consumer-telecom/alibaba/)
+**Related company guides**
+
+[Walmart](/en/blog/companies/consumer-telecom/walmart/) · [Home Depot](/en/blog/companies/consumer-telecom/home-depot/) · [Alibaba](/en/blog/companies/consumer-telecom/alibaba/)
 
 ## Where to look in the filing
 

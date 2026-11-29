@@ -87,11 +87,15 @@ In the third quarter of 2026, customer A accounted for 16.6% and customer B for 
 | Purchases of property, plant and equipment | 13.846 | 48.069 |
 | Share repurchases | 0.525 | 4.426 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Aerospace equipment and space services
 
 Engine and aircraft system suppliers serve airframers and airlines. SpaceX sells launch services and access to its satellite communications network.
 
-Companies in this group · [GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/) · [RTX](/en/blog/companies/industry-energy-materials/rtx/)
+**Related company guides**
+
+[GE Aerospace](/en/blog/companies/industry-energy-materials/ge-aerospace/) · [RTX](/en/blog/companies/industry-energy-materials/rtx/)
 
 ## Where to look in the filing
 

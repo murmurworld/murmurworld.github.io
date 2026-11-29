@@ -112,13 +112,21 @@ study:
 | 자사주 매입(현금) | 2.6 | 4.334 |
 | 배당금 지급(현금) | 4.038 | 4.635 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 약과 의료기기를 만드는 회사
 
 릴리와 노보 노디스크는 당뇨·비만 영역에서 경쟁한다. 존슨앤드존슨은 의약품과 의료기기를, 애브비와 머크는 각각 면역질환·암 치료제 등 여러 의약품을 판다.
 
-같은 역할의 기업 · [노보 노디스크](/blog/companies/healthcare/novo-nordisk/) · [존슨앤드존슨](/blog/companies/healthcare/johnson-johnson/) · [애브비](/blog/companies/healthcare/abbvie/) · [머크](/blog/companies/healthcare/merck/)
+**함께 읽기**
 
-비만 치료제 · [노보 노디스크](/blog/companies/healthcare/novo-nordisk/)의 위고비와 [일라이 릴리](/blog/companies/healthcare/eli-lilly/)의 젭바운드는 같은 치료 영역에서 경쟁하는 별도 제품이다.. [Skye Bioscience 2025 10-K](https://www.sec.gov/Archives/edgar/data/1516551/000162828026025370/skye-20251231x10k1.pdf) · [Eli Lilly 2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
+[노보 노디스크](/blog/companies/healthcare/novo-nordisk/) · [존슨앤드존슨](/blog/companies/healthcare/johnson-johnson/) · [애브비](/blog/companies/healthcare/abbvie/) · [머크](/blog/companies/healthcare/merck/)
+
+### 비교할 제품과 서비스
+
+**비만 치료제**
+
+[노보 노디스크](/blog/companies/healthcare/novo-nordisk/)의 위고비와 [일라이 릴리](/blog/companies/healthcare/eli-lilly/)의 젭바운드는 같은 치료 영역에서 경쟁하는 별도 제품이다. [Skye Bioscience 2025 10-K](https://www.sec.gov/Archives/edgar/data/1516551/000162828026025370/skye-20251231x10k1.pdf) · [Eli Lilly 2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
 
 ## 공시에서 볼 곳
 

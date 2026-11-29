@@ -88,13 +88,21 @@ study:
 | 자사주 매입(현금) | 16.713 | 18.316 | 20.451 |
 | 배당금 지급(현금) | 4.217 | 4.634 | 5.112 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 결제망
 
 가맹점 쪽 금융사와 카드 발급사 사이에 승인·청산 메시지를 보낸다.
 
-같은 역할의 기업 · [마스터카드](/blog/companies/financials/mastercard/)
+**함께 읽기**
 
-카드 결제 메시지 처리 · [비자](/blog/companies/financials/visa/)와 [마스터카드](/blog/companies/financials/mastercard/)는 발급사와 가맹점의 참여를 두고 경쟁한다.. [Visa FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm) · [Mastercard 2025 10-K](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000025/ma12312025-10xkasfiled.pdf)
+[마스터카드](/blog/companies/financials/mastercard/)
+
+### 비교할 제품과 서비스
+
+**카드 결제 메시지 처리**
+
+[비자](/blog/companies/financials/visa/)와 [마스터카드](/blog/companies/financials/mastercard/)는 발급사와 가맹점의 참여를 두고 경쟁한다. [Visa FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm) · [Mastercard 2025 10-K](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000025/ma12312025-10xkasfiled.pdf)
 
 ## 공시에서 볼 곳
 

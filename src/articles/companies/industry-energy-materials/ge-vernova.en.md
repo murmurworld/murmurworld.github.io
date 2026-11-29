@@ -104,11 +104,15 @@ GE Vernova sells gas turbines to utilities, independent power producers and indu
 | Share repurchases | 2.241 | 5.296 |
 | Cash dividends | 0.207 | 0.406 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Machinery, industrial gas and grid equipment
 
 Machines and industrial gases are inputs to mines and factories. Generating power in a turbine is a different job from transforming voltage or transporting electricity through a grid.
 
-Companies in this group · [Caterpillar](/en/blog/companies/industry-energy-materials/caterpillar/) · [Linde](/en/blog/companies/industry-energy-materials/linde/)
+**Related company guides**
+
+[Caterpillar](/en/blog/companies/industry-energy-materials/caterpillar/) · [Linde](/en/blog/companies/industry-energy-materials/linde/)
 
 ## Where to look in the filing
 

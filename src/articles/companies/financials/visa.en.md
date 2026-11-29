@@ -88,13 +88,21 @@ Visa reported one client at 11% of total net revenue in each of the fiscal years
 | Share repurchases | 16.713 | 18.316 | 20.451 |
 | Cash dividends | 4.217 | 4.634 | 5.112 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Payment networks
 
 Networks connect the merchant’s financial institution to the issuer for authorization and clearing.
 
-Companies in this group · [Mastercard](/en/blog/companies/financials/mastercard/)
+**Related company guides**
 
-Card payment networks · [Visa](/en/blog/companies/financials/visa/) and [Mastercard](/en/blog/companies/financials/mastercard/) compete for issuer portfolios and acceptance by sellers.. [Visa FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm) · [Mastercard 2025 10-K](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000025/ma12312025-10xkasfiled.pdf)
+[Mastercard](/en/blog/companies/financials/mastercard/)
+
+### Products and services to compare
+
+**Card payment networks**
+
+[Visa](/en/blog/companies/financials/visa/) and [Mastercard](/en/blog/companies/financials/mastercard/) compete for issuer portfolios and acceptance by sellers. [Visa FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm) · [Mastercard 2025 10-K](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000025/ma12312025-10xkasfiled.pdf)
 
 ## Where to look in the filing
 

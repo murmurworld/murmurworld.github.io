@@ -108,11 +108,18 @@ ASML’s largest customer generated 23.9% of 2025 net sales. The two largest tog
 | Operating income | 7.87 | 11.787 |
 | Net income attributable to the parent | 6.77 | 10.635 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-ASML prints circuit patterns with light. Applied Materials and Lam add or remove material. KLA looks for defects and measures dimensions while a wafer is still in production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [Applied Materials](/en/blog/companies/semiconductors/applied-materials/) · [Lam Research](/en/blog/companies/semiconductors/lam-research/) · [KLA](/en/blog/companies/semiconductors/kla/)
+### Lithography prints the pattern
+ASML tools use light to project a circuit pattern onto a light-sensitive coating on the wafer. Chip fabs repeat this step across multiple layers.
+
+### Deposition and etching add and remove material
+[Applied Materials](/en/blog/companies/semiconductors/applied-materials/) and [Lam Research](/en/blog/companies/semiconductors/lam-research/) sell tools that lay thin films on the wafer or remove material to form the intended pattern.
+
+### Inspection and measurement check the work
+[KLA](/en/blog/companies/semiconductors/kla/) sells tools that find defects during fabrication and measure whether printed circuit features match the intended dimensions.
 
 ## Where to look in the filing
 

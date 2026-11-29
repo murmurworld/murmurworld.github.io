@@ -102,11 +102,15 @@ iPhone·Mac·iPad·웨어러블 같은 기기를 팔고, 광고·AppleCare·디�
 | 자사주 매입(현금) | 94.949 | 90.711 | 86.39 |
 | 배당금 지급(현금) | 15.234 | 15.421 | 15.721 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 기기·서버 부품·네트워크
 
 애플은 완성된 기기를, 씨게이트는 데이터를 오래 보관하는 디스크를, 시스코는 장비 사이로 데이터를 보내는 스위치와 라우터를 판다. 세 회사가 서로에게 직접 납품한다는 뜻은 아니다.
 
-같은 역할의 기업 · [씨게이트](/blog/companies/technology/seagate/) · [시스코](/blog/companies/technology/cisco/)
+**함께 읽기**
+
+[씨게이트](/blog/companies/technology/seagate/) · [시스코](/blog/companies/technology/cisco/)
 
 ## 공시에서 볼 곳
 

@@ -118,27 +118,19 @@ Amounts are estimates calculated from disclosed mix percentages and can differ t
 | Operating income | 1,371.189 | 2,302.014 |
 | Net income attributable to the parent | 1,212.139 | 2,042.106 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-TSMC manufactures customer designs. Samsung, SK hynix and Micron make memory, while Sandisk obtains flash wafers through ventures with Kioxia. Intel and Samsung also have foundry businesses. Texas Instruments manufactures most products in-house, while Analog Devices mixes internal and outsourced production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) · [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) · [Micron](/en/blog/companies/semiconductors/micron/) · [Sandisk](/en/blog/companies/semiconductors/sandisk/) · [Intel](/en/blog/companies/semiconductors/intel/) · [Texas Instruments](/en/blog/companies/semiconductors/texas-instruments/) · [Analog Devices](/en/blog/companies/semiconductors/analog-devices/)
+### Contract chipmaking (foundry)
+TSMC focuses on making chips that customers design. [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) and [Intel](/en/blog/companies/semiconductors/intel/) also offer contract manufacturing to outside customers. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-Buyer NVIDIA · Supplier TSMC and Samsung. Manufacturing semiconductor wafers [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### Who sends designs to TSMC
+- [NVIDIA](/en/blog/companies/semiconductors/nvidia/) and [AMD](/en/blog/companies/semiconductors/amd/) design processors, and [Qualcomm](/en/blog/companies/semiconductors/qualcomm/) designs mobile semiconductors. All three name TSMC as a wafer foundry in their filings. AMD also uses GlobalFoundries, UMC and Samsung for portions of its manufacturing. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
+- [Broadcom](/en/blog/companies/semiconductors/broadcom/) sourced about 95% of its outsourced wafers from TSMC in FY2025. [Analog Devices](/en/blog/companies/semiconductors/analog-devices/) buys more than half of its wafer needs from outside foundries including TSMC. · [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
-Buyer AMD · Supplier TSMC and other foundries. Wafer fabrication. The filing also identifies GlobalFoundries, UMC and Samsung for parts of its manufacturing footprint. [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
-
-Buyer Broadcom · Supplier TSMC. About 95% of wafers produced by its contract manufacturers in FY2025 came from TSMC. [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)
-
-Buyer Qualcomm · Supplier TSMC, Samsung and GlobalFoundries. Primary foundry suppliers for wafer fabrication. [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
-
-Buyer Analog Devices · Supplier Outside foundries including TSMC. More than half of wafer requirements are sourced externally. [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
-
-Buyer Micron, Samsung, SK hynix and TSMC · Supplier Lam Research. Customers named among Lam’s most significant in its FY2026 filing. [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
-
-Buyer TSMC · Supplier KLA. Process-control supplier KLA identifies TSMC as a customer above its 10% threshold. [KLA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
-
-Foundry manufacturing · TSMC and Samsung serve the same fabless buyers. Intel offers external foundry services.. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
+### Who supplies the fabs
+[Lam Research](/en/blog/companies/semiconductors/lam-research/) sells tools that add or etch films. [KLA](/en/blog/companies/semiconductors/kla/) sells tools that find defects and measure features. Both companies name TSMC as a customer. TSMC accounted for more than 10% of KLA’s revenue. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm) · [KLA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
 
 ## Where to look in the filing
 

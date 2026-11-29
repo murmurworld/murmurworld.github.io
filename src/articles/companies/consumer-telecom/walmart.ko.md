@@ -110,15 +110,21 @@ study:
 | 자사주 매입(현금) | 7.008 | 7.83 |
 | 배당금 지급(현금) | 5.63 | 5.913 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 유통·판매 채널
 
 월마트와 코스트코는 물건을 매입해 재판매한다. 홈디포는 주택 자재와 시공업자 고객의 비중이 크다. 알리바바 마켓플레이스는 다른 상인의 거래를 중개해 서비스 수입도 받는다.
 
-같은 역할의 기업 · [코스트코](/blog/companies/consumer-telecom/costco/) · [홈디포](/blog/companies/consumer-telecom/home-depot/) · [알리바바](/blog/companies/consumer-telecom/alibaba/)
+**함께 읽기**
 
-구매자 [월마트](/blog/companies/consumer-telecom/walmart/)와 계열사 · 공급자 [펩시코](/blog/companies/consumer-telecom/pepsico/). 음료·스낵 등. FY2025 공시는 독립 병입업자를 경유한 일부 원액 매출까지 포함해 집계한다. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+[코스트코](/blog/companies/consumer-telecom/costco/) · [홈디포](/blog/companies/consumer-telecom/home-depot/) · [알리바바](/blog/companies/consumer-telecom/alibaba/)
 
-구매자 [월마트](/blog/companies/consumer-telecom/walmart/)와 계열사 · 공급자 [P&G](/blog/companies/consumer-telecom/procter-gamble/). 브랜드 소비재. P&G의 FY2026 연결 공시는 월마트를 최대 고객으로 밝힌다. [P&G FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)
+### 공시에서 확인한 거래
+
+**구매자** [월마트](/blog/companies/consumer-telecom/walmart/)와 계열사 · **공급자** [펩시코](/blog/companies/consumer-telecom/pepsico/). 음료·스낵 등. FY2025 공시는 독립 병입업자를 경유한 일부 원액 매출까지 포함해 집계한다. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+
+**구매자** [월마트](/blog/companies/consumer-telecom/walmart/)와 계열사 · **공급자** [P&G](/blog/companies/consumer-telecom/procter-gamble/). 브랜드 소비재. P&G의 FY2026 연결 공시는 월마트를 최대 고객으로 밝힌다. [P&G FY2026 10-K](https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm)
 
 ## 공시에서 볼 곳
 

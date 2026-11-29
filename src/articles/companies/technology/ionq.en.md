@@ -85,11 +85,15 @@ Through 2025 the issuer reported one segment. The reporting perimeter changed af
 | Cash from operations | -0.209 | -0.57 |
 | Purchases of property, plant and equipment | 0.008 | 0.035 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Cloud infrastructure and computing
 
 Cloud customers can rent computing and storage in metered units. IonQ also makes quantum computers accessible through cloud marketplaces.
 
-Companies in this group · [Amazon](/en/blog/companies/technology/amazon/) · [Microsoft](/en/blog/companies/technology/microsoft/) · [Alphabet](/en/blog/companies/technology/alphabet/) · [Oracle](/en/blog/companies/technology/oracle/)
+**Related company guides**
+
+[Amazon](/en/blog/companies/technology/amazon/) · [Microsoft](/en/blog/companies/technology/microsoft/) · [Alphabet](/en/blog/companies/technology/alphabet/) · [Oracle](/en/blog/companies/technology/oracle/)
 
 ## Where to look in the filing
 

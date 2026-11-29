@@ -95,11 +95,15 @@ No individual customer reached 10% of revenue in 2023–2025. [10-K](https://www
 | Cash from operations | 2.657 | 3.589 |
 | Share repurchases | 1.774 | 2.811 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Advertising platforms
 
 Meta sells access to audiences in its apps, while AppLovin supplies technology for matching ad demand with available inventory. Alphabet also sells ads in Search and YouTube.
 
-Companies in this group · [Meta](/en/blog/companies/technology/meta/)
+**Related company guides**
+
+[Meta](/en/blog/companies/technology/meta/)
 
 ## Where to look in the filing
 

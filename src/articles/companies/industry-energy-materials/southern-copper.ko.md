@@ -89,11 +89,15 @@ study:
 | 설비투자(유형자산 취득) | 0.903 | 1.381 |
 | 배당금 지급(현금) | 1.754 | 2.563 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 광석·금속 생산
 
 철광석, 구리, 금은 같은 단위로 비교할 수 없다. 구리도 정광은 구리를 포함한 중간재, 캐소드는 제련·정련한 고순도 금속이다.
 
-같은 역할의 기업 · [BHP](/blog/companies/industry-energy-materials/bhp/) · [리오틴토](/blog/companies/industry-energy-materials/rio-tinto/) · [뉴몬트](/blog/companies/industry-energy-materials/newmont/)
+**함께 읽기**
+
+[BHP](/blog/companies/industry-energy-materials/bhp/) · [리오틴토](/blog/companies/industry-energy-materials/rio-tinto/) · [뉴몬트](/blog/companies/industry-energy-materials/newmont/)
 
 ## 공시에서 볼 곳
 

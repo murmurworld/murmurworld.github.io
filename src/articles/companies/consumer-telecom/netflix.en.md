@@ -95,11 +95,15 @@ Netflix earns most of its revenue from monthly membership fees. It also sells ad
 | Purchases of property, plant and equipment | 0.449 | 0.694 |
 | Share repurchases | 7.048 | 10.782 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Content and streaming
 
 Netflix and Disney sell subscriptions and advertising on ad-supported services. Disney also earns revenue from businesses such as theme parks.
 
-Companies in this group · [Disney](/en/blog/companies/consumer-telecom/disney/)
+**Related company guides**
+
+[Disney](/en/blog/companies/consumer-telecom/disney/)
 
 ## Where to look in the filing
 

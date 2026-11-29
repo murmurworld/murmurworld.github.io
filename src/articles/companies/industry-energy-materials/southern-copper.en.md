@@ -89,11 +89,15 @@ Southern Copper's largest customer represented 8.7% of 2025 sales, and the five 
 | Purchases of property, plant and equipment | 0.903 | 1.381 |
 | Cash dividends | 1.754 | 2.563 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Mining and metals
 
 Iron ore, copper and gold are sold as different products. Even within copper, concentrate is an intermediate containing copper, while a cathode is refined metal.
 
-Companies in this group · [BHP](/en/blog/companies/industry-energy-materials/bhp/) · [Rio Tinto](/en/blog/companies/industry-energy-materials/rio-tinto/) · [Newmont](/en/blog/companies/industry-energy-materials/newmont/)
+**Related company guides**
+
+[BHP](/en/blog/companies/industry-energy-materials/bhp/) · [Rio Tinto](/en/blog/companies/industry-energy-materials/rio-tinto/) · [Newmont](/en/blog/companies/industry-energy-materials/newmont/)
 
 ## Where to look in the filing
 

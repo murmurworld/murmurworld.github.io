@@ -81,15 +81,25 @@ study:
 | 매출 | 136.419 | 168.472 |
 | 순이익(지배주주) | 10.221 | 19.511 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 연료를 생산하고 가공하는 회사
 
 탐사·생산은 원유·가스를 생산한다. 정유는 원유를 제품으로 바꾸고, LNG는 천연가스를 액화해 선박으로 옮긴다. 회사마다 맡는 단계가 다르다.
 
-같은 역할의 기업 · [엑슨모빌](/blog/companies/industry-energy-materials/exxonmobil/) · [셰브런](/blog/companies/industry-energy-materials/chevron/) · [셸](/blog/companies/industry-energy-materials/shell/) · [코노코필립스](/blog/companies/industry-energy-materials/conocophillips/)
+**함께 읽기**
 
-구매자 [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/) · 공급자 리오그란데 LNG 4호 트레인 프로젝트. 2025년 공시는 투자결정과 함께 연 150만 톤 인수 약정을 설명한다. 이미 인도한 물량을 뜻하지 않는다. [TotalEnergies 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm)
+[엑슨모빌](/blog/companies/industry-energy-materials/exxonmobil/) · [셰브런](/blog/companies/industry-energy-materials/chevron/) · [셸](/blog/companies/industry-energy-materials/shell/) · [코노코필립스](/blog/companies/industry-energy-materials/conocophillips/)
 
-액화천연가스 · [셸](/blog/companies/industry-energy-materials/shell/)과 [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/)는 통합 가스 사업에서 LNG를 판매한다. 액화시설의 자체 생산량과 사들여 다시 파는 양은 다르다.. [Shell 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm) · [TotalEnergies 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm)
+### 공시에서 확인한 거래
+
+**구매자** [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/) · **공급자** 리오그란데 LNG 4호 트레인 프로젝트. 2025년 공시는 투자결정과 함께 연 150만 톤 인수 약정을 설명한다. 이미 인도한 물량을 뜻하지 않는다. [TotalEnergies 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm)
+
+### 비교할 제품과 서비스
+
+**액화천연가스**
+
+[셸](/blog/companies/industry-energy-materials/shell/)과 [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/)는 통합 가스 사업에서 LNG를 판매한다. 액화시설의 자체 생산량과 사들여 다시 파는 양은 다르다. [Shell 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm) · [TotalEnergies 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm)
 
 ## 공시에서 볼 곳
 

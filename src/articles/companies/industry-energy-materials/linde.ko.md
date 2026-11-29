@@ -129,11 +129,15 @@ study:
 | 자사주 매입(현금) | 3.211 | 2.632 |
 | 배당금 지급(현금) | 2.113 | 2.214 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 산업 장비·가스·전력망
 
 장비·산업가스는 광산과 공장의 투입물이다. 발전기와 터빈으로 전기를 만드는 일, 변압·송전 설비로 전기를 보내는 일도 구분한다.
 
-같은 역할의 기업 · [캐터필러](/blog/companies/industry-energy-materials/caterpillar/) · [GE 버노바](/blog/companies/industry-energy-materials/ge-vernova/)
+**함께 읽기**
+
+[캐터필러](/blog/companies/industry-energy-materials/caterpillar/) · [GE 버노바](/blog/companies/industry-energy-materials/ge-vernova/)
 
 ## 공시에서 볼 곳
 

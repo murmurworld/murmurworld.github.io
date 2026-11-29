@@ -129,17 +129,18 @@ Three direct customers accounted for 16%, 15% and 13% of first-half FY2027 reven
 | Share repurchases | 36.271 | 61.166 |
 | Cash dividends | 0.732 | 12.316 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-NVIDIA, AMD and Qualcomm outsource wafer production. Broadcom relies principally on external foundries but also operates some manufacturing facilities.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [AMD](/en/blog/companies/semiconductors/amd/) · [Broadcom](/en/blog/companies/semiconductors/broadcom/) · [Qualcomm](/en/blog/companies/semiconductors/qualcomm/)
+### AI accelerators
+Accelerators from [AMD](/en/blog/companies/semiconductors/amd/) and NVIDIA are used to train and run AI models in data centers. [Intel](/en/blog/companies/semiconductors/intel/) entered this market with Gaudi, and some cloud operators design their own accelerators. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-Buyer NVIDIA · Supplier TSMC and Samsung. Manufacturing semiconductor wafers [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### Who makes the chips
+NVIDIA designs the processors. Foundries such as [TSMC](/en/blog/companies/semiconductors/tsmc/) and [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) fabricate them on wafers. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
-Buyer NVIDIA · Supplier SK hynix, Micron and Samsung. Memory purchases. NVIDIA identifies its suppliers without assigning a volume to each. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
-
-Data-center accelerators · NVIDIA, AMD and Intel. NVIDIA also names cloud operators designing their own chips.. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### Who supplies the memory
+Processors need nearby memory that can deliver data quickly. NVIDIA names [SK hynix](/en/blog/companies/semiconductors/sk-hynix/), [Micron](/en/blog/companies/semiconductors/micron/) and Samsung as suppliers and does not disclose the volume it buys from each. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
 ## Where to look in the filing
 

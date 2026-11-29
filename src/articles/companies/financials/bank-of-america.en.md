@@ -98,11 +98,15 @@ Bank of America serves households, small businesses, large companies and governm
 | Share repurchases | 15.123 | 19.251 |
 | Cash dividends | 7.203 | 7.573 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Banks and card issuers
 
 Banks take deposits and make loans. Card-issuing subsidiaries manage cardholder credit and repayment.
 
-Companies in this group · [JPMorgan Chase](/en/blog/companies/financials/jpmorgan/) · [Shinhan Financial Group](/en/blog/companies/financials/shinhan/) · [KB Financial Group](/en/blog/companies/financials/kb-financial/)
+**Related company guides**
+
+[JPMorgan Chase](/en/blog/companies/financials/jpmorgan/) · [Shinhan Financial Group](/en/blog/companies/financials/shinhan/) · [KB Financial Group](/en/blog/companies/financials/kb-financial/)
 
 ## Where to look in the filing
 

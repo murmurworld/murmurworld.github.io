@@ -113,13 +113,15 @@ KLA identifies TSMC in its table of customers exceeding 10% of FY2026 revenue, p
 | Share repurchases | 0.545 | 0.936 |
 | Cash dividends | 0.254 | 0.305 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-ASML prints circuit patterns with light. Applied Materials and Lam add or remove material. KLA looks for defects and measures dimensions while a wafer is still in production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [ASML](/en/blog/companies/semiconductors/asml/) · [Applied Materials](/en/blog/companies/semiconductors/applied-materials/) · [Lam Research](/en/blog/companies/semiconductors/lam-research/)
+### Inspection and measurement
+KLA tools check wafers for defects and measure whether circuit features match their intended dimensions. KLA identifies [TSMC](/en/blog/companies/semiconductors/tsmc/) as a customer accounting for more than 10% of its revenue. · [KLA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
 
-Buyer TSMC · Supplier KLA. Process-control supplier KLA identifies TSMC as a customer above its 10% threshold. [KLA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
+### The tools that form the circuits
+[ASML](/en/blog/companies/semiconductors/asml/) equipment projects circuit patterns with light. [Applied Materials](/en/blog/companies/semiconductors/applied-materials/) and [Lam Research](/en/blog/companies/semiconductors/lam-research/) sell tools that add or etch thin films. Fabs inspect and measure wafers as they move through those stages.
 
 ## Where to look in the filing
 

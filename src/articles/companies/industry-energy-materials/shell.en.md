@@ -84,13 +84,21 @@ Shell can supply LNG it produces and LNG it buys. A ten-year offtake agreement e
 | Revenue | 202.793 | 257.203 |
 | Net income attributable to the parent | 13.703 | 28.573 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Oil, gas and fuels
 
 Upstream businesses sell oil and gas. Refineries turn crude into products, while LNG plants liquefy gas for shipment. The integrated companies operate across more of those stages than a producer concentrated upstream.
 
-Companies in this group · [ExxonMobil](/en/blog/companies/industry-energy-materials/exxonmobil/) · [Chevron](/en/blog/companies/industry-energy-materials/chevron/) · [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/) · [ConocoPhillips](/en/blog/companies/industry-energy-materials/conocophillips/)
+**Related company guides**
 
-Liquefied natural gas · [Shell](/en/blog/companies/industry-energy-materials/shell/) and [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/) sell LNG. Sales volumes and the amount liquefied at a company’s own facilities measure different activities.. [Shell 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm) · [TotalEnergies 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm)
+[ExxonMobil](/en/blog/companies/industry-energy-materials/exxonmobil/) · [Chevron](/en/blog/companies/industry-energy-materials/chevron/) · [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/) · [ConocoPhillips](/en/blog/companies/industry-energy-materials/conocophillips/)
+
+### Products and services to compare
+
+**Liquefied natural gas**
+
+[Shell](/en/blog/companies/industry-energy-materials/shell/) and [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/) sell LNG. Sales volumes and the amount liquefied at a company’s own facilities measure different activities. [Shell 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm) · [TotalEnergies 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm)
 
 ## Where to look in the filing
 

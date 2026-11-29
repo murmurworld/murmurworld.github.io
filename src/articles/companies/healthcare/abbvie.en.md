@@ -138,17 +138,27 @@ AbbVie says McKesson, Cardinal Health and Cencora accounted for substantially al
 | Share repurchases | 0.977 | 1.503 |
 | Cash dividends | 8.746 | 9.227 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Drug and medical device manufacturers
 
 Lilly and Novo overlap in diabetes and obesity. J&J sells both medicines and devices. AbbVie and Merck market multiple lines including immunology and oncology products.
 
-Companies in this group · [Eli Lilly](/en/blog/companies/healthcare/eli-lilly/) · [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) · [Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) · [Merck & Co.](/en/blog/companies/healthcare/merck/)
+**Related company guides**
 
-Buyer McKesson, Cardinal Health and Cencora · Supplier [AbbVie](/en/blog/companies/healthcare/abbvie/). US pharmaceutical wholesale distribution. The 2025 filing names all three counterparties. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+[Eli Lilly](/en/blog/companies/healthcare/eli-lilly/) · [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) · [Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) · [Merck & Co.](/en/blog/companies/healthcare/merck/)
 
-Buyer Janssen ([Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) group, outside the US) · Supplier Pharmacyclics ([AbbVie](/en/blog/companies/healthcare/abbvie/) group). Collaboration and license for Imbruvica: Janssen has exclusive commercialization rights outside the US and shares pretax profits and losses under the agreement. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+### Trading relationships in filings
 
-Adalimumab biologics · The FDA identifies Amgen’s Amjevita as a biosimilar to Humira from [AbbVie](/en/blog/companies/healthcare/abbvie/).. [FDA · Amjevita](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761024s027lbl.pdf) · [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+**Buyer** McKesson, Cardinal Health and Cencora · **Supplier** [AbbVie](/en/blog/companies/healthcare/abbvie/). US pharmaceutical wholesale distribution. The 2025 filing names all three counterparties. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+
+**Buyer** Janssen ([Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) group, outside the US) · **Supplier** Pharmacyclics ([AbbVie](/en/blog/companies/healthcare/abbvie/) group). Collaboration and license for Imbruvica: Janssen has exclusive commercialization rights outside the US and shares pretax profits and losses under the agreement. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+
+### Products and services to compare
+
+**Adalimumab biologics**
+
+The FDA identifies Amgen’s Amjevita as a biosimilar to Humira from [AbbVie](/en/blog/companies/healthcare/abbvie/). [FDA · Amjevita](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761024s027lbl.pdf) · [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
 
 ## Where to look in the filing
 

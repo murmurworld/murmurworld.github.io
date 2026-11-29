@@ -118,22 +118,21 @@ SK하이닉스시스템아이씨와 SK키파운드리는 고객의 설계도를 
 
 매출액 기준. 회사가 IDC 자료(DRAM 2026년 8월, 낸드 2026년 9월)를 인용해 분기보고서 「7. 기타 참고사항」에 적은 값이다.
 
-## 반도체 섹터 안에서
+## 업종 내 역할과 비교
 
-같은 물건을 파는 회사. 삼성전자와 마이크론이 DRAM·HBM·낸드를 모두 판다. 낸드는 샌디스크도 판다. 마이크론은 연차보고서에서 경쟁사로 삼성전자, SK하이닉스, 키옥시아, 샌디스크, CXMT를 꼽는다. SK하이닉스 공시는 메모리 산업이 기술력과 원가 경쟁력을 갖춘 소수 업체 중심으로 과점화되고 있다고 적는다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-메모리를 사 가는 회사. 엔비디아가 공시에 SK하이닉스를 메모리 공급사로 적었다. 그 메모리는 TSMC의 CoWoS 기술로 엔비디아의 연산 칩과 한 패키지에 묶인다.
+### 같은 메모리를 파는 회사
+[삼성전자](/blog/companies/semiconductors/samsung-electronics/)와 [마이크론](/blog/companies/semiconductors/micron/)도 DRAM·HBM·낸드를 판다. [샌디스크](/blog/companies/semiconductors/sandisk/)와 키옥시아는 낸드에서 비교할 수 있다. 마이크론은 삼성전자, SK하이닉스, 키옥시아, 샌디스크, CXMT를 경쟁사로 꼽았다. SK하이닉스는 기술력과 원가 경쟁력을 갖춘 소수 업체 중심으로 업계가 재편된다고 설명한다. · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
-장비를 파는 회사. 램리서치는 SK하이닉스를 가장 큰 고객 가운데 하나로 꼽는다. ASML, 어플라이드 머티어리얼즈, KLA도 칩 공장에 장비를 팔지만 SK하이닉스와의 거래가 공시에 이름으로 나오지는 않는다.
+### 메모리를 사는 곳과 칩을 묶는 곳
+[엔비디아](/blog/companies/semiconductors/nvidia/)가 공시에서 SK하이닉스를 메모리 공급사로 밝혔다. HBM과 연산 칩을 한 패키지로 묶을 때는 [TSMC](/blog/companies/semiconductors/tsmc/)의 CoWoS 같은 기술이 쓰인다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [TSMC CoWoS](https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20TSMC%20Annual%20Report.E.pdf#page=52)
 
-원재료. 300mm 웨이퍼는 일본·한국·독일·미국에 공장을 둔 공급사에서 받는다. 칩을 붙이는 기판과 PCB도 산다. PCB는 한국과 중화권의 6개 회사에서 받는다.
+### 공장에 장비를 파는 곳
+[램리서치](/blog/companies/semiconductors/lam-research/)는 공시에 SK하이닉스를 주요 고객으로 적었다. [ASML](/blog/companies/semiconductors/asml/), [어플라이드 머티어리얼즈](/blog/companies/semiconductors/applied-materials/), [KLA](/blog/companies/semiconductors/kla/)도 칩 공장에 장비를 팔지만 이 공시들에서는 SK하이닉스와의 거래를 확인할 수 없다. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
-- [삼성전자](/blog/companies/semiconductors/samsung-electronics/) · 경쟁
-- [마이크론](/blog/companies/semiconductors/micron/) · 경쟁
-- [샌디스크](/blog/companies/semiconductors/sandisk/) · 낸드 경쟁
-- [엔비디아](/blog/companies/semiconductors/nvidia/) · 고객
-- [TSMC](/blog/companies/semiconductors/tsmc/) · 패키징
-- [램리서치](/blog/companies/semiconductors/lam-research/) · 장비
+### 웨이퍼·기판 같은 원재료
+SK하이닉스는 일본·한국·독일·미국에 공장이 있는 공급사에서 300mm 웨이퍼를 받는다. 칩을 붙이는 기판도 사고, 인쇄회로기판(PCB)은 한국과 중화권의 6개 회사에서 받는다. [SK하이닉스 2026년 3분기 분기보고서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001715)
 
 ## 공시에서 볼 곳
 

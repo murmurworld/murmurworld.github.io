@@ -77,11 +77,15 @@ study:
 | 순이익(지배주주) | 4.528 | 6.664 |
 | 영업현금흐름 | 6.924 | 9.173 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 광석·금속 생산
 
 철광석, 구리, 금은 같은 단위로 비교할 수 없다. 구리도 정광은 구리를 포함한 중간재, 캐소드는 제련·정련한 고순도 금속이다.
 
-같은 역할의 기업 · [BHP](/blog/companies/industry-energy-materials/bhp/) · [서던코퍼](/blog/companies/industry-energy-materials/southern-copper/) · [뉴몬트](/blog/companies/industry-energy-materials/newmont/)
+**함께 읽기**
+
+[BHP](/blog/companies/industry-energy-materials/bhp/) · [서던코퍼](/blog/companies/industry-energy-materials/southern-copper/) · [뉴몬트](/blog/companies/industry-energy-materials/newmont/)
 
 ## 공시에서 볼 곳
 

@@ -106,17 +106,18 @@ No individual customer reached 10% of FY2026 revenue. [10-K](https://www.sec.gov
 | Share repurchases | 0.3 | 0 | 0.65 |
 | Cash dividends | 0.513 | 0.522 | 0.61 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-TSMC manufactures customer designs. Samsung, SK hynix and Micron make memory, while Sandisk obtains flash wafers through ventures with Kioxia. Intel and Samsung also have foundry businesses. Texas Instruments manufactures most products in-house, while Analog Devices mixes internal and outsourced production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [TSMC](/en/blog/companies/semiconductors/tsmc/) · [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) · [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) · [Sandisk](/en/blog/companies/semiconductors/sandisk/) · [Intel](/en/blog/companies/semiconductors/intel/) · [Texas Instruments](/en/blog/companies/semiconductors/texas-instruments/) · [Analog Devices](/en/blog/companies/semiconductors/analog-devices/)
+### DRAM, HBM and NAND
+[Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) and [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) also sell DRAM and HBM, which hold data for processing. [Sandisk](/en/blog/companies/semiconductors/sandisk/) and Kioxia are further peers in NAND, which retains data when power is off. · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
-Buyer NVIDIA · Supplier SK hynix, Micron and Samsung. Memory purchases. NVIDIA identifies its suppliers without assigning a volume to each. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### Who buys the memory
+[NVIDIA](/en/blog/companies/semiconductors/nvidia/) names Micron, SK hynix and Samsung as memory suppliers in its filing. It does not disclose the volume it buys from each. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
-Buyer Micron, Samsung, SK hynix and TSMC · Supplier Lam Research. Customers named among Lam’s most significant in its FY2026 filing. [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
-
-DRAM, HBM and NAND · Samsung, SK hynix and Micron overlap in DRAM and HBM. Sandisk and Kioxia also compete in NAND.. [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
+### Who supplies the fabs
+[Lam Research](/en/blog/companies/semiconductors/lam-research/) names memory companies Micron, SK hynix and Samsung, as well as foundry [TSMC](/en/blog/companies/semiconductors/tsmc/), among its significant equipment customers. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
 ## Where to look in the filing
 

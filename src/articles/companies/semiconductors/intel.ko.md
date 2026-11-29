@@ -110,15 +110,18 @@ PC 업체와 서버 운영자는 프로세서를 구매하고, 파운드리 고�
 | 설비투자(유형자산 취득) | 11.158 | 10.216 |
 | 배당금 지급(현금) | 0 | — |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-메모리·위탁 생산·자기 공장의 세 갈래를 본다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [TSMC](/blog/companies/semiconductors/tsmc/) · [삼성전자](/blog/companies/semiconductors/samsung-electronics/) · [SK하이닉스](/blog/companies/semiconductors/sk-hynix/) · [마이크론](/blog/companies/semiconductors/micron/) · [샌디스크](/blog/companies/semiconductors/sandisk/) · [텍사스 인스트루먼트](/blog/companies/semiconductors/texas-instruments/) · [아날로그디바이스](/blog/companies/semiconductors/analog-devices/)
+### PC·서버용 CPU
+노트북의 Core와 서버의 Xeon은 인텔 제품이다. [AMD](/blog/companies/semiconductors/amd/)의 Ryzen은 PC에서, EPYC는 서버에서 인텔 제품과 경쟁한다. · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
 
-AI 가속기 · 엔비디아·AMD·인텔. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### AI 가속기
+AI 학습이나 답변 생성처럼 계산량이 많은 작업을 맡는 칩이다. [엔비디아](/blog/companies/semiconductors/nvidia/)와 [AMD](/blog/companies/semiconductors/amd/)가 이 시장에서 제품을 팔고, 인텔도 Gaudi로 도전했다. 일부 클라우드 회사는 직접 설계한 가속기를 쓴다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-파운드리 · TSMC·삼성전자·인텔. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
+### 칩 위탁 생산(파운드리)
+고객이 설계한 칩을 공장에서 대신 만들어 주는 사업이다. [TSMC](/blog/companies/semiconductors/tsmc/)와 [삼성전자](/blog/companies/semiconductors/samsung-electronics/)가 이 서비스를 하고, 인텔 파운드리도 외부 주문을 받는다. 2025년에는 인텔 파운드리 사업 대부분이 인텔 자체 제품의 생산이었다. 인텔도 제품에 들어가는 칩 일부는 TSMC에 맡긴다. TSMC는 위탁 생산 시장의 경쟁사이면서 인텔 제품 부문의 공급사다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
 ## 공시에서 볼 곳
 

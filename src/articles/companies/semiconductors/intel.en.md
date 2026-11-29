@@ -110,15 +110,18 @@ The three largest customers accounted for 19%, 12% and 12% of 2025 consolidated 
 | Purchases of property, plant and equipment | 11.158 | 10.216 |
 | Cash dividends | 0 | — |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-TSMC manufactures customer designs. Samsung, SK hynix and Micron make memory, while Sandisk obtains flash wafers through ventures with Kioxia. Intel and Samsung also have foundry businesses. Texas Instruments manufactures most products in-house, while Analog Devices mixes internal and outsourced production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [TSMC](/en/blog/companies/semiconductors/tsmc/) · [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) · [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) · [Micron](/en/blog/companies/semiconductors/micron/) · [Sandisk](/en/blog/companies/semiconductors/sandisk/) · [Texas Instruments](/en/blog/companies/semiconductors/texas-instruments/) · [Analog Devices](/en/blog/companies/semiconductors/analog-devices/)
+### PC and server CPUs
+Core is Intel’s PC processor line and Xeon is its server line. [AMD](/en/blog/companies/semiconductors/amd/) competes with Ryzen in PCs and EPYC in servers. · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
 
-Data-center accelerators · NVIDIA, AMD and Intel. NVIDIA also names cloud operators designing their own chips.. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### AI accelerators
+These chips handle demanding calculations for tasks such as training AI models and generating their responses. [NVIDIA](/en/blog/companies/semiconductors/nvidia/) and [AMD](/en/blog/companies/semiconductors/amd/) sell products in this market, and Intel entered it with Gaudi. Some cloud operators use accelerators that they design themselves. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-Foundry manufacturing · TSMC and Samsung serve the same fabless buyers. Intel offers external foundry services.. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
+### Contract chipmaking (foundry)
+A foundry manufactures chips that customers design. [TSMC](/en/blog/companies/semiconductors/tsmc/) and [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) offer this service, and Intel Foundry also takes outside orders. In 2025, most of Intel Foundry’s business supported Intel’s own products. Intel also hires TSMC to make parts of some products, so TSMC is both a foundry rival and a supplier to Intel’s product business. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
 ## Where to look in the filing
 

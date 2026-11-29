@@ -111,11 +111,15 @@ One unnamed global channel partner represented approximately 11% of FY2026 reven
 | Share repurchases | 1.992 | 1.997 |
 | Cash dividends | 1.617 | 1.654 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Devices, storage and networks
 
 Apple sells finished devices, Seagate sells drives for persistent storage and Cisco supplies equipment that moves data between machines. These are different points of demand, not a claim of a three-company contract.
 
-Companies in this group · [Apple](/en/blog/companies/technology/apple/) · [Seagate](/en/blog/companies/technology/seagate/)
+**Related company guides**
+
+[Apple](/en/blog/companies/technology/apple/) · [Seagate](/en/blog/companies/technology/seagate/)
 
 ## Where to look in the filing
 

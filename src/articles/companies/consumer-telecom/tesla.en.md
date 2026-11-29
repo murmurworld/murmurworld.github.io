@@ -111,11 +111,15 @@ Tesla reported that one customer represented over 10% of accounts receivable at 
 | Cash from operations | 10.934 | 14.897 |
 | Purchases of property, plant and equipment | 6.134 | 13.014 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Vehicle manufacturers
 
 Tesla and Toyota supply finished vehicles. The price of a car belongs to a different revenue stream from interest or lease payments.
 
-Companies in this group · [Toyota](/en/blog/companies/consumer-telecom/toyota/)
+**Related company guides**
+
+[Toyota](/en/blog/companies/consumer-telecom/toyota/)
 
 ## Where to look in the filing
 

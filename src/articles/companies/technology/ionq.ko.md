@@ -85,11 +85,15 @@ study:
 | 영업현금흐름 | -0.209 | -0.57 |
 | 설비투자(유형자산 취득) | 0.008 | 0.035 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 컴퓨팅을 빌려주는 곳
 
 서버와 저장공간을 시간이나 사용량 단위로 빌릴 수 있다. 아이온큐는 양자컴퓨터를 클라우드 마켓플레이스에서도 쓰게 한다.
 
-같은 역할의 기업 · [아마존](/blog/companies/technology/amazon/) · [마이크로소프트](/blog/companies/technology/microsoft/) · [알파벳](/blog/companies/technology/alphabet/) · [오라클](/blog/companies/technology/oracle/)
+**함께 읽기**
+
+[아마존](/blog/companies/technology/amazon/) · [마이크로소프트](/blog/companies/technology/microsoft/) · [알파벳](/blog/companies/technology/alphabet/) · [오라클](/blog/companies/technology/oracle/)
 
 ## 공시에서 볼 곳
 

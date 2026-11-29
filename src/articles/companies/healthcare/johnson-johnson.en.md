@@ -142,13 +142,19 @@ Three wholesalers distributing products from both segments represented approxima
 | Share repurchases | 4.029 | 5.958 |
 | Cash dividends | 9.25 | 9.585 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Drug and medical device manufacturers
 
 Lilly and Novo overlap in diabetes and obesity. J&J sells both medicines and devices. AbbVie and Merck market multiple lines including immunology and oncology products.
 
-Companies in this group · [Eli Lilly](/en/blog/companies/healthcare/eli-lilly/) · [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) · [AbbVie](/en/blog/companies/healthcare/abbvie/) · [Merck & Co.](/en/blog/companies/healthcare/merck/)
+**Related company guides**
 
-Buyer Janssen ([Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) group, outside the US) · Supplier Pharmacyclics ([AbbVie](/en/blog/companies/healthcare/abbvie/) group). Collaboration and license for Imbruvica: Janssen has exclusive commercialization rights outside the US and shares pretax profits and losses under the agreement. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+[Eli Lilly](/en/blog/companies/healthcare/eli-lilly/) · [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) · [AbbVie](/en/blog/companies/healthcare/abbvie/) · [Merck & Co.](/en/blog/companies/healthcare/merck/)
+
+### Trading relationships in filings
+
+**Buyer** Janssen ([Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) group, outside the US) · **Supplier** Pharmacyclics ([AbbVie](/en/blog/companies/healthcare/abbvie/) group). Collaboration and license for Imbruvica: Janssen has exclusive commercialization rights outside the US and shares pretax profits and losses under the agreement. [AbbVie 2025 10-K](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
 
 ## Where to look in the filing
 

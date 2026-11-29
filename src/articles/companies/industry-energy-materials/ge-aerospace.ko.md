@@ -113,15 +113,25 @@ study:
 | 자사주 매입(현금) | 5.554 | 6.506 |
 | 배당금 지급(현금) | 1.071 | 1.362 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 항공 엔진·항공 시스템·우주 서비스
 
 엔진과 항공 시스템은 기체 제작사와 항공사에 공급된다. 스페이스X는 위탁 발사와 위성망 접속을 다른 고객에게 판다.
 
-같은 역할의 기업 · [RTX](/blog/companies/industry-energy-materials/rtx/) · [스페이스X](/blog/companies/industry-energy-materials/spacex/)
+**함께 읽기**
 
-구매자 보잉·에어버스 · 공급자 [GE 에어로스페이스](/blog/companies/industry-energy-materials/ge-aerospace/) 민항 엔진·서비스 부문. GE는 기체 제작사와 항공사를 주요 고객으로 적고 보잉과 에어버스를 실명으로 든다. [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
+[RTX](/blog/companies/industry-energy-materials/rtx/) · [스페이스X](/blog/companies/industry-energy-materials/spacex/)
 
-A320neo 계열 엔진 · CFM([GE 에어로스페이스](/blog/companies/industry-energy-materials/ge-aerospace/)·사프란)의 LEAP-1A와 프랫앤드휘트니([RTX](/blog/companies/industry-energy-materials/rtx/))의 GTF.. [Airbus · A320neo](https://mediaassets.airbus.com/pm_38_914_914157-tlwvtuuhjj.pdf?fileName=airbus-a320-family-facts-and-figures-june-2026.pdf) · [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
+### 공시에서 확인한 거래
+
+**구매자** 보잉·에어버스 · **공급자** [GE 에어로스페이스](/blog/companies/industry-energy-materials/ge-aerospace/) 민항 엔진·서비스 부문. GE는 기체 제작사와 항공사를 주요 고객으로 적고 보잉과 에어버스를 실명으로 든다. [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
+
+### 비교할 제품과 서비스
+
+**A320neo 계열 엔진**
+
+CFM([GE 에어로스페이스](/blog/companies/industry-energy-materials/ge-aerospace/)·사프란)의 LEAP-1A와 프랫앤드휘트니([RTX](/blog/companies/industry-energy-materials/rtx/))의 GTF. [Airbus · A320neo](https://mediaassets.airbus.com/pm_38_914_914157-tlwvtuuhjj.pdf?fileName=airbus-a320-family-facts-and-figures-june-2026.pdf) · [GE Aerospace 2025 10-K](https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm)
 
 ## 공시에서 볼 곳
 

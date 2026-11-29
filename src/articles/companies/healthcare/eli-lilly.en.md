@@ -112,13 +112,21 @@ Lilly identifies McKesson, Cencora and Cardinal Health as its three major U.S. w
 | Share repurchases | 2.6 | 4.334 |
 | Cash dividends | 4.038 | 4.635 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Drug and medical device manufacturers
 
 Lilly and Novo overlap in diabetes and obesity. J&J sells both medicines and devices. AbbVie and Merck market multiple lines including immunology and oncology products.
 
-Companies in this group · [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) · [Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) · [AbbVie](/en/blog/companies/healthcare/abbvie/) · [Merck & Co.](/en/blog/companies/healthcare/merck/)
+**Related company guides**
 
-Obesity medicines · Wegovy from [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) and Zepbound from [Eli Lilly](/en/blog/companies/healthcare/eli-lilly/) are distinct products competing in obesity treatment.. [Skye Bioscience 2025 10-K](https://www.sec.gov/Archives/edgar/data/1516551/000162828026025370/skye-20251231x10k1.pdf) · [Eli Lilly 2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
+[Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) · [Johnson & Johnson](/en/blog/companies/healthcare/johnson-johnson/) · [AbbVie](/en/blog/companies/healthcare/abbvie/) · [Merck & Co.](/en/blog/companies/healthcare/merck/)
+
+### Products and services to compare
+
+**Obesity medicines**
+
+Wegovy from [Novo Nordisk](/en/blog/companies/healthcare/novo-nordisk/) and Zepbound from [Eli Lilly](/en/blog/companies/healthcare/eli-lilly/) are distinct products competing in obesity treatment. [Skye Bioscience 2025 10-K](https://www.sec.gov/Archives/edgar/data/1516551/000162828026025370/skye-20251231x10k1.pdf) · [Eli Lilly 2025 10-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
 
 ## Where to look in the filing
 

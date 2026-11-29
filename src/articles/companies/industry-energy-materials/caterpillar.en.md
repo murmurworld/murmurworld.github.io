@@ -115,11 +115,15 @@ Independent dealers supply contractors, mines, transport operators and energy cu
 | Share repurchases | 4.85 | 7.745 |
 | Cash dividends | 2.043 | 2.148 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Machinery, industrial gas and grid equipment
 
 Machines and industrial gases are inputs to mines and factories. Generating power in a turbine is a different job from transforming voltage or transporting electricity through a grid.
 
-Companies in this group · [Linde](/en/blog/companies/industry-energy-materials/linde/) · [GE Vernova](/en/blog/companies/industry-energy-materials/ge-vernova/)
+**Related company guides**
+
+[Linde](/en/blog/companies/industry-energy-materials/linde/) · [GE Vernova](/en/blog/companies/industry-energy-materials/ge-vernova/)
 
 ## Where to look in the filing
 

@@ -103,23 +103,18 @@ In the first nine months of 2026, Alphabet, Amazon, Apple, Hong Kong Techtronics
 | Cash dividends | 7.444 | 8.679 |
 | Share repurchases | 8.149 | 25.779 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-TSMC manufactures customer designs. Samsung, SK hynix and Micron make memory, while Sandisk obtains flash wafers through ventures with Kioxia. Intel and Samsung also have foundry businesses. Texas Instruments manufactures most products in-house, while Analog Devices mixes internal and outsourced production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [TSMC](/en/blog/companies/semiconductors/tsmc/) · [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) · [Micron](/en/blog/companies/semiconductors/micron/) · [Sandisk](/en/blog/companies/semiconductors/sandisk/) · [Intel](/en/blog/companies/semiconductors/intel/) · [Texas Instruments](/en/blog/companies/semiconductors/texas-instruments/) · [Analog Devices](/en/blog/companies/semiconductors/analog-devices/)
+### DRAM, HBM and NAND
+[SK hynix](/en/blog/companies/semiconductors/sk-hynix/) and [Micron](/en/blog/companies/semiconductors/micron/) also sell DRAM, HBM and NAND. [Sandisk](/en/blog/companies/semiconductors/sandisk/) and Kioxia are further peers in NAND. [NVIDIA](/en/blog/companies/semiconductors/nvidia/) names Samsung, SK hynix and Micron as memory suppliers without disclosing how much it buys from each. · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm) · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
-Buyer NVIDIA · Supplier TSMC and Samsung. Manufacturing semiconductor wafers [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### Contract chipmaking (foundry)
+Samsung Foundry manufactures chips that customers design. [TSMC](/en/blog/companies/semiconductors/tsmc/) and [Intel](/en/blog/companies/semiconductors/intel/) also offer this service to outside customers. NVIDIA and [Qualcomm](/en/blog/companies/semiconductors/qualcomm/) identify Samsung and TSMC among their wafer foundries. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-Buyer NVIDIA · Supplier SK hynix, Micron and Samsung. Memory purchases. NVIDIA identifies its suppliers without assigning a volume to each. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
-
-Buyer Qualcomm · Supplier TSMC, Samsung and GlobalFoundries. Primary foundry suppliers for wafer fabrication. [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
-
-Buyer Micron, Samsung, SK hynix and TSMC · Supplier Lam Research. Customers named among Lam’s most significant in its FY2026 filing. [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
-
-DRAM, HBM and NAND · Samsung, SK hynix and Micron overlap in DRAM and HBM. Sandisk and Kioxia also compete in NAND.. [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
-
-Foundry manufacturing · TSMC and Samsung serve the same fabless buyers. Intel offers external foundry services.. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [Qualcomm FY2026 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
+### Who supplies the fabs
+[Lam Research](/en/blog/companies/semiconductors/lam-research/), which sells tools to deposit and etch films on wafers, names Samsung, SK hynix, Micron and TSMC among its significant customers. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
 ## Where to look in the filing
 

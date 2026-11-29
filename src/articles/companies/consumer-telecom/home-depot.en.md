@@ -130,11 +130,15 @@ Departments such as plumbing and lumber are included in their product-line subto
 | Share repurchases | 0 | — |
 | Cash dividends | 6.863 | 6.968 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Retailers and marketplaces
 
 Walmart and Costco purchase goods for resale. Home Depot specializes in home improvement and serves tradespeople as well as households. Alibaba operates marketplaces that collect merchant service fees.
 
-Companies in this group · [Walmart](/en/blog/companies/consumer-telecom/walmart/) · [Costco](/en/blog/companies/consumer-telecom/costco/) · [Alibaba](/en/blog/companies/consumer-telecom/alibaba/)
+**Related company guides**
+
+[Walmart](/en/blog/companies/consumer-telecom/walmart/) · [Costco](/en/blog/companies/consumer-telecom/costco/) · [Alibaba](/en/blog/companies/consumer-telecom/alibaba/)
 
 ## Where to look in the filing
 

@@ -96,11 +96,15 @@ Sales of the thirteen mines that remained reportable segments at the end of 2025
 | Share repurchases | 1.875 | 5.241 |
 | Cash dividends | 0.834 | 0.831 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Mining and metals
 
 Iron ore, copper and gold are sold as different products. Even within copper, concentrate is an intermediate containing copper, while a cathode is refined metal.
 
-Companies in this group · [BHP](/en/blog/companies/industry-energy-materials/bhp/) · [Rio Tinto](/en/blog/companies/industry-energy-materials/rio-tinto/) · [Southern Copper](/en/blog/companies/industry-energy-materials/southern-copper/)
+**Related company guides**
+
+[BHP](/en/blog/companies/industry-energy-materials/bhp/) · [Rio Tinto](/en/blog/companies/industry-energy-materials/rio-tinto/) · [Southern Copper](/en/blog/companies/industry-energy-materials/southern-copper/)
 
 ## Where to look in the filing
 

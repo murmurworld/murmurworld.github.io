@@ -110,15 +110,25 @@ Lay's, Doritos 같은 간편식품과 Pepsi, Gatorade 같은 음료를 만들어
 | 자사주 매입(현금) | 0.752 | 0.739 |
 | 배당금 지급(현금) | 5.692 | 5.935 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 브랜드 소비재 제조사
 
 세제·기저귀 같은 생활용품, 음료 원액·완제품, 스낵, 담배와 니코틴 제품을 만든다. 제품마다 병입업자나 도매상의 역할이 다르다.
 
-같은 역할의 기업 · [P&G](/blog/companies/consumer-telecom/procter-gamble/) · [코카콜라](/blog/companies/consumer-telecom/coca-cola/) · [필립모리스 인터내셔널](/blog/companies/consumer-telecom/philip-morris/)
+**함께 읽기**
 
-구매자 [월마트](/blog/companies/consumer-telecom/walmart/)와 계열사 · 공급자 [펩시코](/blog/companies/consumer-telecom/pepsico/). 음료·스낵 등. FY2025 공시는 독립 병입업자를 경유한 일부 원액 매출까지 포함해 집계한다. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+[P&G](/blog/companies/consumer-telecom/procter-gamble/) · [코카콜라](/blog/companies/consumer-telecom/coca-cola/) · [필립모리스 인터내셔널](/blog/companies/consumer-telecom/philip-morris/)
 
-음료 · [펩시코](/blog/companies/consumer-telecom/pepsico/)는 미국을 포함한 여러 시장에서 [코카콜라](/blog/companies/consumer-telecom/coca-cola/)를 가장 중요한 음료 경쟁사로 적는다.. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+### 공시에서 확인한 거래
+
+**구매자** [월마트](/blog/companies/consumer-telecom/walmart/)와 계열사 · **공급자** [펩시코](/blog/companies/consumer-telecom/pepsico/). 음료·스낵 등. FY2025 공시는 독립 병입업자를 경유한 일부 원액 매출까지 포함해 집계한다. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+
+### 비교할 제품과 서비스
+
+**음료**
+
+[펩시코](/blog/companies/consumer-telecom/pepsico/)는 미국을 포함한 여러 시장에서 [코카콜라](/blog/companies/consumer-telecom/coca-cola/)를 가장 중요한 음료 경쟁사로 적는다. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
 
 ## 공시에서 볼 곳
 

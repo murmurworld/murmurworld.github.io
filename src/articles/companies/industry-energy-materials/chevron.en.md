@@ -89,11 +89,15 @@ In 2025 Chevron supplied about 8,600 Chevron- and Texaco-branded U.S. stations t
 | Share repurchases | 9.081 | 8.077 |
 | Cash dividends | 9.347 | 10.512 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Oil, gas and fuels
 
 Upstream businesses sell oil and gas. Refineries turn crude into products, while LNG plants liquefy gas for shipment. The integrated companies operate across more of those stages than a producer concentrated upstream.
 
-Companies in this group · [ExxonMobil](/en/blog/companies/industry-energy-materials/exxonmobil/) · [Shell](/en/blog/companies/industry-energy-materials/shell/) · [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/) · [ConocoPhillips](/en/blog/companies/industry-energy-materials/conocophillips/)
+**Related company guides**
+
+[ExxonMobil](/en/blog/companies/industry-energy-materials/exxonmobil/) · [Shell](/en/blog/companies/industry-energy-materials/shell/) · [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/) · [ConocoPhillips](/en/blog/companies/industry-energy-materials/conocophillips/)
 
 ## Where to look in the filing
 

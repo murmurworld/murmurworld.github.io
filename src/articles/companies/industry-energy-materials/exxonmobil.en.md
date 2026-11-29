@@ -89,11 +89,15 @@ Refineries, industrial companies, distributors and consumers buy different outpu
 | Share repurchases | 14.894 | 15.11 |
 | Cash dividends | 12.865 | 12.897 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Oil, gas and fuels
 
 Upstream businesses sell oil and gas. Refineries turn crude into products, while LNG plants liquefy gas for shipment. The integrated companies operate across more of those stages than a producer concentrated upstream.
 
-Companies in this group · [Chevron](/en/blog/companies/industry-energy-materials/chevron/) · [Shell](/en/blog/companies/industry-energy-materials/shell/) · [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/) · [ConocoPhillips](/en/blog/companies/industry-energy-materials/conocophillips/)
+**Related company guides**
+
+[Chevron](/en/blog/companies/industry-energy-materials/chevron/) · [Shell](/en/blog/companies/industry-energy-materials/shell/) · [TotalEnergies](/en/blog/companies/industry-energy-materials/totalenergies/) · [ConocoPhillips](/en/blog/companies/industry-energy-materials/conocophillips/)
 
 ## Where to look in the filing
 

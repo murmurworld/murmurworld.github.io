@@ -93,13 +93,15 @@ In 2025, roughly 20% of revenue came from China-headquartered customers while ro
 | Share repurchases | 1.074 | 0.233 |
 | Cash dividends | 3.709 | 3.884 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-TSMC manufactures customer designs. Samsung, SK hynix and Micron make memory, while Sandisk obtains flash wafers through ventures with Kioxia. Intel and Samsung also have foundry businesses. Texas Instruments manufactures most products in-house, while Analog Devices mixes internal and outsourced production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [TSMC](/en/blog/companies/semiconductors/tsmc/) · [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) · [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) · [Micron](/en/blog/companies/semiconductors/micron/) · [Sandisk](/en/blog/companies/semiconductors/sandisk/) · [Intel](/en/blog/companies/semiconductors/intel/) · [Analog Devices](/en/blog/companies/semiconductors/analog-devices/)
+### Analog and power chips
+TI and [Analog Devices](/en/blog/companies/semiconductors/analog-devices/) both sell chips that read sensor signals such as temperature and pressure, and chips that control voltage inside a device. Look for overlapping products in cars and factory equipment. · [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
-Analog and power chips · Texas Instruments and Analog Devices sell signal-chain and power-management devices.. [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
+### In-house and contract manufacturing
+TI makes most of its chips in its own factories. ADI also operates its own fabs and buys more than half of its wafer needs from outside foundries. · [Texas Instruments 2025 10-K](https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm) · [Analog Devices FY2026 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
 ## Where to look in the filing
 

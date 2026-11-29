@@ -129,11 +129,15 @@ Steel mills, chemical and electronics plants, hospitals and smaller users buy ga
 | Share repurchases | 3.211 | 2.632 |
 | Cash dividends | 2.113 | 2.214 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Machinery, industrial gas and grid equipment
 
 Machines and industrial gases are inputs to mines and factories. Generating power in a turbine is a different job from transforming voltage or transporting electricity through a grid.
 
-Companies in this group · [Caterpillar](/en/blog/companies/industry-energy-materials/caterpillar/) · [GE Vernova](/en/blog/companies/industry-energy-materials/ge-vernova/)
+**Related company guides**
+
+[Caterpillar](/en/blog/companies/industry-energy-materials/caterpillar/) · [GE Vernova](/en/blog/companies/industry-energy-materials/ge-vernova/)
 
 ## Where to look in the filing
 

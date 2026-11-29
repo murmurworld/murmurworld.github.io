@@ -92,11 +92,15 @@ One distributor in Europe generated 12% of Philip Morris International’s 2025 
 | Purchases of property, plant and equipment | 1.125 | 1.115 |
 | Cash dividends | 6.329 | 6.903 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Branded consumer goods
 
 Household products, beverage concentrates, finished drinks, snacks and nicotine products use different routes to market. An independent bottler may sit between a beverage brand and a retailer.
 
-Companies in this group · [Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/) · [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) · [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/)
+**Related company guides**
+
+[Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/) · [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) · [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/)
 
 ## Where to look in the filing
 

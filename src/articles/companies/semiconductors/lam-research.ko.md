@@ -105,15 +105,18 @@ study:
 | 자사주 매입(현금) | 0.976 | 1.025 |
 | 배당금 지급(현금) | 0.292 | 0.325 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-칩 공장은 여러 단계의 장비를 쓴다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [ASML](/blog/companies/semiconductors/asml/) · [어플라이드 머티어리얼즈](/blog/companies/semiconductors/applied-materials/) · [KLA](/blog/companies/semiconductors/kla/)
+### 박막을 쌓고 깎는 장비
+증착은 웨이퍼에 재료를 얇게 입히는 일이고, 식각은 그중 필요 없는 부분을 제거하는 일이다. [어플라이드 머티어리얼즈](/blog/companies/semiconductors/applied-materials/)와 램리서치가 두 종류의 장비를 판다. · [Applied Materials FY2025 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm) · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
-구매자 메모리 업체와 TSMC · 공급자 램리서치. 제조 장비 [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
+### 장비를 사는 공장
+램리서치가 공시에 주요 고객으로 든 곳에는 메모리 회사인 [마이크론](/blog/companies/semiconductors/micron/), [삼성전자](/blog/companies/semiconductors/samsung-electronics/), [SK하이닉스](/blog/companies/semiconductors/sk-hynix/)와 파운드리 [TSMC](/blog/companies/semiconductors/tsmc/)가 있다. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
-증착·식각 · 어플라이드·램리서치. [Applied Materials FY2025 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm) · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
+### 다른 공정의 장비
+[ASML](/blog/companies/semiconductors/asml/)은 회로 패턴을 옮기는 노광 장비를, [KLA](/blog/companies/semiconductors/kla/)는 결함을 찾고 회로의 치수를 재는 장비를 판다.
 
 ## 공시에서 볼 곳
 

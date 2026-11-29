@@ -95,13 +95,21 @@ A single bottler accounted for 10% of Coca-Cola’s 2025 net operating revenues 
 | Share repurchases | 0.644 | 0.9 |
 | Cash dividends | 4.391 | 6.842 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Branded consumer goods
 
 Household products, beverage concentrates, finished drinks, snacks and nicotine products use different routes to market. An independent bottler may sit between a beverage brand and a retailer.
 
-Companies in this group · [Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/) · [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/) · [Philip Morris International](/en/blog/companies/consumer-telecom/philip-morris/)
+**Related company guides**
 
-Beverages · [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/) identifies [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) as its primary beverage competitor in many markets, including the US.. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
+[Procter & Gamble](/en/blog/companies/consumer-telecom/procter-gamble/) · [PepsiCo](/en/blog/companies/consumer-telecom/pepsico/) · [Philip Morris International](/en/blog/companies/consumer-telecom/philip-morris/)
+
+### Products and services to compare
+
+**Beverages**
+
+[PepsiCo](/en/blog/companies/consumer-telecom/pepsico/) identifies [Coca-Cola](/en/blog/companies/consumer-telecom/coca-cola/) as its primary beverage competitor in many markets, including the US. [PepsiCo 2025 10-K](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm)
 
 ## Where to look in the filing
 

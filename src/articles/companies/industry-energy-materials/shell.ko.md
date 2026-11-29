@@ -84,13 +84,21 @@ study:
 | 매출 | 202.793 | 257.203 |
 | 순이익(지배주주) | 13.703 | 28.573 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 연료를 생산하고 가공하는 회사
 
 탐사·생산은 원유·가스를 생산한다. 정유는 원유를 제품으로 바꾸고, LNG는 천연가스를 액화해 선박으로 옮긴다. 회사마다 맡는 단계가 다르다.
 
-같은 역할의 기업 · [엑슨모빌](/blog/companies/industry-energy-materials/exxonmobil/) · [셰브런](/blog/companies/industry-energy-materials/chevron/) · [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/) · [코노코필립스](/blog/companies/industry-energy-materials/conocophillips/)
+**함께 읽기**
 
-액화천연가스 · [셸](/blog/companies/industry-energy-materials/shell/)과 [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/)는 통합 가스 사업에서 LNG를 판매한다. 액화시설의 자체 생산량과 사들여 다시 파는 양은 다르다.. [Shell 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm) · [TotalEnergies 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm)
+[엑슨모빌](/blog/companies/industry-energy-materials/exxonmobil/) · [셰브런](/blog/companies/industry-energy-materials/chevron/) · [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/) · [코노코필립스](/blog/companies/industry-energy-materials/conocophillips/)
+
+### 비교할 제품과 서비스
+
+**액화천연가스**
+
+[셸](/blog/companies/industry-energy-materials/shell/)과 [토탈에너지스](/blog/companies/industry-energy-materials/totalenergies/)는 통합 가스 사업에서 LNG를 판매한다. 액화시설의 자체 생산량과 사들여 다시 파는 양은 다르다. [Shell 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm) · [TotalEnergies 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm)
 
 ## 공시에서 볼 곳
 

@@ -89,11 +89,15 @@ study:
 | 설비투자(유형자산 취득) | 0.021 | 0.03 |
 | 자사주 매입(현금) | 0.056 | — |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 구독 소프트웨어와 보안
 
 회사는 노트북·계정의 보안 신호를 살피거나 여러 시스템의 데이터를 연결하기 위해 소프트웨어 이용료를 낸다.
 
-같은 역할의 기업 · [크라우드스트라이크](/blog/companies/technology/crowdstrike/) · [팔로알토 네트웍스](/blog/companies/technology/palo-alto-networks/)
+**함께 읽기**
+
+[크라우드스트라이크](/blog/companies/technology/crowdstrike/) · [팔로알토 네트웍스](/blog/companies/technology/palo-alto-networks/)
 
 ## 공시에서 볼 곳
 

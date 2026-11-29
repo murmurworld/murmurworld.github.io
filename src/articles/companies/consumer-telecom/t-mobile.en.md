@@ -97,13 +97,21 @@ T-Mobile supplies network access to mobile virtual network operators as well as 
 | Share repurchases | 7.528 | 9.564 |
 | Cash dividends | 2.986 | 3.31 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Network operators
 
 T-Mobile and Verizon provide voice and data connectivity. A handset sale and a monthly service bill are distinct transactions.
 
-Companies in this group · [Verizon](/en/blog/companies/consumer-telecom/verizon/)
+**Related company guides**
 
-Fixed wireless broadband · [T-Mobile US](/en/blog/companies/consumer-telecom/t-mobile/) identifies [Verizon](/en/blog/companies/consumer-telecom/verizon/)’s fixed wireless offering as competition for its broadband service.. [T-Mobile US 2025 10-K](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm)
+[Verizon](/en/blog/companies/consumer-telecom/verizon/)
+
+### Products and services to compare
+
+**Fixed wireless broadband**
+
+[T-Mobile US](/en/blog/companies/consumer-telecom/t-mobile/) identifies [Verizon](/en/blog/companies/consumer-telecom/verizon/)’s fixed wireless offering as competition for its broadband service. [T-Mobile US 2025 10-K](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm)
 
 ## Where to look in the filing
 

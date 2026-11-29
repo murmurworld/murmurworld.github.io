@@ -92,11 +92,15 @@ study:
 | 설비투자(유형자산 취득) | 1.125 | 1.115 |
 | 배당금 지급(현금) | 6.329 | 6.903 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
+
+### 브랜드 소비재 제조사
 
 세제·기저귀 같은 생활용품, 음료 원액·완제품, 스낵, 담배와 니코틴 제품을 만든다. 제품마다 병입업자나 도매상의 역할이 다르다.
 
-같은 역할의 기업 · [P&G](/blog/companies/consumer-telecom/procter-gamble/) · [코카콜라](/blog/companies/consumer-telecom/coca-cola/) · [펩시코](/blog/companies/consumer-telecom/pepsico/)
+**함께 읽기**
+
+[P&G](/blog/companies/consumer-telecom/procter-gamble/) · [코카콜라](/blog/companies/consumer-telecom/coca-cola/) · [펩시코](/blog/companies/consumer-telecom/pepsico/)
 
 ## 공시에서 볼 곳
 

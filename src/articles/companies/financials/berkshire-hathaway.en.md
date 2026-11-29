@@ -117,11 +117,15 @@ Berkshire’s operating companies serve different customers. Lubrizol reports th
 | Purchases of property, plant and equipment | 14.725 | 16.137 |
 | Share repurchases | — | 13.757 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Insurance, asset management and custody
 
 An insurer accepts risk for a premium, an asset manager runs a portfolio and a custodian safeguards and accounts for assets.
 
-Companies in this group · [BlackRock](/en/blog/companies/financials/blackrock/) · [State Street](/en/blog/companies/financials/state-street/)
+**Related company guides**
+
+[BlackRock](/en/blog/companies/financials/blackrock/) · [State Street](/en/blog/companies/financials/state-street/)
 
 ## Where to look in the filing
 

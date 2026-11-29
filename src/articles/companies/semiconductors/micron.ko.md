@@ -106,17 +106,18 @@ DRAM(HBM 포함)·NAND·NOR 메모리와 SSD를 만들어 데이터센터·PC·�
 | 자사주 매입(현금) | 0.3 | 0 | 0.65 |
 | 배당금 지급(현금) | 0.513 | 0.522 | 0.61 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-메모리·위탁 생산·자기 공장의 세 갈래를 본다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [TSMC](/blog/companies/semiconductors/tsmc/) · [삼성전자](/blog/companies/semiconductors/samsung-electronics/) · [SK하이닉스](/blog/companies/semiconductors/sk-hynix/) · [샌디스크](/blog/companies/semiconductors/sandisk/) · [인텔](/blog/companies/semiconductors/intel/) · [텍사스 인스트루먼트](/blog/companies/semiconductors/texas-instruments/) · [아날로그디바이스](/blog/companies/semiconductors/analog-devices/)
+### DRAM·HBM과 낸드
+연산할 데이터를 담아 두는 DRAM과 HBM은 [삼성전자](/blog/companies/semiconductors/samsung-electronics/), [SK하이닉스](/blog/companies/semiconductors/sk-hynix/)도 판다. 전원을 꺼도 데이터를 보관하는 낸드에서는 [샌디스크](/blog/companies/semiconductors/sandisk/)와 키옥시아도 비교할 수 있다. · [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
-구매자 엔비디아 · 공급자 SK하이닉스·마이크론·삼성전자. 메모리 [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### 메모리를 사는 곳
+[엔비디아](/blog/companies/semiconductors/nvidia/)는 공시에 마이크론·SK하이닉스·삼성전자를 메모리 공급사로 적었다. 회사별 납품량은 공개하지 않았다. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
-구매자 메모리 업체와 TSMC · 공급자 램리서치. 제조 장비 [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
-
-메모리 · 삼성·하이닉스·마이크론. [Micron FY2026 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
+### 공장에 장비를 파는 곳
+[램리서치](/blog/companies/semiconductors/lam-research/)가 공개한 주요 고객에는 마이크론·SK하이닉스·삼성전자 같은 메모리 회사와 파운드리 [TSMC](/blog/companies/semiconductors/tsmc/)가 함께 나온다. · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
 ## 공시에서 볼 곳
 

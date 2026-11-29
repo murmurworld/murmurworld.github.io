@@ -81,11 +81,15 @@ At March 2026, Toyota sold outside Japan through approximately 168 distributors 
 | Operating income | 2.006 | 2.191 |
 | Net income attributable to the parent | 1.773 | 2.236 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
+
+### Vehicle manufacturers
 
 Tesla and Toyota supply finished vehicles. The price of a car belongs to a different revenue stream from interest or lease payments.
 
-Companies in this group · [Tesla](/en/blog/companies/consumer-telecom/tesla/)
+**Related company guides**
+
+[Tesla](/en/blog/companies/consumer-telecom/tesla/)
 
 ## Where to look in the filing
 

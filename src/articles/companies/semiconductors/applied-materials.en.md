@@ -91,13 +91,15 @@ Two unnamed customers contributed approximately 20% and 14% of revenue for the n
 | Share repurchases | 2.189 | 3.823 | 4.895 | 3.177 |
 | Cash dividends | 0.975 | 1.192 | 1.384 | 1.571 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-ASML prints circuit patterns with light. Applied Materials and Lam add or remove material. KLA looks for defects and measures dimensions while a wafer is still in production.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [ASML](/en/blog/companies/semiconductors/asml/) · [Lam Research](/en/blog/companies/semiconductors/lam-research/) · [KLA](/en/blog/companies/semiconductors/kla/)
+### Tools that build up and etch thin films
+[Lam Research](/en/blog/companies/semiconductors/lam-research/) overlaps with Applied Materials in deposition, which adds thin films, and etching, which removes selected material. Applied Materials also sells polishing tools that flatten wafer surfaces. · [Applied Materials FY2025 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm) · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
 
-Deposition and etch equipment · Applied Materials and Lam Research sell tools for adding and removing thin films.. [Applied Materials FY2025 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm) · [Lam Research FY2026 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)
+### Tools that print and check the pattern
+[ASML](/en/blog/companies/semiconductors/asml/) sells lithography tools that project circuit patterns with light. [KLA](/en/blog/companies/semiconductors/kla/) sells tools that inspect wafers for defects and measure circuit dimensions. Chip fabs use these tools at different stages.
 
 ## Where to look in the filing
 

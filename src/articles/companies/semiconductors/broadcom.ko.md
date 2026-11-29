@@ -113,13 +113,15 @@ AI 데이터센터용 맞춤형 가속기·이더넷 네트워킹 칩 등 반도
 | 자사주 매입(현금) | 2.45 | 8.45 |
 | 배당금 지급(현금) | 8.345 | 9.281 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-파운드리에 생산을 맡긴다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [엔비디아](/blog/companies/semiconductors/nvidia/) · [AMD](/blog/companies/semiconductors/amd/) · [퀄컴](/blog/companies/semiconductors/qualcomm/)
+### AI 연산 칩과 네트워크
+브로드컴은 클라우드 회사 요구에 맞춰 AI 연산 칩을 설계하고, 서버와 스위치 사이에서 데이터를 보내는 네트워크 칩도 판다. [엔비디아](/blog/companies/semiconductors/nvidia/)도 가속기와 AI 데이터센터용 네트워크 제품을 판다. 고객 맞춤형 칩과 여러 고객이 쓰는 가속기 제품을 구분해서 보면 두 회사의 사업이 어디서 겹치는지 보인다. · [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm) · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 
-구매자 브로드컴 · 공급자 TSMC. 웨이퍼 [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)
+### 칩을 대신 만드는 곳
+브로드컴은 일부 공장을 운영하면서 여러 칩의 웨이퍼 생산을 외부에 맡긴다. 2025 회계연도에 외부에 맡긴 웨이퍼 가운데 약 95%를 [TSMC](/blog/companies/semiconductors/tsmc/)가 생산했다. · [Broadcom FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)
 
 ## 공시에서 볼 곳
 

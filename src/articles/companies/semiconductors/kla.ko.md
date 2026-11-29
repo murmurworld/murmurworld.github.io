@@ -113,13 +113,15 @@ study:
 | 자사주 매입(현금) | 0.545 | 0.936 |
 | 배당금 지급(현금) | 0.254 | 0.305 |
 
-## 섹터 안에서
+## 업종 내 역할과 비교
 
-칩 공장은 여러 단계의 장비를 쓴다.
+[반도체 업종 전체 보기](/blog/companies/semiconductors/)
 
-같은 역할의 기업 · [ASML](/blog/companies/semiconductors/asml/) · [어플라이드 머티어리얼즈](/blog/companies/semiconductors/applied-materials/) · [램리서치](/blog/companies/semiconductors/lam-research/)
+### 결함을 찾고 치수를 재는 검사·계측
+KLA 장비는 웨이퍼 표면에 결함이 생겼는지, 회로가 설계한 치수에 맞는지 확인한다. KLA는 매출의 10%를 넘는 고객으로 [TSMC](/blog/companies/semiconductors/tsmc/)를 공개했다. · [KLA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
 
-구매자 TSMC · 공급자 KLA. 검사 계측 장비 [KLA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
+### 회로를 만드는 다른 공정
+[ASML](/blog/companies/semiconductors/asml/)은 빛으로 회로 패턴을 옮기는 노광 장비를, [어플라이드 머티어리얼즈](/blog/companies/semiconductors/applied-materials/)와 [램리서치](/blog/companies/semiconductors/lam-research/)는 얇은 막을 쌓거나 깎는 장비를 판다. 공장은 이런 공정을 거치면서 검사·계측 장비로 상태를 확인한다.
 
 ## 공시에서 볼 곳
 

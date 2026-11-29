@@ -105,15 +105,18 @@ No single customer reached 10% of consolidated net revenue in FY2024 or FY2025. 
 | Purchases of property, plant and equipment | 0.752 | 1.845 |
 | Share repurchases | 1.316 | 0.221 |
 
-## Its place in the sector
+## Roles and comparisons in the industry
 
-NVIDIA, AMD and Qualcomm outsource wafer production. Broadcom relies principally on external foundries but also operates some manufacturing facilities.
+[Explore the semiconductor industry](/en/blog/companies/semiconductors/)
 
-Companies in this group · [NVIDIA](/en/blog/companies/semiconductors/nvidia/) · [Broadcom](/en/blog/companies/semiconductors/broadcom/) · [Qualcomm](/en/blog/companies/semiconductors/qualcomm/)
+### PC and server CPUs
+AMD designs Ryzen for PCs and EPYC for servers. In those markets, compare them with the Core and Xeon product lines from [Intel](/en/blog/companies/semiconductors/intel/). · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-Buyer AMD · Supplier TSMC and other foundries. Wafer fabrication. The filing also identifies GlobalFoundries, UMC and Samsung for parts of its manufacturing footprint. [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
+### Data center AI accelerators
+AMD Instinct and accelerators from [NVIDIA](/en/blog/companies/semiconductors/nvidia/) are used to train and run AI models. Intel entered this market with Gaudi, and some cloud operators design accelerators of their own. · [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm) · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm) · [Intel 2025 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)
 
-Data-center accelerators · NVIDIA, AMD and Intel. NVIDIA also names cloud operators designing their own chips.. [NVIDIA FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
+### Who makes the chips
+AMD designs the chips, and foundries such as [TSMC](/en/blog/companies/semiconductors/tsmc/) fabricate them on wafers. AMD also names GlobalFoundries, UMC and [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) as manufacturers for parts of its product portfolio. · [AMD FY2025 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
 
 ## Where to look in the filing
 
