@@ -35,6 +35,119 @@ Lam Research supplies wafer-processing tools that remove material or add precise
 | --- | --- |
 | Quarter ended September 2026 | Revenue was USD 8.22 billion. GAAP gross margin was 52.3% and operating margin was 40.0%. [Company results or filing](https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm) |
 
+## Product deep dive
+
+This section draws on public company materials reviewed on 2026-11-29. Values marked `calculated` are calculations.
+
+### Etching equipment
+
+**In brief.** Etching removes selected parts of a film on a wafer, leaving the circuit pattern behind.
+
+**How it works.** Advanced processes rely on dry etching, which uses a gas. In a vacuum chamber, the system energizes the gas into a plasma. Two kinds of particles do the work.
+
+- **Radicals.** These highly reactive particles combine with surface atoms. The resulting compounds leave as gases. When four fluorine atoms combine with one silicon atom to form gaseous silicon tetrafluoride (SiF4), that is an example of chemical etching.
+- **Ions.** These charged particles strike the wafer, dislodge atoms, and help direct the etch downward. This is physical etching.
+
+Together the two mechanisms etch faster than either alone. Ions supply energy for chemical reactions, and those reactions produce gases that can be pumped away. Liquid-based wet etching tends to remove material at similar rates vertically and laterally, which makes the shape harder to control.
+
+3D NAND stacks memory cells vertically. The holes that run through the stack get deeper as layers are added. The aspect ratio measures how deep the hole is relative to how wide it is.
+
+> Aspect ratio = hole depth ÷ hole width
+
+**Figures.** Lam Research disclosed these figures for its cryogenic etch technology, Lam Cryo 3.0, on 2024-07-31.
+
+| Metric | Value |
+| --- | --- |
+| Target layer count for 3D NAND | 400 layers or more. Memory manufacturers are targeting 1,000 layers. |
+| Hole depth | Up to 10 μm |
+| Difference between the widest and narrowest points | Less than 0.1% of the depth |
+| Etch rate | 2.5 times the rate of conventional dielectric etching |
+| Wafer temperature | Below 0 °C for cryogenic etching in general |
+| High-aspect-ratio dielectric etch chambers used in NAND production | More than 7,500, of which about 1,000 use cryogenic etching |
+| Wafers made using cryogenic etching | 5 million |
+
+- Lam says it was the first to put cryogenic etching into high-volume production, in 2019.
+- A chamber is where the process runs on a wafer.
+
+**What makes it difficult**
+
+- **Shape.** Even an atomic-scale departure from the target shape can hurt the device’s electrical performance.
+- **Depth.** The deeper the hole, the harder it is for ions and radicals to reach the bottom and for by-products to get out.
+- **Sidewall etching.** Chemical reactions also remove material from the walls. Cooling the wafer slows lateral etching.
+- **Warp.** A tall stack of films can warp the wafer. Adding a film to the back helps counteract it.
+
+### Deposition and cleaning equipment
+
+**In brief.** Deposition systems add thin films to wafers. Cleaning systems wash the wafers between process steps.
+
+**How it works**
+
+| Process | What it does |
+| --- | --- |
+| Electrochemical deposition (ECD) | Creates copper wiring that connects devices within a chip. |
+| Chemical vapor deposition (CVD) and atomic layer deposition (ALD) | Form tungsten contacts and thin barrier films. ALD adds only a few atomic layers at a time. |
+| Plasma-enhanced chemical vapor deposition (PECVD) | Deposits insulating films that separate and protect electrical structures. |
+| Wet cleaning | Washes away particles, contaminants, and residue. |
+| Bevel cleaning | Uses plasma to remove leftover film and residue from the edge of the wafer. |
+
+**What makes it difficult**
+
+- **Particles.** A single particle landing on a sensitive spot can make the whole chip unusable.
+- **Selectivity.** The residue that needs to come off can be chemically similar to the film that has to stay.
+
+### Customer support
+
+**In brief.** Lam provides maintenance, spare parts, and upgrades for installed equipment.
+
+**How it works.** Chipmaking systems operate in harsh conditions, so parts wear out. As long as the equipment runs, customers need parts and service. Lam has more than 100,000 installed chambers. Its Customer Support Business Group (CSBG) revenue grew 20% in fiscal 2026, more than twice as fast as the chamber count.
+
+### Where it fits in chipmaking
+
+Design → lithography ([ASML](/en/blog/companies/semiconductors/asml/)) → **etching and deposition (Lam Research)** and [Applied Materials](/en/blog/companies/semiconductors/applied-materials/) → inspection and metrology ([KLA](/en/blog/companies/semiconductors/kla/)) → packaging
+
+Lithography prints a pattern in the photoresist. Etching transfers it into the film underneath. Making a chip takes hundreds of steps, and deposition, etching, and cleaning recur throughout. Lam’s equipment goes into fabs run by companies including [Micron](/en/blog/companies/semiconductors/micron/), [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/), [SK hynix](/en/blog/companies/semiconductors/sk-hynix/), and [TSMC](/en/blog/companies/semiconductors/tsmc/).
+
+### How it makes money
+
+| Revenue stream | What customers pay for | Figures for the fiscal year ended 2026-06-28 |
+| --- | --- | --- |
+| Systems | Each system | $14.885 billion |
+| Customer support and other | Spare parts, service contracts, and upgrades | $8.347 billion |
+
+Lam generally recognizes revenue for systems and spare parts at shipment or delivery. It recognizes service revenue when the work is completed or over the contract term. Contracts usually last no more than one year.
+
+### How to read the figures
+
+| Metric | What it measures | What to keep in mind |
+| --- | --- | --- |
+| Customer support and other revenue | Revenue from installed equipment | Upgrades are included, so maintenance revenue alone is not visible. |
+| Installed chamber count | More than 100,000 | This exceeds the number of systems because a system can have several chambers. |
+| Customer concentration | Four customers accounted for approximately 16%, 15%, 12%, and 12% in fiscal 2026. | Lam does not tie the percentages to individual customer names. |
+| Geographic revenue | Revenue by the location of the customer’s fab | The fab and the customer’s headquarters may be in different countries. |
+
+### What the filings leave open
+
+- Revenue by equipment type for etch, deposition, and cleaning.
+- The price of an individual system.
+- Which of the four major customers accounted for each share.
+
+### Check your understanding
+
+1. What share of the $23.233 billion in revenue for the fiscal year ended 2026-06-28 came from customer support and other? 8.347 ÷ 23.233 = 35.9% `calculated`.
+2. How much did customer support and other revenue rise from $6.944 billion the year before? 8.347 ÷ 6.944 − 1 = 20.2% `calculated`. That is in line with Lam’s reported 20% growth for CSBG.
+3. What do you get if you divide annual customer support and other revenue by the number of installed chambers? $8.347 billion ÷ 100,000 = $83,470 per chamber `calculated`. The actual count exceeds 100,000, so the ratio is lower than $83,470. The filings do not give the amount billed for each system.
+4. A hole is 10 μm deep. If the difference between its widest and narrowest points is 0.1% of that depth, what is the difference in nanometers? 10 μm × 0.1% = 0.01 μm = 10 nm `calculated`.
+
+### Sources for this section
+
+- [Lam Research · 2026 annual report, including Form 10-K](https://investor.lamresearch.com/content/dam/investor/download/488965_P56391_LAM%20RESEARCH%202026%20COMBO_PROOF_REV5_RC_LM_WEB%20ONLY.pdf)
+- [Lam Research · Etch essentials (Semi 101)](https://www.lamresearch.com/blog/etch-essentials-semiconductor-manufacturing/)
+- [Lam Research · Lam Cryo 3.0 announcement, 2024-07-31](https://newsroom.lamresearch.com/2024-07-31-Lam-Research-Introduces-Lam-Cryo-TM-3-0-Cryogenic-Etch-Technology-to-Accelerate-Scaling-of-3D-NAND-for-the-AI-Era)
+- [Lam Research · Etch](https://www.lamresearch.com/products/our-processes/etch/)
+- [Lam Research · Cryogenic etching](https://www.lamresearch.com/products/our-solutions/cryogenic-etching/)
+- [Lam Research · Deposition](https://www.lamresearch.com/products/our-processes/deposition/)
+- [Lam Research · Strip and clean](https://www.lamresearch.com/products/our-processes/strip-clean/)
+
 ## Who buys it
 
 Memory and logic manufacturers buy tools for their fabs and purchase support for systems already installed.

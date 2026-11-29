@@ -33,6 +33,89 @@ ASML supplies machines that project circuit patterns onto silicon wafers, along 
 | --- | --- |
 | 2026 Q3 | Installed Base Management generated EUR 3.29 billion from services and upgrades for customers’ installed machines. [Company results or filing](https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm) |
 
+## Product deep dive
+
+This section draws on public company materials reviewed on 2026-11-29. Values marked `calculated` are calculations.
+
+### Lithography systems
+
+**In brief.** Lithography systems use light to print circuit patterns onto a wafer.
+
+**How it works.** A chip is built up in layers. At each layer, the lithography system transfers a pattern onto the wafer’s light-sensitive coating, called photoresist. The equation below describes the smallest feature it can print.
+
+> Minimum feature size = k1 × wavelength ÷ numerical aperture
+
+- **Wavelength.** Shorter wavelengths print smaller features.
+- **Numerical aperture (NA).** This measures how much light the optics gather. A higher NA resolves smaller features.
+- **k1.** This factor depends on the process. Its physical limit is 0.25.
+
+To print smaller features, shorten the wavelength, increase the NA, or bring k1 closer to its limit.
+
+**Figures**
+
+| System generation | Light source | Wavelength | NA | Resolution stated by ASML | k1 `calculated` |
+| --- | --- | --- | --- | --- | --- |
+| i-line | Ultraviolet light | 365 nm | Not disclosed | Down to 220 nm | — |
+| DUV · KrF | Krypton fluoride laser | 248 nm | Not disclosed | Not disclosed | — |
+| DUV · ArF immersion | Argon fluoride laser | 193 nm | 1.35 | 38 nm | 0.27 |
+| EUV · NXE | Tin plasma | 13.5 nm | 0.33 | 13 nm | 0.32 |
+| EUV · EXE (High NA) | Tin plasma | 13.5 nm | 0.55 | 8 nm | 0.33 |
+
+- Immersion lithography puts a layer of water between the lens and the wafer. Without it, the numerical aperture cannot exceed 1. ASML developed the technique in 2003.
+- EUV uses a lower numerical aperture than DUV, yet its wavelength is less than one-fourteenth as long. That lets EUV print finer features.
+
+**What makes it difficult**
+
+- **Light source.** The system fires molten tin droplets about 25 μm across at 70 m/s. A weaker laser pulse flattens each droplet, then a stronger one turns it into plasma. The cycle repeats 50,000 times per second.
+- **Optics.** Most materials absorb EUV light, so the system uses mirrors in a vacuum. The mirrors have more than 100 layers. The largest is 1 m across.
+- **Development.** ASML says that, over time, it and its partners and suppliers were the only ones still pursuing EUV because of the technical difficulty and cost.
+
+### Installed Base Management
+
+**In brief.** This business covers maintenance and upgrades for equipment ASML has already sold.
+
+**How it works.** Fabs use their lithography systems for years after installation. ASML provides service and upgrades throughout that time. That work can generate revenue in a quarter with zero new system sales.
+
+### Where it fits in chipmaking
+
+Design → **lithography (ASML)** → etching and deposition ([Lam Research](/en/blog/companies/semiconductors/lam-research/), [Applied Materials](/en/blog/companies/semiconductors/applied-materials/)) → inspection and metrology ([KLA](/en/blog/companies/semiconductors/kla/)) → packaging
+
+A single fab uses both types of equipment. It prints the most intricate layers with EUV and the remaining layers with DUV.
+
+### How it makes money
+
+| Revenue stream | What customers pay for | Figures in this guide |
+| --- | --- | --- |
+| New systems | Each system | Included in €32.667 billion of annual consolidated revenue |
+| Installed Base Management | Service contracts and upgrades | About €8.2 billion in 2025 and €3.29 billion in Q3 2026 |
+
+### How to read the figures
+
+| Metric | What it measures | What to keep in mind |
+| --- | --- | --- |
+| Largest customer’s share | 23.9% of net sales in 2025. The two largest accounted for 38.0% combined. | ASML gives the percentages and keeps the customer names confidential. |
+| Installed Base Management revenue | Revenue from equipment already in use | Upgrade sales make it uneven from quarter to quarter. |
+| Resolution | The finest feature the system can print in one exposure | Process node names follow a different convention. |
+
+### What the filings leave open
+
+- Which customers bought which systems and how many.
+- The price of an individual system. Dividing sales by the number of systems gives only an average for each system category.
+
+### Check your understanding
+
+1. If NA rises from 0.33 to 0.55 and k1 stays the same, how much does the feature size shrink? The new size is 0.33 ÷ 0.55 = 0.6 times the old size, a reduction of 40% `calculated`. This is close to the drop from 13 nm to 8 nm in the table.
+2. EUV has about one-quarter of the NA of ArF immersion. Why can it print finer features? Its wavelength is smaller by a factor of 193 ÷ 13.5 = 14.3 `calculated`, while its NA is smaller by a factor of 1.35 ÷ 0.33 = 4.1 `calculated`. The shorter wavelength more than offsets the lower NA.
+3. What annual revenue would ASML record if it repeated its Q3 2026 Installed Base Management sales for four quarters? €3.29 billion × 4 = €13.16 billion `calculated`. When comparing that with about €8.2 billion in 2025, remember that upgrade sales vary from quarter to quarter.
+
+### Sources for this section
+
+- [ASML · Rayleigh criterion](https://www.asml.com/en/technology/lithography-principles/rayleigh-criterion)
+- [ASML · Light and lasers](https://www.asml.com/en/technology/lithography-principles/light-and-lasers)
+- [ASML · Lenses and mirrors](https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors)
+- [ASML · EUV lithography systems](https://www.asml.com/en/products/euv-lithography-systems)
+- [ASML · DUV lithography systems](https://www.asml.com/en/products/duv-lithography-systems)
+
 ## Who buys it
 
 Chipmakers buy lithography systems to equip fabrication lines, then pay for parts, servicing or upgrades over the installed fleet's life.

@@ -56,6 +56,126 @@ SK hynix system ic and SK keyfoundry make chips designed by their customers. SK 
 
 These are management's descriptions in the third-quarter report, Part II, subsection on changes in principal product prices.
 
+## Product deep dive
+
+The technical details and figures below come from publicly available company materials reviewed on 2026-11-29. Derived figures are marked `calculated`.
+
+### HBM
+
+**At a glance.** High-bandwidth memory stacks DRAM dies vertically and connects them through the silicon to move more data per second.
+
+**How it works.** DRAM dies sit on top of a base die. Thousands of tiny holes drilled into each die are filled with conductors to connect the layers. These connections are called through-silicon vias (TSVs). The base die communicates with the GPU.
+
+One measure of HBM performance is bandwidth, the amount of data a single HBM package can transfer per second.
+
+> Bandwidth (GB/s) = number of I/O pins × data rate per pin (Gbps) ÷ 8
+
+- I/O pins are the paths for data to enter or leave. HBM4 has 2,048, twice as many as the previous generation.
+- The data rate per pin tells you how many bits one pin can send per second.
+- Divide by 8 because there are 8 bits in a byte.
+
+Bandwidth rises when the number of pins increases or when each pin can transfer data faster.
+
+**Specifications.**
+
+| Generation | Layers and capacity | I/O pins | Data rate per pin | Bandwidth |
+| --- | --- | --- | --- | --- |
+| HBM3 (4th generation) | 12 layers at 24 GB, with a 16 GB version also available | — | — | 819 GB/s |
+| HBM3E (5th generation) | 8 layers at 24 GB, 12 layers at 36 GB | 1,024 `calculated` | 9.6 Gbps (12-layer version) | 1.18 TB/s (March 2024 announcement) |
+| HBM4 (6th generation) | 12 layers at 36 GB, 16 layers at 48 GB | 2,048 | At least 10 Gbps | Twice the previous generation, at least 2,560 GB/s `calculated` |
+
+- The 6 generations are HBM, HBM2, HBM2E, HBM3, HBM3E and HBM4.
+- The standards organization JEDEC specifies 8 Gbps as HBM4's operating rate. SK hynix reported exceeding that rate.
+- The 1.18 TB/s figure in the table comes from the March 2024 volume-production announcement for HBM3E. Using the 12-layer version's 9.6 Gbps pin rate in the formula gives a theoretical bandwidth of 1,229 GB/s `calculated`.
+
+| Aspect of stacking | What SK hynix reported |
+| --- | --- |
+| Die thickness | For the 24 GB HBM3 stack, SK hynix thinned each die to about 30 μm, about one-third the thickness of a sheet of A4 paper, and stacked 12 dies |
+| 12-layer HBM3E | The 3 GB dies were made 40% thinner to fit 12 in the thickness of an 8-layer stack. Capacity rose 50% |
+| Stacking process | In Advanced MR-MUF, a liquid protective material fills the gaps between stacked dies and cures. SK hynix also used it for HBM4 |
+| Heat dissipation | The 12-layer HBM3E dissipates heat 10% better than the previous generation |
+| Power efficiency | HBM4 improved power efficiency by more than 40% over the previous generation |
+| DRAM process | HBM4 uses 1b, SK hynix's 5th-generation 10 nm-class process |
+| Base die | In-house technology through HBM3E, then TSMC's logic process from HBM4 onward |
+
+**Engineering challenges.**
+
+- Thickness. Adding layers without thickening the package means thinning each die further. SK hynix says MR-MUF controls warpage and reduces pressure on the dies.
+- Heat. The company says a liquid encapsulant dissipates heat better than placing a film between individual dies.
+- Base die. SK hynix uses TSMC's logic process for HBM4 to fit more functions into a small area.
+- Open research. SK hynix's research institute lists taller stacks, tighter TSV spacing and hybrid bonding as areas of interest. Hybrid bonding joins dies without the tiny raised contacts known as bumps.
+
+### DRAM process generations and server modules
+
+**At a glance.** DRAM products differ in the process used to make the dies and the way the dies are packaged.
+
+**How it works.** SK hynix calls its successive 10 nm-class processes 1x, 1y, 1z, 1a, 1b and 1c. The 1c process is the 6th generation. A memory module places multiple DRAM chips on one circuit board.
+
+**Specifications.**
+
+| Product | Design | What SK hynix reported |
+| --- | --- | --- |
+| 3DS RDIMM | A server module that uses TSVs to connect 2 or more DRAM dies | 256 GB |
+| MRDIMM | A module that operates 2 ranks, or groups of memory chips, at the same time | 128 GB |
+| RDIMM | A server module using the 1c process | 64 GB |
+| SOCAMM2 | A module for AI servers that uses low-power DRAM | 96 GB and 192 GB (1c process) |
+| LPDDR6 | Mobile DRAM on the 1c process | 16 Gb, up to 10.7 Gbps |
+
+### Where SK hynix fits in the supply chain
+
+Equipment from suppliers such as [Lam Research](/en/blog/companies/semiconductors/lam-research/) → **DRAM wafer processing, TSVs and die stacking (SK hynix)** → Packaging alongside a compute chip ([TSMC](/en/blog/companies/semiconductors/tsmc/) CoWoS) → AI accelerators such as those made by [NVIDIA](/en/blog/companies/semiconductors/nvidia/)
+
+CoWoS is TSMC's packaging process for connecting a compute chip and HBM side by side on an interposer. It is also known as 2.5D packaging because the HBM dies are stacked vertically in 3D, then placed in a 2D arrangement next to the compute chip. For HBM4, the base die is also made on a TSMC process. SK hynix and TSMC work together on integrating HBM with CoWoS.
+
+### How SK hynix earns revenue
+
+| Business | What drives revenue | Figures from the main article |
+| --- | --- | --- |
+| DRAM, including HBM | Bits sold × average selling price | Q3 2026 shipments rose around 10%, and prices were up by a percentage in the high 20s |
+| NAND and SSDs | Bits sold × average selling price | Shipments fell slightly, and prices were up by a percentage in the mid-20s |
+| Long-term supply contracts | Total contract value and duration | The company treats these terms as commercially confidential |
+
+SK hynix recognizes revenue when control of the product passes to the customer. In 2025, 99.9% of revenue was recognized at a point in time `calculated`.
+
+### How to read the metrics
+
+| Metric | What it means | What to watch for |
+| --- | --- | --- |
+| Bit shipment growth | The percentage change from the previous quarter in the total memory capacity sold, measured in bits | It measures capacity sold. The company reports approximate figures such as “around 10%” |
+| Average selling price (ASP) | Revenue divided by the number of bits shipped | It can rise because of a shift toward more expensive products even if prices for individual products hold steady. The mix shifted toward HBM4 for DRAM in Q3 |
+| Market share | Share by revenue, citing IDC | The Q2 2026 figure covers one quarter. The 3 preceding figures are annual |
+| Bandwidth | The amount of data one HBM package can transfer per second | Capacity, measured in GB, is how much the package holds |
+
+Multiply the shipment and price factors to estimate the change in revenue for the product.
+
+> Revenue growth = (1 + shipment growth) × (1 + price change) − 1
+
+### What the filings leave open
+
+- Standalone HBM revenue, shipments and prices. The company reports HBM within DRAM.
+- Exact shipment and price changes. The company reports ranges.
+- How much of HBM sales comes from HBM3E and how much comes from HBM4.
+
+### Check your understanding
+
+1. What is the minimum bandwidth of SK hynix HBM4? → 2,048 × 10 ÷ 8 = 2,560 GB/s `calculated`. At the JEDEC rate of 8 Gbps, 2,048 × 8 ÷ 8 = 2,048 GB/s `calculated`.
+2. What is the capacity of one DRAM die in the 12-layer 36 GB stack and the 16-layer 48 GB stack? → 36 ÷ 12 = 3 GB and 48 ÷ 16 = 3 GB `calculated`. The per-die capacity is the same, and the stacks differ in how many dies they contain.
+3. If DRAM prices rose 27–29% in Q3, how much would DRAM revenue have grown? → 1.10 × 1.27 ≈ 1.40 and 1.10 × 1.29 ≈ 1.42, an increase of about 40–42% `calculated`. Total company revenue rose 31.9%, from KRW 79.3 trillion to KRW 104.6 trillion `calculated`, below the estimate for DRAM. NAND prices rose by a percentage in the mid-20s, but shipments fell, so NAND revenue grew more slowly than prices. The quarterly filing did not specify the currency used to measure price changes.
+
+### Sources for this section
+
+- [SK hynix · HBM4 development complete and volume production ready (2025-09-12)](https://news.skhynix.com/en/sk-hynix-completes-worlds-first-hbm4-development-and-readies-mass-production/)
+- [SK hynix · Volume production of 12-layer HBM3E (2024-09-26)](https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-the-world-first-12-layer-hbm3e/)
+- [SK hynix · Volume production of HBM3E (2024-03-19)](https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-industry-first-hbm3e/)
+- [SK hynix · HBM3 development (2021-10-20)](https://news.skhynix.com/en/sk-hynix-announces-development-of-hbm3-dram/)
+- [SK hynix · HBM4 collaboration with TSMC (2024-04-19)](https://news.skhynix.com/sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership/)
+- [SK hynix · TSMC OIP Conference 2026](https://news.skhynix.com/en/tsmc-oip-conference-2026/)
+- [SK hynix · TSMC Technology Symposium 2026](https://news.skhynix.com/en/tsmc-technology-symposium-2026/)
+- [SK hynix research institute · Advanced memory package architecture](https://research.skhynix.com/research-areas/advanced-package/advanced-memory-package-architecture)
+- [SK hynix Q3 2026 filing](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001715)
+- [SK hynix 2025 business report](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635)
+- [Micron · HBM3E specifications and the relationship between pin count and bandwidth](https://www.micron.com/products/memory/hbm/hbm3e)
+
 ## Who buys it
 
 SK hynix sells directly and through distributors. Local subsidiaries handle sales in its overseas markets. The group describes long-term memory supply contracts with major customers but withholds their terms and values for commercial reasons.

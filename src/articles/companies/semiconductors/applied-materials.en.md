@@ -31,6 +31,115 @@ Applied Materials makes and services equipment that deposits, removes, modifies 
 | --- | --- |
 | FY2026 Q3 | Revenue was USD 9.12 billion, operating income was USD 3.08 billion and operating cash flow was USD 3.04 billion. [Company results or filing](https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-third-quarter-2026-results) |
 
+## Product deep dive
+
+This section draws on public company materials reviewed on 2026-11-29. Values marked `calculated` are calculations.
+
+### Deposition equipment
+
+**In brief.** Deposition systems lay thin films on a wafer. These films can carry current or keep it from flowing between parts of a circuit.
+
+**How it works.** The choice of method depends on the material and the shape it needs to cover. Applied Materials describes five methods in its fiscal 2022 annual report.
+
+| Method | How the film forms | Typical films or uses |
+| --- | --- | --- |
+| Chemical vapor deposition (CVD) | A gas containing atoms of the material reacts at the wafer surface and leaves a solid film. | Insulating and metal films |
+| Physical vapor deposition (PVD) | Atoms are knocked free from a metal target and deposited on the wafer. | Metal films, including transistor gates and the barrier and seed layers beneath copper wiring |
+| Atomic layer deposition (ALD) | A sequence of reactions builds up the film an atomic layer at a time. | Very thin films that coat the insides of nanoscale structures evenly |
+| Electrochemical deposition (ECD) | Metal atoms deposit on a surface immersed in an electrolyte. | Metal films |
+| Epitaxy | Silicon grows on the wafer in an ordered crystal structure. | Crystalline layers used in transistors to improve chip speed |
+
+**What makes it difficult**
+
+- **Deep, narrow features.** In tall, narrow 3D structures, older deposition and etching methods have trouble getting material evenly from top to bottom.
+- **Temperature.** A silicon nitride film goes down at low temperature to protect nearby features. It still has to withstand harsh chemicals later in the process.
+- **Plasma.** Electrical energy separates a gas into ions and electrons. With conventional methods, increasing the density of that plasma can cause the ions to damage structures.
+
+### Etching, polishing, and ion implantation
+
+**In brief.** These systems remove parts of a deposited film, flatten the wafer, or change the electrical properties of silicon.
+
+**How it works**
+
+| Process | What it does | Why it matters |
+| --- | --- | --- |
+| Etching | Selectively removes material from the wafer. Applied sells systems for dielectric, metal, and silicon films. | Chipmaking repeats this step many times. |
+| Chemical mechanical planarization (CMP) | Polishes the wafer surface flat. | Helps later lithography and deposition steps run accurately and keeps film thickness uniform. |
+| Ion implantation | Directs a beam of charged dopant ions at the wafer. | Changes the electrical properties where the ions land, which helps form transistors. |
+| Rapid thermal processing (RTP) | Heats the wafer quickly, mainly for annealing. | Changes the properties of deposited films. |
+
+**What makes it difficult**
+
+- **Limits of wet etching.** Each layer of 3D NAND contains metal wiring called wordlines. Wet etching has been used to isolate them with liquid chemicals. As the stack gets taller, the liquid has more trouble reaching the bottom of the feature and etches more near the top.
+- **New metals.** Wordlines have begun using low-resistance molybdenum. On 2026-06-15, Applied introduced a system that uses gas to etch molybdenum selectively.
+
+### Applied Global Services (AGS)
+
+**In brief.** AGS sells service and spare parts for installed equipment, as well as fab automation software.
+
+**How it works.** Demand for service and parts follows the number of installed systems, wafer starts, and fab utilization. Applied says newer systems require more service. The company is moving this business toward subscription contracts to make revenue easier to forecast.
+
+**Figures**
+
+| Metric | Value | Period or date |
+| --- | --- | --- |
+| AGS revenue | $6.385 billion | Fiscal year ended 2025-10-26 |
+| AGS backlog | $7,141 million, or 48% of the $15,002 million total | 2025-10-26 |
+| Subscriptions as a share of recurring service and parts revenue | More than two-thirds | Fiscal 2025 |
+| Parts and service distribution locations | More than 200 | Fiscal 2024 |
+| Equipment warranty | 12 months after installation | Fiscal 2025 |
+
+### Other products
+
+- **Display equipment.** Applied uses technology similar to its semiconductor tools to make LCD and OLED panels. The main differences are the size and material of the substrate, which is usually glass.
+- **200 mm wafer equipment.** Applied sells these systems to fabs making chips on mature processes. Sales were included in AGS through fiscal 2025.
+- **Inspection and metrology.** These systems use light and electron beams to detect and confirm defects.
+
+### Where it fits in chipmaking
+
+Design → lithography ([ASML](/en/blog/companies/semiconductors/asml/)) → **etching and deposition (Applied Materials)** and [Lam Research](/en/blog/companies/semiconductors/lam-research/) → inspection and metrology ([KLA](/en/blog/companies/semiconductors/kla/)) → packaging
+
+Lithography prints a pattern in the photoresist, and etching transfers the pattern into the film beneath it. Deposition fills the etched areas with new material. CMP then smooths the surface. Applied also sells inspection, metrology, and packaging systems farther along the manufacturing process.
+
+### How it makes money
+
+| Revenue stream | What customers pay for | Figures for the fiscal year ended 2025-10-26 |
+| --- | --- | --- |
+| Semiconductor Systems | Each system | $20.798 billion |
+| Applied Global Services | Service contracts, including subscriptions, spare parts, and 200 mm equipment | $6.385 billion |
+| Corporate and reconciling items | Display equipment and other items | $1.185 billion |
+
+Applied generally recognizes equipment and spare parts revenue all at once at shipment or delivery. The company recognizes service contracts over the contract term, which is usually no longer than 12 months.
+
+### How to read the figures
+
+| Metric | What it measures | What to keep in mind |
+| --- | --- | --- |
+| Semiconductor Systems revenue by market | In fiscal 2025, foundry, logic, and other accounted for 67%, DRAM for 26%, and NAND for 7%. | Applied gives the market mix. It does not break out sales by tool type, such as deposition or etch. |
+| Backlog | Orders and service contracts received but not yet recognized as revenue. Backlog stood at $15,002 million on 2025-10-26. | Applied expects about 31% to take longer than 12 months to fill. Orders can change or be canceled. |
+| Segment revenue | Semiconductor Systems and Applied Global Services | From the first quarter of fiscal 2026, 200 mm equipment moved to Semiconductor Systems. The segment totals on either side of that change are harder to compare. |
+| Customer concentration | The two customers accounted for about 19% and 15% in fiscal 2025 and about 20% and 14% in the nine months through 2026-07-26. | The filing gives the shares without naming the customers. |
+
+### What the filings leave open
+
+- Individual sales totals for deposition, etching, CMP, and ion implantation equipment.
+- The price of an individual system.
+- Standalone display revenue. Starting with the fiscal 2025 Form 10-K, display is included in Corporate and reconciling items.
+
+### Check your understanding
+
+1. In the fiscal year ended 2025-10-26, what share of the $28.368 billion in revenue came from AGS? 6.385 ÷ 28.368 = 22.5% `calculated`. That includes 200 mm equipment.
+2. How many times annual AGS revenue was in the AGS backlog? $7,141 million ÷ $6,385 million = 1.12 times `calculated`. The backlog includes long-term service contracts and maintenance fees.
+3. Roughly how much equipment did Applied sell to NAND and DRAM fabs in fiscal 2025? For NAND, 20.798 × 7% = $1.456 billion `calculated`. For DRAM, 20.798 × 26% = $5.407 billion `calculated`. These are estimates because the percentages were disclosed as whole numbers.
+
+### Sources for this section
+
+- [Applied Materials fiscal 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm)
+- [Applied Materials 2025 annual report, including the shareholder letter (AnnualReports.com copy)](https://www.annualreports.com/HostedData/AnnualReports/PDF/NASDAQ_AMAT_2025.pdf)
+- [Applied Materials 2024 annual report, including Form 10-K (AnnualReports.com copy)](https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_AMAT_2024.pdf)
+- [Applied Materials 2022 annual report, including Form 10-K (AnnualReports.com copy)](https://www.annualreports.com/HostedData/AnnualReportArchive/a/NASDAQ_AMAT_2022.pdf)
+- [Applied Materials · Deposition and selective etch systems, 2026-06-15 (Nasdaq copy)](https://www.nasdaq.com/press-release/applied-materials-unveils-deposition-and-selective-etch-systems-advance-3d-chip)
+
 ## Who buys it
 
 Chip and display makers order capital equipment. Service customers purchase parts, maintenance and upgrades for their installed tools.

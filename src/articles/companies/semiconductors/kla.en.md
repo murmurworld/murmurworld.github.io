@@ -34,6 +34,109 @@ KLA supplies tools that find wafer defects and measure features during productio
 | --- | --- |
 | FY2027 Q1 | China accounted for 34.5% of revenue by geography, compared with 39.5% a year earlier. [Company results or filing](https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/exhibit991earningsrelease0.htm) |
 
+## Product deep dive
+
+This section draws on public company materials reviewed on 2026-11-29. Values marked `calculated` are calculations.
+
+### Inspection equipment
+
+**In brief.** Inspection tools find particles and pattern defects on a wafer, then report their location and type.
+
+**How it works.** One of KLA’s main optical inspection systems uses broadband plasma (BBP). A laser ignites a plasma, a state in which gas contains ions and free electrons. The plasma produces bright light across a range of wavelengths. As the tool scans the wafer, sensors collect images in the reflected light.
+
+The system finds defects by comparison. It takes an image at a given point on one die and compares it with the same point on a neighboring die. Pixels that differ from their surroundings are potential defects. The tool can detect a defect without resolving its shape, even when the wavelength is 20 times the defect size and the pixel is more than twice that size.
+
+Electron-beam tools use electrons to form an image. Their high resolution makes them useful for defect review, where a tool re-images and classifies a defect already found by optical inspection. Other electron-beam tools detect tiny defects directly, including ones deep inside a feature.
+
+**Figures**
+
+| Method | What it uses | What it does | KLA product families |
+| --- | --- | --- | --- |
+| Optical · Broadband plasma | Light across multiple wavelengths | Rapidly inspects the full patterned wafer | 39xx, 29xx |
+| Optical · Laser scanning | Laser light | Monitors defects in high-volume production | Voyager, Puma |
+| Optical · Unpatterned wafers | Deep ultraviolet (DUV) laser | Checks equipment, processes, and materials | Surfscan |
+| Electron-beam inspection | Electrons | Finds small defects and ones in deep, narrow features | eSL10 |
+| Electron-beam review | Electrons | Makes high-resolution images for classifying defects | eDR7xxx, eDRX1 |
+
+**What makes it difficult**
+
+- **Speed and sensitivity.** A defect can appear anywhere on the wafer, so the system has to search the whole surface for nanoscale defects at production speed.
+- **False signals.** Variations in the pattern or process can look like defects. An algorithm filters out that noise.
+- **Computing load.** An imaging computer with custom GPUs analyzes the images in real time.
+
+### Metrology equipment
+
+**In brief.** Metrology measures circuit widths, film thicknesses, and how closely patterns line up from layer to layer.
+
+**How it works.** Inspection tells the fab whether there is a defect. Metrology tells it how large or small a feature is. If a measurement is off target, the fab can adjust the process settings.
+
+| Measurement | What it means | Methods and product families |
+| --- | --- | --- |
+| Overlay | The misalignment between patterns on adjacent layers | Imaging (Archer) and light scattering (ATL) |
+| Dimensions and 3D shape | Critical dimension (CD), sidewall angle, and etch depth | Optical (SpectraShape) and X-ray (Axion) |
+| Film thickness | Film thickness, refractive index, and stress | Spectroscopic ellipsometry using light across a broad range of wavelengths (SpectraFilm, Aleris) |
+| Wafer shape | Warp and flatness, including warp after deposition in 3D NAND with 96 layers or more | Systems that measure wafer-wide shape and geometry on both surfaces (PWG) |
+
+**What makes it difficult**
+
+- **Deep structures.** Seeing inside deep features in 3D NAND and DRAM is difficult. Preparing a cross-section for electron microscopy takes time. X-ray metrology measures the structure without cutting the wafer.
+- **Precision.** The newest film-thickness systems can measure variations smaller than an angstrom. One angstrom is 0.1 nm.
+
+### Other products
+
+- **Reticle inspection.** A reticle, or mask, carries the original circuit pattern used in lithography. A defect on it can print repeatedly on every die on the wafer. Both reticle makers and chip fabs use these inspection systems.
+- **Software.** Collects inspection and metrology data to classify defects and calculate process corrections.
+- **Specialty semiconductor process tools.** Deposition and etching systems for fabs that make microelectromechanical systems (MEMS) and power semiconductors.
+- **PCB and component inspection.** Checks printed circuit boards (PCBs) and packaged chips.
+
+### Where it fits in chipmaking
+
+Design → lithography ([ASML](/en/blog/companies/semiconductors/asml/)) → etching and deposition ([Lam Research](/en/blog/companies/semiconductors/lam-research/), [Applied Materials](/en/blog/companies/semiconductors/applied-materials/)) → **inspection and metrology (KLA)** → packaging
+
+Inspection and metrology occupy one place in the diagram and recur throughout the factory. KLA says advanced chips go through hundreds of repetitions of deposition, patterning, etching, heat treatment, inspection, and measurement.
+
+> Overall yield = yield at step 1 × yield at step 2 × … × yield at the final step
+
+Yield is the share of chips that work. Small losses at each step compound as the number of steps grows. Inspection and metrology help the fab see early where the process went off course. With an advanced fab costing well over $10 billion to build, how quickly it improves yield has a major effect on profitability.
+
+### How it makes money
+
+| Revenue stream | What customers pay for | Figures for the fiscal year ended 2026-06-30 |
+| --- | --- | --- |
+| Products | Each system, plus software licenses | $10.454 billion, including $6.631 billion in wafer inspection and $2.707 billion in patterning |
+| Services | Maintenance contracts and spare parts | $3.126 billion |
+
+KLA recognizes product revenue at the point when control passes to the customer. It recognizes maintenance contract revenue over the contract term. It also allocates part of the system price to the standard 12-month warranty and recognizes that amount over the warranty period.
+
+### How to read the figures
+
+| Metric | What it measures | What to keep in mind |
+| --- | --- | --- |
+| Service share | About 23% of total revenue in fiscal 2026 | It follows the installed base, utilization, and contract renewal rates. |
+| Backlog | $7.86 billion on 2025-06-30 and $12.57 billion on 2026-06-30 | KLA says the backlog is a poor guide to when revenue will be recognized. Orders may change, slip, or be canceled. |
+| Largest customer’s share | About 19% in each of fiscal 2026 and fiscal 2025 | TSMC is the only customer listed in the table of customers above 10%. |
+| Wafer inspection and patterning revenue | Categories the Form 10-K uses to break out product sales | The filing does not say which equipment is included in patterning. |
+
+### What the filings leave open
+
+- Separate sales totals for optical inspection and electron-beam inspection.
+- How patterning revenue divides between metrology and reticle inspection.
+- The price of an individual system.
+
+### Check your understanding
+
+1. What share of the $13.579 billion in revenue for the fiscal year ended 2026-06-30 came from services? 3.126 ÷ 13.579 = 23.0% `calculated`. That matches the Form 10-K’s “approximately 23%.”
+2. What share of product revenue came from wafer inspection and patterning? Wafer inspection: 6.631 ÷ 10.454 = 63.4% `calculated`. Patterning: 2.707 ÷ 10.454 = 25.9% `calculated`.
+3. How large was the $12.57 billion backlog on 2026-06-30 compared with that year’s revenue and the $7.86 billion backlog one year earlier? It was 12.57 ÷ 13.579 = 0.93 times annual revenue `calculated` and 12.57 ÷ 7.86 = 1.60 times the earlier backlog `calculated`.
+
+### Sources for this section
+
+- [KLA · Fiscal 2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
+- [KLA · Defect inspection and review](https://www.kla.com/products/chip-manufacturing/defect-inspection-review)
+- [KLA · Metrology](https://www.kla.com/products/chip-manufacturing/metrology)
+- [KLA · Reticle qualification](https://www.kla.com/products/reticle-qualification)
+- [KLA · Broadband plasma inspection technology](https://www.kla.com/advance/innovation/klas-legacy-of-broadband-plasma-products-lights-the-way-for-future-innovations)
+
 ## Who buys it
 
 Semiconductor and electronics manufacturers buy tools to detect defects, measure features and manage yields.

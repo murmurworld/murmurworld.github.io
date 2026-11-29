@@ -36,6 +36,128 @@ NVIDIA’s H200 uses Micron’s 24 GB HBM3E stack, built from eight DRAM dies. F
 | --- | --- |
 | FY2026 Q4 | Revenue was USD 54.23 billion and operating activities generated USD 43.97 billion in cash. [Company results or filing](https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm) |
 
+## Product deep dive
+
+The technical details and figures below come from publicly available company materials reviewed on 2026-11-29. Derived figures are marked `calculated`.
+
+### DRAM
+
+**At a glance.** DRAM holds the data a processor is using. Its contents disappear when the power is off.
+
+**How it works.** A DRAM cell contains one capacitor and one transistor. A charged capacitor represents 1 and an empty one represents 0. The transistor acts as the switch controlling access to the capacitor.
+
+Charge gradually leaks even when the cell sits idle. The memory restores it at regular intervals in a process called refresh.
+
+Moving to a new process generation can fit more bits on a wafer and reduce the cost per bit. Micron calls its successive DRAM processes 1α (alpha), 1β (beta) and 1γ (gamma). The 1γ generation is Micron's first DRAM process to use extreme ultraviolet (EUV) lithography.
+
+In product names, DDR stands for double data rate. It transfers data twice per clock cycle, once on the rising edge and once on the falling edge.
+
+**Specifications.**
+
+| Metric | DDR4 | DDR5 |
+| --- | --- | --- |
+| Transfer rate | Up to 3,200 MT/s | 4,800–8,800 MT/s |
+| Operating voltage | 1.2 V | 1.1 V |
+| Capacity per chip | 2–16 Gb | 16 Gb, 24 Gb or 32 Gb |
+
+MT/s measures the number of data transfers per second in millions.
+
+| Process generation | What Micron reported |
+| --- | --- |
+| 1α | Production of 1α DDR4 began at the Manassas, Virginia, fab in fiscal 2026 |
+| 1β | Used for 36 GB, 12-layer HBM4 |
+| 1γ | Shipments began in fiscal 2025. Bit density per wafer is more than 30% higher than on 1β. It accounted for more than half of DRAM bit production in Q4 of fiscal 2026 |
+
+**Manufacturing challenges.**
+
+- Cost. Micron says line width, the number of mask layers and process steps, and yield determine manufacturing costs.
+- Capacity. Micron says the additional bits made possible by process improvements still leave a need for more wafer capacity. Groundbreaking for its first New York fab took place in January 2026, with the first wafers planned for 2030.
+
+### HBM
+
+**At a glance.** High-bandwidth memory stacks DRAM dies connected by through-silicon vias (TSVs). The [SK hynix article](/en/blog/companies/semiconductors/sk-hynix/) explains the stacking structure and process in more detail.
+
+**How it works.** Micron says it makes HBM from three kinds of wafers: DRAM dies with TSVs, thicker top dies without TSVs and logic dies with TSVs. Only dies that pass testing are stacked on top of the logic die. The top die acts as memory and lends mechanical support to the stack.
+
+Bandwidth depends on the number of I/O pins and the rate at which each pin transfers data.
+
+> Bandwidth (GB/s) = number of pins × data rate per pin (Gbps) ÷ 8
+
+**Specifications.**
+
+| Product | I/O pins | Data rate per pin | Bandwidth | What Micron reported |
+| --- | --- | --- | --- | --- |
+| HBM3E, 8 layers, 24 GB | 1,024 | More than 9.2 Gbps | More than 1.2 TB/s | Used in NVIDIA's H200 |
+| HBM3E, 12 layers, 36 GB | 1,024 | More than 9.2 Gbps | More than 1.2 TB/s | More than half of Micron's HBM shipments in fiscal 2026 |
+| HBM4, 12 layers, 36 GB | 2,048 | More than 11 Gbps | More than 2.8 TB/s | Uses the 1β process. 2.3× the bandwidth of HBM3E and more than 20% better power efficiency |
+| HBM4, 16 layers, 48 GB | — | — | — | Samples shipped to customers. 33% more capacity than the 12-layer version |
+
+- The 12-layer versions of HBM4 and HBM3E hold the same amount of data. HBM4 moves it faster.
+- Micron says it designs and manufactures both the HBM4 logic die, also called the base die, and the DRAM dies in-house.
+- Micron says the next product, HBM4E, uses its 1γ process and that it plans to ramp volume production in 2027.
+
+**Manufacturing challenges.**
+
+- Connecting very thin dies through thousands of TSVs calls for greater manufacturing precision, Micron says.
+- The 10-K identifies achieving consistent yields and quality across multiple stacked dies as a technical barrier.
+
+### Other products
+
+- NAND. Micron uses the generation names G8 and G9 and makes both TLC and QLC NAND. The [Sandisk article](/en/blog/companies/semiconductors/sandisk/) explains those terms and how the cells work.
+- SSDs. Micron began shipping its 245 TB 6600 ION SSD, based on G9 QLC NAND, in fiscal 2026.
+
+### Where Micron fits in the supply chain
+
+Equipment from suppliers such as [Lam Research](/en/blog/companies/semiconductors/lam-research/) → **Wafer processing, assembly and testing (Micron)** → Accelerator, server and device makers such as [NVIDIA](/en/blog/companies/semiconductors/nvidia/)
+
+Micron manufactures in its own fabs and outsources some production steps. It also makes its own HBM base dies. For HBM4, [SK hynix](/en/blog/companies/semiconductors/sk-hynix/) uses a [TSMC](/en/blog/companies/semiconductors/tsmc/) logic process for the base die.
+
+### How Micron earns revenue
+
+| Business unit | Products and customers | Fiscal 2026 revenue (USD billions) |
+| --- | --- | --- |
+| Cloud Memory Business Unit (CMBU) | Memory for hyperscale cloud customers and HBM for all data center customers | 43.085 |
+| Core Data Center Business Unit (CDBU) | Data center SSDs and NAND, and memory for OEMs, enterprises and neocloud customers | 37.592 |
+| Mobile and Client Business Unit (MCBU) | Memory and storage for phones and PCs | 36.601 |
+| Automotive and Embedded Business Unit (AEBU) | Memory and storage for automotive, industrial and consumer devices | 15.886 |
+
+HBM revenue appears under CMBU in the business-unit breakdown and under DRAM in the product breakdown. Micron recognizes revenue when the customer takes control of the product. Its multiyear agreements with strategic customers use take-or-pay terms, which require customers to pay for committed volumes even if they buy less. Most include a price floor and ceiling.
+
+### How to read the metrics
+
+| Metric | What it means | What to watch for |
+| --- | --- | --- |
+| Bit shipments | Total memory capacity sold, measured in bits | DRAM and NAND shipments each grew by a percentage in the mid-20s in fiscal 2026. Micron reports an approximate range |
+| Average selling price (ASP) | Revenue divided by bits shipped | DRAM ASP rose about 180% and NAND ASP about 200%. These figures include volumes sold under contracts with price limits |
+| Business-unit revenue | Revenue broken down by customer market | The product, geographic and business-unit tables present different views of the same revenue |
+| Bandwidth and capacity | The amount of data transferred per second and the amount held | A new generation can raise bandwidth while capacity stays the same |
+
+> Revenue growth = (1 + shipment growth) × (1 + price change) − 1
+
+### What the filings leave open
+
+- Standalone HBM revenue. The product breakdown has 3 lines: DRAM, NAND and other.
+- The exact share of production by process generation. The company describes it as more than half.
+- Customer names. No individual customer represented more than 10% of revenue in fiscal 2026.
+
+### Check your understanding
+
+1. If bit shipments rose 25% and prices rose 180%, how much would DRAM revenue grow? → 1.25 × 2.80 = 3.50×, or a 250% increase `calculated`. Using the figures in the main article gives 100.679 ÷ 28.578 = 3.52× `calculated`. The 10-K reported 252% growth.
+2. What bandwidth does the formula give for HBM4? → 2,048 × 11 ÷ 8 = 2,816 GB/s `calculated`, consistent with Micron's reported figure of more than 2.8 TB/s. For HBM3E, 1,024 × 9.2 ÷ 8 gives 1,178 GB/s `calculated`.
+3. What is the capacity per die in the 8-layer 24 GB, 12-layer 36 GB and 16-layer 48 GB stacks? → 24 ÷ 8, 36 ÷ 12 and 48 ÷ 16 all give 3 GB `calculated`. The 16-layer version holds 48 ÷ 36 = 1.33× as much as the 12-layer version `calculated`.
+
+### Sources for this section
+
+- [Micron FY2026 10-K (investor relations copy)](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000723125/0c98fec7-7a71-4772-886d-de87a788cf60.html)
+- [Micron · DDR5 product information](https://www.micron.com/products/memory/dram-components/ddr5-sdram)
+- [Micron · 1γ DRAM technology](https://www.micron.com/products/memory/1gamma-dram-technology)
+- [Micron · HBM4 product information](https://www.micron.com/products/memory/hbm/hbm4)
+- [Micron · HBM3E product information](https://www.micron.com/products/memory/hbm/hbm3e)
+- [Micron · HBM3E for H200 enters volume production (2024-02-26)](https://investors.micron.com/news/press-release/2024/Micron-Commences-Volume-Production-of-Industry-Leading-HBM3E-Solution-to-Accelerate-the-Growth-of-AI-02-26-2024/default.aspx)
+- [Micron · HBM4 for Vera Rubin shipments (2026-03-16)](https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx)
+- [SK hynix Newsroom · Semiconductor 101 and DRAM refresh](https://news.skhynix.com/en/semiconductor-101-when-semiconductors-sk-hynix-made-their-mark-on-the-world/)
+- [SK hynix · HBM4 collaboration with TSMC (2024-04-19)](https://news.skhynix.com/sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership/)
+
 ## Who buys it
 
 Memory is sold to electronics and system manufacturers, hyperscalers and distributors. Direct end-market categories and reportable units can change between years.

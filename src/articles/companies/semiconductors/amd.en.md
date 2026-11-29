@@ -36,6 +36,106 @@ AMD designs CPUs for servers and PCs, graphics processors and AI accelerators. E
 | --- | --- |
 | 2026 Q3 | Data Center generated USD 8.5 billion, or 64% of revenue. [Company results or filing](https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm) |
 
+## Product deep dive
+
+The technical explanations and figures draw on public company materials, checked on November 29, 2026. Figures marked `calculated` are worked out from the published data.
+
+### CPUs (EPYC and Ryzen)
+
+**In brief.** A CPU runs the instructions in a program. EPYC goes into servers and Ryzen into PCs.
+
+**How it works.** An instruction set defines the commands a CPU understands. EPYC and Ryzen use the x86 instruction set, so enterprise software written for x86 can run on EPYC. Intel maintains the instruction set.
+
+A core is a unit that runs instructions. Cloud providers rent out computing capacity as virtual CPUs (vCPUs) mapped to the processor's cores. More cores let a server host more vCPUs. AMD builds a CPU from several smaller dies called chiplets and puts them together in one package.
+
+**Specifications.**
+
+| Product | Manufacturer's specifications |
+| --- | --- |
+| EPYC 9005 series | Up to 192 cores (Zen 5 or Zen 5c), memory up to DDR5-6400 |
+| EPYC 9965 | 192 cores, 500 W thermal design power (TDP) |
+
+**What makes it difficult.**
+
+- Operating system support is an ongoing requirement for selling x86 products. AMD says it depends on Microsoft's support.
+- TSMC fabricates all AMD CPU and GPU wafers on 7 nm and smaller process nodes.
+
+### AI accelerators (Instinct)
+
+**In brief.** Instinct GPUs train and run AI models in data centers.
+
+**How it works.** Instinct uses AMD's CDNA architecture. ROCm is its open software stack of compilers, libraries and runtimes for AMD GPUs. HIPIFY helps port code written for CUDA. AMD has also previewed Helios, a rack design that puts CPUs, GPUs and networking in one system.
+
+**Specifications.**
+
+| Metric | Instinct MI355X |
+| --- | --- |
+| Memory | 288 GB (HBM3E) |
+| Memory bandwidth | 8 TB/s |
+| Board power | 1,400 W |
+| Process nodes | TSMC 3 nm and 6 nm |
+| Transistor count | 185 billion |
+
+**What makes it difficult.**
+
+- **Export controls.** Since April 2025, sales of the MI308 to China have required a license. The requirement led to an inventory charge of about $440 million.
+- **Customers' own designs.** Some customers develop their own data center processors and accelerators.
+
+### Embedded products and FPGAs
+
+**In brief.** This business sells embedded processors and FPGAs, chips with circuits that can be reconfigured after manufacturing.
+
+**How it works.** A conventional chip has its circuitry fixed at the factory. A field-programmable gate array (FPGA) lets customers configure its logic and change it again later. An adaptive system-on-chip combines FPGA logic with a processor. These chips go into aerospace and defense systems, cars, industrial equipment, communications gear, and test and measurement instruments.
+
+Customers use them for a long time. AMD says FPGAs are typically used for more than 15 years. It plans to supply its 7 Series through 2040 and UltraScale+ through 2045. The 7 Series uses a 28 nm process and UltraScale+ uses TSMC's 16 nm process.
+
+### Where AMD fits in the supply chain
+
+Design (**AMD**) → wafer fabrication ([TSMC](/en/blog/companies/semiconductors/tsmc/), GlobalFoundries, UMC, [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/)) → assembly, testing and packaging (joint ventures with Tongfu, plus SPIL and KYEC) → server and PC manufacturers, cloud providers
+
+AMD uses outside foundries for all of its wafers. It uses GlobalFoundries for 12 nm and 14 nm products and has a contract securing an annual allocation through 2026. It competes with [Intel](/en/blog/companies/semiconductors/intel/) in CPUs and [NVIDIA](/en/blog/companies/semiconductors/nvidia/) in accelerators.
+
+### How AMD makes money
+
+| Segment | What it sells | What customers pay for | 2025 revenue | 2025 operating income |
+| --- | --- | --- | --- | --- |
+| Data Center | EPYC, Instinct and data center FPGAs | Each chip | $16.635 billion | $3.6 billion |
+| Client and Gaming | Ryzen, Radeon and semi-custom SoCs (chips designed with customers) | Each chip, with development fees for semi-custom products | $14.55 billion | $2.9 billion |
+| Embedded | Embedded CPUs, FPGAs and adaptive SoCs | Each chip | $3.454 billion | $1.2 billion |
+| All Other (outside the segments) | $2.3 billion in amortization of acquired intangible assets and $1.6 billion in stock-based compensation | — | — | $4.0 billion loss |
+
+AMD recognizes standard product revenue when it ships to customers. It recognizes revenue from custom products over the production period. Segment costs include materials and outsourced manufacturing. Purchase commitments include wafers and substrates, cloud services and software licenses.
+
+### How to read the metrics
+
+| Metric | What it measures | What to watch for |
+| --- | --- | --- |
+| Data Center revenue | $8.5 billion in Q3 2026, or 64% of total revenue | Combines EPYC, Instinct and other data center chips |
+| Segment operating income | Segment revenue after the segment's costs and expenses | Amortization of acquired intangible assets and stock-based compensation appear in All Other |
+| Client revenue | $10.64 billion in 2025 and $7.054 billion a year earlier | AMD attributes the change to processor shipments rising 31% and average selling prices rising 15% |
+| Gross margin | 50% in 2025 and 49% in 2024 | The 2025 figure includes the MI308 inventory charge |
+| Purchase commitments | About $12.2 billion at the end of 2025 | Combines purchases of wafers and substrates, cloud services and software licenses |
+
+### What the filings leave open
+
+- Separate revenue figures for EPYC and Instinct
+- Wafer purchases by foundry, including volumes and prices
+- Semi-custom revenue by customer
+
+### Check your understanding
+
+1. How much does revenue grow if shipments rise 31% and the average selling price rises 15%? → 1.31 × 1.15 = 1.51, or 51% growth `calculated`. The client revenue figures give the same ratio. 10.64 ÷ 7.054 = 1.51 `calculated`.
+2. How much memory and power do 8 MI355X accelerators add up to? → 288 × 8 = 2,304 GB `calculated`. 1,400 × 8 = 11,200 W, or 11.2 kW `calculated`.
+3. Does the combined operating income of the three segments match consolidated operating income? → $3.6 billion + $2.9 billion + $1.2 billion = $7.7 billion `calculated`. Consolidated operating income was $3.694 billion. The roughly $4 billion difference is the loss in All Other `calculated`.
+
+### Sources for this section
+
+- [AMD 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
+- [AMD EPYC 9005 Series](https://www.amd.com/en/products/processors/server/epyc/9005-series.html)
+- [AMD Instinct MI355X](https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html)
+- [AMD ROCm](https://www.amd.com/en/products/software/rocm.html)
+- [AMD FPGAs](https://www.amd.com/en/products/adaptive-socs-and-fpgas/fpga.html)
+
 ## Who buys it
 
 Cloud and enterprise servers, PC makers, console manufacturers and design engineers buy processors for different workloads.

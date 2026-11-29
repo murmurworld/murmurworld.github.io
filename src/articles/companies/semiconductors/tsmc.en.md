@@ -35,6 +35,115 @@ How does a signal get from the GPU to the HBM stack beside it? In CoWoS-S, fine 
 | --- | --- |
 | 2026 Q3 | Nodes at 7 nm and below accounted for 79% of wafer revenue. The 3 nm node contributed 33%, and 2 nm contributed 8%. [Company results or filing](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm) |
 
+## Product deep dive
+
+The explanations and figures draw on TSMC’s public materials and were checked on 2026-11-29. Derived values are marked `calculated`.
+
+### Leading-edge foundry processes
+
+**What they do.** TSMC takes a customer’s chip design and builds the transistors and wiring on a wafer.
+
+**How they work.** A transistor is a switch. A voltage on the gate controls the current through its channel. TSMC explains that shortening the gate in a planar transistor weakens its control over the channel. Successive designs give the gate more contact with the channel.
+
+- Planar transistor: The gate sits over one surface of the channel.
+- FinFET: The channel stands up like a fin, and the gate wraps around three sides.
+- Nanosheet: The gate surrounds a thin, flat channel on all sides. This is called gate-all-around, or GAA.
+
+Names such as N7, N5, N3 and N2 identify process generations. Their numbers no longer correspond to a single physical dimension on the chip.
+
+**Figures.**
+
+| Process | Transistor design | Start of volume production, as reported by TSMC | Share of wafer revenue, 2025 `calculated` | Q3 2026 |
+| --- | --- | --- | --- | --- |
+| 16 nm | First use of FinFET | 2014 | 6.6% | 5.7% `calculated` |
+| N7 (7 nm) | FinFET | 2018 | 14.0% | 10.1% `calculated` |
+| N5 (5 nm) | FinFET | 2020 | 36.1% | 27.6% `calculated` |
+| N3 (3 nm) | FinFET | 2022 | 24.3% | 33% |
+| N2 (2 nm) | Nanosheet | Q4 2025 | No revenue | 8% |
+
+- N7+, an updated N7 process, entered volume production in 2019. TSMC describes it as the foundry industry’s first commercial process to use EUV lithography.
+- TSMC’s research summary compares N2 with its earlier 3 nm process. It reports 15% higher speed or 30% lower power, with more than 1.15× the chip density.
+- Processes at 7 nm and below accounted for 74.4% of 2025 wafer revenue `calculated` and 79% in Q3 2026.
+
+**What makes it difficult.**
+
+- Technology transitions: Lithography and transistor structures change every few generations. N7+ introduced EUV and N2 introduced nanosheets.
+- Scale: In 2025, capacity exceeded 17 million 12-inch-equivalent wafers per year. Capital spending was NT$1,272.41 billion that year.
+- Variety: TSMC manufactured 12,682 products for 534 customers using 305 process technologies in 2025.
+
+### CoWoS advanced packaging
+
+**What it does.** This is a back-end process that brings a compute die and multiple HBM stacks together in one package.
+
+**How it works.** CoWoS stands for Chip on Wafer on Substrate. The dies go onto an interposer, a layer that routes connections between the chips, and that assembly goes onto the package substrate. The interposer uses closely spaced wiring to link the compute die with HBM. The substrate uses wider wiring to carry power and signals out to the main board. There are three versions, defined by the material and construction of the interposer.
+
+**Figures.**
+
+| Version | Interposer construction | Size or wiring, as reported by TSMC | Volume production |
+| --- | --- | --- | --- |
+| CoWoS-S | Silicon | Up to 3.3× reticle size (about 2,700 mm²) | Since 2012 |
+| CoWoS-R | Redistribution layer (RDL) with polymer and copper wiring | Minimum wiring pitch of 4 μm, with 2 μm line width and spacing | Since 2023 |
+| CoWoS-L | Redistribution layer with embedded local silicon interconnects (LSIs) | First product at 3.5× reticle size | Since 2024 |
+
+- Reticle size refers to the area a lithography tool can expose in one pass. TSMC states interposer sizes as multiples of that area.
+- TSMC recommends the L or R versions for interposers larger than 3.3× reticle size.
+- TSMC completed qualification of a 5.5× interposer in 2025 and scheduled volume production for 2026.
+
+**What makes it difficult.**
+
+- Size: Interposers keep getting larger to carry more compute and memory. TSMC is developing a 9.5× version of CoWoS-L.
+- Thermal expansion: The dies and the substrate expand by different amounts when heated. In CoWoS-R, the redistribution layer and its joints accommodate that difference.
+
+### Other products and services
+
+- Processes older than 7 nm accounted for 25.6% of 2025 wafer revenue `calculated`.
+- Mask making and testing are included in non-wafer revenue in the table.
+
+### Where it fits in the supply chain
+
+Design ([NVIDIA](/en/blog/companies/semiconductors/nvidia/), [AMD](/en/blog/companies/semiconductors/amd/), [Qualcomm](/en/blog/companies/semiconductors/qualcomm/), [Broadcom](/en/blog/companies/semiconductors/broadcom/)) → **wafer fabrication and packaging (TSMC)** → customers sell products under their own names
+
+TSMC manufactures for customers and does not design or sell semiconductors under its own name. Suppliers such as [Lam Research](/en/blog/companies/semiconductors/lam-research/) and [KLA](/en/blog/companies/semiconductors/kla/) sell the equipment its fabs use. [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/) and [Intel](/en/blog/companies/semiconductors/intel/) also take outside manufacturing orders.
+
+### How it earns revenue
+
+| Revenue stream | Unit of sale | 2025 figures |
+| --- | --- | --- |
+| Wafer fabrication | A finished wafer | NT$3,272.553 billion `calculated` |
+| Non-wafer work, including masks, back-end services and other work | Fee for the specific service | NT$536.501 billion |
+
+Wafer revenue is shipments multiplied by the average price per wafer. TSMC attributed 2025 revenue growth to higher average selling prices and more wafer shipments. It records revenue when goods arrive at the customer’s designated location and control passes to the customer.
+
+### How to read the metrics
+
+| Metric | What it measures | What to check |
+| --- | --- | --- |
+| Revenue share by process | Wafer revenue broken out by process generation | Wafer revenue is the denominator. Using consolidated revenue produces a smaller share |
+| Wafer shipments | Shipments on a 12-inch-equivalent basis. 15 million wafers in 2025 | TSMC converts output from its 8-inch and 6-inch fabs to the 12-inch basis. The process mix affects the average selling price |
+| Revenue by end use | Revenue by what the customer’s chip is used for | Wafers from the same process can end up in several applications |
+
+### What the filings leave open
+
+- Wafer prices and volumes by customer and process
+- CoWoS revenue on its own. The notes group revenue into wafer and non-wafer products and services.
+- Yields, or the share of usable dies, by process
+
+### Check your understanding
+
+1. What was the average selling price of a 12-inch-equivalent wafer in 2025? → NT$3,272.553 billion ÷ 15 million wafers ≈ NT$218,000 `calculated`. In 2024, NT$2,514.462 billion ÷ 12.9 million wafers ≈ NT$195,000 `calculated`. That is an increase of roughly 12% `calculated`.
+2. What share of total 2025 revenue came from processes at 7 nm and below? → (459.258 + 1,179.907 + 794.341) ÷ 3,809.054 = 63.9% `calculated`. It is lower than the 74.4% share of wafer revenue because the denominator now includes non-wafer revenue.
+3. How much bigger is the first CoWoS-L interposer at 3.5× reticle size than the 3.3× limit for CoWoS-S? → 3.5 ÷ 3.3 ≈ 1.06×, an increase of about 6% `calculated`.
+
+### Sources for this section
+
+- [TSMC transistor structures](https://research.tsmc.com/page/transistor-structure/59.html)
+- [TSMC 2 nm logic technology](https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm)
+- [TSMC 7 nm logic technology](https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_7nm)
+- [TSMC CoWoS](https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm)
+- [TSMC 2025 annual report](https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20TSMC%20Annual%20Report.E.pdf)
+- [TSMC 2025 consolidated financial statements](https://investor.tsmc.com/sites/ir/financial-report/2025/TSMC%202025Q4%20Consolidated%20Financial%20Statements_E.pdf)
+- [TSMC Q3 2026 consolidated financial statements](https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_E_0_0.pdf)
+
 ## Who buys it
 
 Chip design companies and system makers supply their designs. TSMC manufactures wafers for those customers and offers packaging services.

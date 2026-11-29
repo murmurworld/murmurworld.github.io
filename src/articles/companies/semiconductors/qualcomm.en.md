@@ -34,6 +34,102 @@ Qualcomm sells application processors and cellular modems to device makers. A se
 | --- | --- |
 | FY2026 | Within QCT, handset revenue fell 13% year over year, while automotive grew 52% and IoT grew 8%. [Company results or filing](https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm) |
 
+## Product deep dive
+
+The technical explanations and figures draw on public company materials, checked on November 29, 2026. Figures marked `calculated` are worked out from the published data.
+
+### Smartphone chips (SoCs)
+
+**In brief.** Snapdragon combines a phone's computing and communications functions on a single chip.
+
+**How it works.** A system-on-chip (SoC) puts several kinds of processors and other functions on one chip. These are some of the main parts of a Snapdragon.
+
+| Component | Qualcomm product name | What it does |
+| --- | --- | --- |
+| CPU | Oryon, Kryo | Runs apps and the operating system |
+| GPU | Adreno | Renders 3D games and graphics |
+| NPU | Hexagon | Runs AI inference with low power consumption |
+| Modem | Qualcomm X85 and others | Sends and receives voice and data over cellular networks |
+
+Qualcomm also sells companion chips, including RF transceivers that transmit and receive radio signals, power management chips and audio chips. Qualcomm says the combination helps manufacturers build thinner devices that use less power.
+
+### Modems
+
+**In brief.** A modem converts radio signals exchanged with base stations into data.
+
+**How it works.** 5G uses wide channels, multiple-input multiple-output (MIMO) technology that transmits and receives through several antennas at once, and millimeter waves. 5G devices also need to work on 3G and 4G networks. Qualcomm designs and sells its modems, RF transceivers and RF front-end (RFFE) components together.
+
+**Specifications.**
+
+| Product | Manufacturer's specifications |
+| --- | --- |
+| Snapdragon 8 Elite Gen 5 CPU | Up to 4.74 GHz |
+| Qualcomm X85 modem on the same platform | Up to 12.5 Gbps downlink and 3.7 Gbps uplink |
+| Qualcomm 5G modem-RF portfolio | Up to 14.8 Gbps downlink and 4.2 Gbps uplink |
+
+At 12.5 Gbps, the device can receive roughly 1.56 GB of data per second `calculated`.
+
+**What makes it difficult.**
+
+- **Customers' own designs.** Apple uses its own modem in some smartphones.
+- **Costs.** Qualcomm says the industry is paying more for wafer fabrication, assembly, testing, packaging and memory.
+
+### Patent licensing (QTL)
+
+**In brief.** Qualcomm licenses patents used in telecommunications standards and collects royalties.
+
+**How it works.** A standard-essential patent covers technology required to implement a standard. Qualcomm licenses its 3G, 4G and 5G standard-essential patents to device makers. It calculates royalties as follows.
+
+> Royalty = wholesale price of the finished device (after permitted deductions) × royalty rate
+
+- **Finished device.** The starting point is the price of one device.
+- **Wholesale price.** The manufacturer's selling price, less items such as shipping, insurance and packaging.
+- Some products have a per-unit floor or cap. Some carry a flat fee per unit.
+
+Manufacturers pay royalties quarterly. Qualcomm runs the two businesses through separate legal entities. The parent, QUALCOMM Incorporated, owns and licenses the patents. The QTI subsidiary operates the chip business (QCT).
+
+### Where Qualcomm fits in the supply chain
+
+Design (**Qualcomm**) → wafer fabrication ([TSMC](/en/blog/companies/semiconductors/tsmc/), [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/), GlobalFoundries) → assembly and testing (Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries, STATS ChipPAC) → phone, automotive and device manufacturers
+
+Qualcomm buys chips in two ways. Under a turnkey arrangement, the foundry delivers assembled and tested chips. In a two-stage arrangement, Qualcomm buys wafers and hires other companies to assemble and test them. It manufactures only some RFFE modules and RF filters in its own facilities. [NVIDIA](/en/blog/companies/semiconductors/nvidia/) and [AMD](/en/blog/companies/semiconductors/amd/) also outsource wafer fabrication.
+
+### How Qualcomm makes money
+
+| Revenue stream | What customers pay for | Figures for the year ended 2025-09-28 | FY2026 Form 10-K |
+| --- | --- | --- | --- |
+| QCT chip sales | Each chip | $38.367 billion | $37,208 million, 27% pretax margin |
+| QTL patent royalties | Wholesale price per device × royalty rate | $5.582 billion | $5,556 million, 72% pretax margin |
+
+QCT recognizes sales when it transfers the chips. QTL estimates and recognizes revenue in the period when manufacturers sell the devices. QCT costs include wafers purchased from foundries and the cost of assembly and testing.
+
+### How to read the metrics
+
+| Metric | What it measures | What to watch for |
+| --- | --- | --- |
+| QCT revenue mix | FY2026 revenue of $24,072 million from handsets, $6,004 million from automotive and $7,132 million from IoT | Handsets account for 65% of QCT revenue `calculated` |
+| Pretax margin | Segment earnings before taxes ÷ segment revenue | QCT declined from 30% in FY2025 to 27%. Qualcomm cited higher product costs |
+| QTL revenue | Estimated royalties | Qualcomm initially records revenue using preliminary estimates provided by manufacturers |
+| Customer revenue share | In FY2026, customer x accounted for 22% and customer y for 20% | The table uses letter labels. Qualcomm's business description in its Form 10-K says Apple and Samsung each accounted for at least 10% |
+
+### What the filings leave open
+
+- Royalty rates and per-device caps
+- Units sold and prices by Snapdragon product
+- The identities of individual customers labeled x and y
+
+### Check your understanding
+
+1. What share of total revenue came from QTL in FY2026? → 5,556 ÷ 43,120 = 12.9% `calculated`.
+2. What share of combined QCT and QTL pretax earnings came from QTL? → 4,022 ÷ (10,101 + 4,022) = 28.5% `calculated`. This is more than double QTL's share of total revenue.
+3. How does the reported 52% rise in automotive revenue work out from the dollar figures? → (6,004 − 3,957) ÷ 3,957 = 51.7% `calculated`.
+
+### Sources for this section
+
+- [Qualcomm FY2026 Form 10-K (copy hosted on the company's investor relations site)](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000804328/36ad1e5a-b536-4dd6-90f5-02dc98656590.html)
+- [Qualcomm Snapdragon 8 Elite Gen 5](https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-gen-5)
+- [Qualcomm modems](https://www.qualcomm.com/modems)
+
 ## Who buys it
 
 Device makers buy chips through the semiconductor business and license cellular technology through a separate business.

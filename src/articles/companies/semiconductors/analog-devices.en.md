@@ -32,6 +32,116 @@ Analog Devices makes chips that convert physical measurements to digital informa
 | --- | --- |
 | FY2026 Q3 | Quarterly revenue was USD 4.02 billion. Cash from operations was USD 5.5 billion over the trailing twelve months. [Company results or filing](https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fiscal-third-quarter-2026) |
 
+## Product deep dive
+
+The explanations and figures draw on Analog Devices’ public materials and were checked on 2026-11-29. Derived values are marked `calculated`.
+
+### Data converters
+
+**What they do.** An analog-to-digital converter (ADC) turns a continuous signal into numbers. A digital-to-analog converter (DAC) does the reverse.
+
+**How they work.** An ADC samples the signal at regular intervals and assigns each sample to the nearest available code, a step called quantization. Two key measures are resolution and sample rate. Start with resolution.
+
+> Number of codes = 2^N. One step (1 LSB) = (upper input limit − lower input limit) ÷ 2^N
+
+- N is the number of output bits. It determines how finely the converter can distinguish input levels.
+- LSB stands for least significant bit. A change of one LSB is one step between adjacent codes.
+- If the input is between steps, the ADC assigns it to a code. The resulting difference is quantization error.
+
+The second measure is sample rate.
+
+> Highest frequency in a baseband signal < sample rate ÷ 2
+
+- Sample rate is the number of samples taken each second. It determines how fast the signal can change and still be captured.
+- Frequencies at or above half the sample rate can appear at other frequencies, an effect called aliasing. Check the specifications for the ADC and its filter to determine the usable bandwidth. [ADI’s guide to data converters](https://www.analog.com/en/resources/technical-articles/types-of-adcs-and-dacs.html)
+
+ADI says ADCs typically range from 6 to 24 bits. It classifies converters above 10 million samples per second as high speed and converters with at least 16 bits as precision ADCs.
+
+**Figures.** Four architectures are in common use.
+
+| Architecture | How it works | Strength | Trade-off |
+| --- | --- | --- | --- |
+| Flash | 2^N − 1 comparators compare input voltages in parallel. An 8-bit ADC needs 255 comparators `calculated` | Converts in one clock cycle | Up to 8 bits on a single chip |
+| Pipeline | Several stages determine bits starting with the most significant | Higher resolution than flash and a wide input frequency range | Output is delayed by the number of stages |
+| SAR (successive approximation) | One comparator makes N comparisons, starting at the most significant bit | Small die area and no pipeline delay | Requires more comparison steps than flash or pipeline |
+| Sigma-delta | A digital filter processes a rapidly sampled 1-bit stream | Highest precision over a narrow bandwidth | Longest delay |
+
+These are examples from ADI’s documentation. kSPS, MSPS and GSPS denote thousands, millions and billions of samples per second.
+
+| Product | Architecture | Resolution | Sample rate | Number of codes `calculated` |
+| --- | --- | --- | --- | --- |
+| AD7768 | Sigma-delta | 24 bits | 256 kSPS | 16,777,216 |
+| AD4630-24 | SAR | 24 bits | 2 MSPS | 16,777,216 |
+| AD9081 RF ADC | Not specified in the source | 12 bits | 4 GSPS | 4,096 |
+| AD9081 RF DAC | Not specified in the source | 16 bits | 12 GSPS | 65,536 |
+
+The two highest-resolution models in the table have the lowest sample rates. The devices that run at GSPS rates have 12- and 16-bit resolution. The AD7768 also uses less power at lower rates. Per channel, it draws 51.5 mW at 256 kSPS, 27.5 mW at 128 kSPS and 9.375 mW at 32 kSPS.
+
+**What makes it difficult.**
+
+- Trade-offs: Each architecture makes different choices about speed, precision and latency. Designers pick the architecture to suit the application.
+- Real-world error: ADC steps are not perfectly uniform. A data sheet breaks these errors into different measures. Differential nonlinearity (DNL) describes the error in the width of an individual step. Integral nonlinearity (INL) describes how far the overall transfer curve deviates from a straight line.
+- Manufacturing: ADI describes the use of bipolar, BiCMOS and SiGe processes alongside standard CMOS. These processes use different transistor types or materials. The process determines the supply voltage, and voltage and conversion speed help determine power consumption.
+
+### Amplifiers, power management and RF chips
+
+- Amplifiers: A sensor’s weak signal is boosted to a level the ADC can read. An ideal operational amplifier has infinite gain and bandwidth. Real products make trade-offs between these and other properties, as ADI explains.
+- Power management chips: These convert and regulate the voltages a device needs. The [Texas Instruments guide](/en/blog/companies/semiconductors/texas-instruments/) explains how they work in its Product deep dive.
+- Radio-frequency (RF) chips: These process radio signals for base stations and radar. The AD9361 transceiver operates from 70 MHz to 6 GHz. Its channel bandwidth can be set from below 200 kHz up to 56 MHz.
+
+### Where it fits in the supply chain
+
+Design (ADI) → **wafer fabrication (ADI fabs and outside foundries such as [TSMC](/en/blog/companies/semiconductors/tsmc/))** → in-house or outsourced assembly and testing → distributors and direct sales → industrial, automotive, communications and consumer-device manufacturers
+
+ADI operates its own fabs and sources more than half of its wafers from outside foundries. [Texas Instruments](/en/blog/companies/semiconductors/texas-instruments/) makes most of its chips in-house. Its guide explains why analog chips do not use the finest manufacturing nodes.
+
+### How it earns revenue
+
+The tables break down the $11.02 billion in revenue for the fiscal year ended November 1, 2025 in two ways.
+
+| Sales channel | Unit of sale | Reported figures |
+| --- | --- | --- |
+| Distributor sales | Per chip | $6.145 billion, about 56% of revenue |
+| Direct sales | Per chip | $4.719 billion, 42.8% of revenue `calculated` |
+| Other channels | No breakdown given in this guide | $0.156 billion, 1.4% of revenue `calculated` |
+
+| End market | Revenue (USD billions) | Share `calculated` |
+| --- | --- | --- |
+| Industrial | 4.929 | 44.7% |
+| Automotive | 3.278 | 29.7% |
+| Consumer | 1.435 | 13.0% |
+| Communications | 1.378 | 12.5% |
+
+### How to read the metrics
+
+| Metric | What it measures | What to check |
+| --- | --- | --- |
+| Revenue by end market | Revenue grouped by the market for the devices containing the chips | This is a different view from revenue by product type. The table does not give data converter revenue on its own |
+| Distributor share | Percentage of revenue through outside distributors, about 56% | Distributor 1 accounts for 24% and Distributor 3 for 13%. The filing does not identify them |
+| Fiscal year | The two most recent years ended 2025-11-01 and 2026-10-31 | The reporting periods are about two months out of step with companies that close in December |
+| Resolution (bits) | Number of output bits on the data sheet | Effective number of bits (ENOB) takes noise and distortion into account |
+
+### What the filings leave open
+
+- Revenue by product type. The disclosure tables reproduced here cover end markets, sales channels and geography.
+- The names of Distributor 1 and Distributor 3.
+- Wafer volumes by external foundry. ADI reports only that outside foundries account for more than half.
+
+### Check your understanding
+
+1. How many times as many codes does a 16-bit ADC have as a 12-bit ADC? → 2^12 = 4,096 and 2^16 = 65,536. Divide 65,536 ÷ 4,096 to get 16× `calculated`.
+2. What is the theoretical limit for the AD7768 running at 256 kSPS? → 256 ÷ 2 = 128 kHz `calculated`. ADI specifies a usable input bandwidth of 110.8 kHz. In the 128 kSPS mode shown in the table, power consumption is 27.5 ÷ 51.5 ≈ 0.53× as high `calculated`.
+3. What share of revenue came from industrial and automotive markets in the fiscal year ended in November 2025? → (4.929 + 3.278) ÷ 11.02 = 74.5% `calculated`.
+
+### Sources for this section
+
+- [ADI electronics textbook, chapter 20 on analog-to-digital conversion](https://wiki.analog.com/university/courses/electronics/text/chapter-20)
+- [ADI electronics textbook, chapter 2 on operational amplifiers](https://wiki.analog.com/university/courses/electronics/text/chapter-2)
+- [ADI AD7768 evaluation board documentation](https://analogdevicesinc.github.io/hdl/projects/ad7768evb/index.html)
+- [ADI AD4630 evaluation board documentation](https://analogdevicesinc.github.io/hdl/projects/ad4630_fmc/index.html)
+- [ADI AD9081 evaluation board documentation](https://analogdevicesinc.github.io/hdl/projects/ad9081_fmca_ebz/index.html)
+- [ADI AD9361 evaluation board (FMCOMMS2)](https://analogdevicesinc.github.io/hdl/projects/fmcomms2/index.html)
+
 ## Who buys it
 
 Designers of factories, vehicles, network equipment and instruments buy components through direct and distributor channels.

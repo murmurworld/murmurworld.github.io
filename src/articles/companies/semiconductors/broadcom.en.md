@@ -35,6 +35,109 @@ Broadcom designs data-center switching chips and custom accelerators for large c
 | --- | --- |
 | FY2026 Q3 | AI semiconductor revenue reached USD 16.7 billion. [Company results or filing](https://investors.broadcom.com/node/64671/pdf) |
 
+## Product deep dive
+
+The technical explanations and figures draw on public company materials, checked on November 29, 2026. Figures marked `calculated` are worked out from the published data.
+
+### Custom AI chips
+
+**In brief.** Broadcom and its customers co-design chips for each customer's AI workloads. Broadcom calls these chips XPUs.
+
+**How it works.** An application-specific integrated circuit (ASIC) has circuitry built for a specific purpose. Multiple customers can buy and use the same general-purpose GPU. For a custom chip, Broadcom works with one customer to build circuitry around its workload. Broadcom describes the division of work as follows.
+
+| Area | Who handles it |
+| --- | --- |
+| Compute architecture | Customer |
+| Design flow and performance optimization | Broadcom |
+| Network I/O architecture and implementation | Broadcom |
+| Packaging (2.5D, 3D and silicon photonics) | Broadcom |
+
+In 2.5D packaging, several dies sit side by side on an interposer that connects them. Broadcom's 3.5D XDSiP adds 3D stacking on top of that arrangement. The two dies are bonded face to face (F2F), with their circuit sides facing each other.
+
+**Specifications.**
+
+- **Signal density between the bonded dies.** 7 times that of face-to-back (F2B) bonding.
+- **Power at the die-to-die interface.** One tenth of a side-by-side connection.
+- **Silicon in one package.** More than 6,000 mm², with up to 12 HBM stacks.
+- **Timeline.** Broadcom announced the technology on 2024-12-05 and announced shipments of a 2 nm custom chip on 2026-02-26.
+
+**What makes it difficult.**
+
+- Spreading the dies over a larger flat area runs into limits on the reticle field (the area printed in one exposure), the interposer and the package.
+- The decision to use a custom chip is made with each customer during design.
+
+### Ethernet switch chips
+
+**In brief.** A switch chip decides where data should go and forwards it between servers.
+
+**How it works.** A switch has several ports. It reads the address on a packet arriving at one port and forwards the packet to the appropriate outgoing port. A switch chip's aggregate throughput is the port count multiplied by the port speed.
+
+AI training traffic often consists of a small number of large flows. Tomahawk can distribute them across multiple paths and manage congestion. Chips with higher port counts can reduce the number of switching tiers.
+
+**Specifications.**
+
+| Chip | Aggregate throughput | Port configurations | Process node |
+| --- | --- | --- | --- |
+| Tomahawk 5 (BCM78900) | 51.2 Tb/s | 64 × 800GbE, 128 × 400GbE or 256 × 200GbE | 5 nm |
+| Tomahawk 6 (BCM78910) | 102.4 Tb/s | 64 × 1.6TbE, 128 × 800GbE, 256 × 400GbE or 512 × 200GbE | 3 nm |
+
+- An 800GbE Ethernet port carries 800 gigabits per second.
+- Tomahawk 5 contains 512 high-speed 100G SerDes circuits.
+- Tomahawk 6 connects more than 100,000 XPUs in a two-tier network using 200 Gbps links.
+
+### Infrastructure software
+
+**In brief.** Software such as VMware lets businesses run their own servers like a cloud.
+
+**How it works.** VMware Cloud Foundation (VCF) turns an organization's data center into a private cloud. It runs virtual machines and containers together. Broadcom sells VCF by subscription, and customers can use their subscriptions across their own data centers, external clouds and edge deployments. The segment also includes mainframe and cybersecurity software.
+
+### Where Broadcom fits in the supply chain
+
+Design (**Broadcom**) → wafer fabrication ([TSMC](/en/blog/companies/semiconductors/tsmc/)) → packaging → cloud companies and networking equipment vendors
+
+Broadcom runs some fabs and outsources the remaining wafer fabrication. In FY2025, TSMC made about 95% of the wafers Broadcom outsourced. In AI data centers, some of its chips serve the same workloads as [NVIDIA's](/en/blog/companies/semiconductors/nvidia/) accelerator and networking products.
+
+### How Broadcom makes money
+
+| Segment | What customers pay for | Revenue figures |
+| --- | --- | --- |
+| Semiconductor Solutions | Each chip, sometimes through a distributor | $36.858 billion (year ended 2025-11-02) |
+| Infrastructure Software | Subscription contracts and other sales | $27.029 billion (year ended 2025-11-02) |
+
+In Q3 FY2026, Semiconductor Solutions generated $20,839 million in revenue and Infrastructure Software generated $8,752 million. Those figures account for 70% and 30% of total revenue, respectively `calculated`. Semiconductor costs include the price Broadcom pays foundries for wafers.
+
+### How to read the metrics
+
+| Metric | What it measures | What to watch for |
+| --- | --- | --- |
+| AI semiconductor revenue | $16.7 billion in Q3 FY2026 | Broadcom discusses demand for custom AI accelerators and networking together. It reports segments on a different basis |
+| Revenue share from one distributor | 32% in FY2025 | The distributor aggregates orders from several end customers |
+| Gross margin | 69% in Q3 FY2026 `calculated` | Cost of revenue includes $1,499 million in amortization of acquired intangible assets |
+| Product revenue and subscription and service revenue | $44.847 billion and $19.04 billion, respectively, in FY2025 | This is a different breakdown from the segment table |
+
+### What the filings leave open
+
+- The names of custom-chip customers and revenue from each
+- Separate revenue figures for custom chips and switch chips
+
+### Check your understanding
+
+1. How do the ports add up to 51.2 Tb/s on Tomahawk 5? → 64 × 800 Gb/s = 51,200 Gb/s, or 51.2 Tb/s `calculated`. The 256 × 200 Gb/s configuration yields the same total `calculated`.
+2. How many devices can a network connect using switches with 512 equal-speed ports and a 1:1 ratio of device-facing to uplink bandwidth? → Each leaf switch uses 256 ports for devices and another 256 to connect to 256 spine switches, one port each. Each spine can connect to 512 leaves. The theoretical total is 512 × 256 = 131,072 device-facing ports `calculated`.
+3. At least how much of Broadcom's FY2025 infrastructure software revenue was classified as product revenue? → $27.029 billion − $19.04 billion = $7.989 billion `calculated`. That much would remain even if all subscription and service revenue came from that segment.
+
+### Sources for this section
+
+- [Broadcom custom silicon (ASICs)](https://www.broadcom.com/products/custom-silicon)
+- [Broadcom 3.5D XDSiP](https://www.broadcom.com/info/ai/3point5d)
+- [Broadcom 3.5D XDSiP technology announcement](https://docs.broadcom.com/doc/3-5d-xdsip-platform-technology)
+- [Broadcom Tomahawk 5 (BCM78900)](https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs/bcm78900-series)
+- [Broadcom Tomahawk 6 (BCM78910)](https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs/bcm78910-series)
+- [Broadcom VMware Cloud Foundation 9.1 announcement](https://www.broadcom.com/company/news/product-releases/64326)
+- [Broadcom VMware Cloud Foundation announcement (2024)](https://www.broadcom.com/company/news/releases/vmware-explore-2024-barcelona-vmware-cloud-foundation)
+- [Broadcom company overview](https://www.broadcom.com/company/about-us)
+- [Broadcom Q3 FY2026 earnings release](https://www.broadcom.com/company/news/financial-releases/64671)
+
 ## Who buys it
 
 Hyperscalers commission silicon, networking and wireless equipment makers buy chips, and enterprise IT departments license software.

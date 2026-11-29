@@ -37,6 +37,110 @@ Intel designs PC and server CPUs and runs wafer factories. Intel Foundry also of
 
 A Xeon 6 package connects compute dies made on Intel 3 with I/O dies made on Intel 7. For some other products Intel turns to TSMC to fabricate individual dies. In the third quarter of 2026, Intel Foundry reported $6.7 billion in revenue, of which $411 million came from external customers. [Intel annual filing on manufacturing](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm) · [Quarterly filing on foundry revenue](https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm)
 
+## Product deep dive
+
+The explanations and figures draw on Intel’s public disclosures and were checked on 2026-11-29. Derived values are marked `calculated`.
+
+### x86 processors
+
+**What they do.** These CPUs execute instructions from programs running on PCs and servers.
+
+**How they work.** x86 is an instruction set, the set of commands a CPU understands. Programs can carry over to processors that support the same instructions. They still need any specific instruction extensions or operating system they depend on. Intel says x86 has been a foundation of PCs and data centers for more than 40 years.
+
+Intel builds products such as Xeon 6 from smaller pieces called tiles and connects them in one package. On the same process, a smaller die can be less likely to contain a defect. Intel can choose a process for each tile based on cost and performance, with an additional packaging step to join them. Xeon 6 also comes in two core designs.
+
+- P-cores handle compute-intensive workloads such as AI and high-performance computing.
+- E-cores serve cloud workloads with many smaller tasks that can run side by side.
+
+**Figures.**
+
+| Segment | Products | 2025 revenue | 2025 operating income | Operating margin |
+| --- | --- | --- | --- | --- |
+| CCG | PC processors, including Core Ultra | $32.228 billion | $9.317 billion | 29% |
+| DCAI | Xeon server processors and AI accelerators | $16.919 billion | $3.422 billion | 20% |
+
+Operating income includes the transfer prices the product segments pay Intel Foundry as a cost.
+
+**What makes it difficult.**
+
+- Packaging: Tiles make design and manufacturing more complex. Intel says this adds cost compared with making the product on one die.
+- External sourcing: TSMC makes some of the tiles. If a tile is unavailable, Intel cannot finish assembling the products that need it.
+- Competitors’ manufacturing: Intel says most of its competitors rely on foundries such as TSMC and Samsung.
+
+### Intel Foundry
+
+**What it does.** It manufactures and packages chips for Intel’s own products and for outside customers.
+
+**How it works.** Intel introduced two changes with Intel 18A, its most advanced process.
+
+- RibbonFET: The gate wraps all the way around ribbon-shaped nanosheet channels. The transistor can deliver the current of several fins in less space.
+- PowerVia: Power wiring moves to the back of the chip, freeing up space for signal wires on the front.
+
+**Figures.**
+
+| Process | Start of high-volume manufacturing, as reported in the 10-K | Intel’s description | Products |
+| --- | --- | --- | --- |
+| Intel 7 | 2017 | Improved several times | 13th- and 14th-generation Core. A majority of Intel’s internal production in 2025 |
+| Intel 4 | 2023 | Intel’s first process to use EUV lithography | Core Ultra Series 1 |
+| Intel 3 | 2024 | A derivative of Intel 4 | Xeon 6 |
+| Intel 18A | Late 2025 | RibbonFET and PowerVia | Core Ultra Series 3 |
+| Intel 14A | In development | Designed with high-NA EUV in mind | Designed for external customers from the outset |
+
+In its 2025 annual report, Intel dates the start of high-volume manufacturing for Intel 7 to 2017. The company announced the Intel 7 name for its enhanced 10 nm SuperFin process in 2021. [Intel’s 2021 process naming announcement](https://www.intc.com/news-events/press-releases/detail/1486/intel-accelerates-process-and-packaging-innovations)
+
+**What makes it difficult.**
+
+- Volume: Intel says production for its own products alone does not support the cost structure of EUV processes.
+- Customers: Intel says it has yet to secure a major external foundry customer for any process. It has said it may pause or discontinue Intel 14A and later process development if it cannot secure one for 14A.
+- Conflicts of interest: Many large prospective customers design chips without owning fabs and compete with Intel Products. Intel says it has to address their concerns about protecting confidential information.
+
+### Where it fits in the supply chain
+
+Design (Intel Products) → **wafer fabrication and packaging (Intel Foundry)** → PC manufacturers and server operators
+
+Intel houses both stages in one company. It competes for outside manufacturing orders with [TSMC](/en/blog/companies/semiconductors/tsmc/) and [Samsung Electronics](/en/blog/companies/semiconductors/samsung-electronics/). In processors, it competes with [AMD](/en/blog/companies/semiconductors/amd/).
+
+### How it earns revenue
+
+Intel reports its product and foundry operations separately. The structure allows readers to see the product business much as they would a fabless chip designer and the foundry as a manufacturing business. Intel Foundry transfers wafers to Intel Products at prices intended to approximate market rates. Intel Products records those prices as costs. Intel eliminates the internal revenue when it consolidates its accounts.
+
+| Revenue stream or adjustment | Basis | Reported figures |
+| --- | --- | --- |
+| Intel Products (CCG and DCAI) | Processors sold to outside customers | $49.147 billion in 2025 |
+| Intel Foundry, internal | Wafers, assembly and testing | About $17.5 billion in 2025 |
+| Intel Foundry, external | Wafers and packaging for outside customers | $307 million in 2025, $411 million in Q3 2026 |
+| Intersegment eliminations | Amount deducted on consolidation | −$17.683 billion in 2025 |
+
+Intel records internal sales after wafer testing is complete and ownership has transferred. It records external product sales when control passes to the customer.
+
+Idle capacity costs arise when a fab operates below normal levels. Intel expenses some fixed manufacturing costs immediately through cost of sales because those costs cannot be allocated to inventory. Intel Foundry recorded $493 million in 2025, $174 million in 2024 and $834 million in 2023.
+
+### How to read the metrics
+
+| Metric | What it measures | What to check |
+| --- | --- | --- |
+| Intel Foundry revenue | Internal and external sales combined | Outside customers accounted for 1.7% in 2025 `calculated` |
+| Intel Foundry operating loss | −$10.318 billion in 2025 | Includes asset impairments and accelerated depreciation of $950 million in 2025 and $3.3 billion in 2024 |
+| Idle capacity costs | Fixed factory costs that cannot be allocated to inventory when output is low | Intel discloses the cost but gives no utilization rate |
+| CCG and DCAI revenue | Revenue from external customers | In its Q3 2026 report, Intel refers to CCG by its new name, CCPG |
+
+### What the filings leave open
+
+- Wafer volumes and yields by process
+- Transfer prices for individual transactions. Intel describes the pricing as close to market rates.
+- Revenue by external foundry customer
+
+### Check your understanding
+
+1. How do the segments add up to 2025 consolidated revenue? → 49.147 + 17.826 + 3.563 − 17.683 = $52.853 billion `calculated`. This matches the consolidated revenue table below.
+2. What happens when you do the same with operating income? → 12.739 − 10.318 + 0.264 − 5.518 + 0.619 = −$2.214 billion `calculated`. The 5.518 is unallocated corporate expense and 0.619 is the intersegment elimination. Foundry losses and corporate expenses exceeded the 12.739 earned by Intel Products.
+3. What share of Intel Foundry revenue came from external customers? → In 2025, 0.307 ÷ 17.826 = 1.7% `calculated`. In Q3 2026, $411 million ÷ $6.7 billion = 6.1% `calculated`. The 10-Q attributes the quarterly increase in external revenue to a one-time foundry agreement.
+
+### Sources for this section
+
+- [Intel 2025 10-K](https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000011/intc-20251227.htm)
+- [Intel Q3 2026 10-Q](https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm)
+
 ## Who buys it
 
 Computer manufacturers buy processors, cloud operators buy server platforms, and foundry customers contract for fabrication or packaging.
