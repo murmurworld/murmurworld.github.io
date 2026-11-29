@@ -47,14 +47,14 @@ One semiconductor distributor represented 32% of consolidated net revenue in FY2
 | --- | --- | --- | --- |
 | Americas | 8.279 | 14.97 | 18.939 |
 | Asia Pacific | 23.92 | 28.422 | 35.896 |
-| EMEA | 3.62 | 8.182 | 9.052 |
-| US | 6.975 | 12.887 | 16.506 |
-| Chinaincluding Hong Kong | 11.533 | 10.483 | 11.155 |
-| SG | 4.479 | 9.559 | 10.796 |
-| TW | — | — | 6.451 |
-| All Other Geographies Member | 12.832 | 18.645 | 18.979 |
+| Europe, Middle East and Africa | 3.62 | 8.182 | 9.052 |
+| United States | 6.975 | 12.887 | 16.506 |
+| China (including Hong Kong) | 11.533 | 10.483 | 11.155 |
+| Singapore | 4.479 | 9.559 | 10.796 |
+| Taiwan | — | — | 6.451 |
+| Other foreign countries | 12.832 | 18.645 | 18.979 |
 
-[10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)
+The first three rows break down consolidated revenue by broad region. The rows starting with the United States show the same revenue by country. [FY2025 Form 10-K, geographic information](https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm)
 
 ## The numbers
 

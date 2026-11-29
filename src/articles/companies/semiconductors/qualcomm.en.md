@@ -38,7 +38,7 @@ Qualcomm sells application processors and cellular modems to device makers. A se
 
 Device makers buy chips through the semiconductor business and license cellular technology through a separate business.
 
-Customer/licensee x generated 22% of FY2026 revenue and y generated 20%. Qualcomm uses letters for the counterparties. A handset producer can buy chips and also pay licensing fees. [10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
+In the business description, Qualcomm says Apple and Samsung each accounted for at least 10% of FY2026 consolidated revenue. A separate note lists Customer/Licensee x at 22% and y at 20%, with neither letter matched to a company name. A handset producer can buy chips and also pay licensing fees. [FY2026 Form 10-K, business description and Note 2](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
 
 ## The numbers
 
@@ -53,15 +53,17 @@ Customer/licensee x generated 22% of FY2026 revenue and y generated 20%. Qualcom
 
 ### Reported business lines
 
-| USD billion | 2023-09-24 | 2024-09-29 | 2025-09-28 |
-| --- | --- | --- | --- |
-| QCT | 30.382 | 33.196 | 38.367 |
-| Mobile Handsets | 22.57 | 24.863 | 27.793 |
-| IoT | 5.94 | 5.423 | 6.617 |
-| Automotive | 1.872 | 2.91 | 3.957 |
-| QTL | 5.306 | 5.572 | 5.582 |
-| QSI | 0.028 | 0.018 | 0 |
-| Difference to reported total (calculated) | 0.104 | 0.176 | 0.335 |
+| USD billion | 2023-09-24 | 2024-09-29 | 2025-09-28 | 2026-09-27 |
+| --- | --- | --- | --- | --- |
+| QCT | 30.382 | 33.196 | 38.367 | 37.208 |
+| Mobile Handsets | 22.57 | 24.863 | 27.793 | 24.072 |
+| IoT | 5.94 | 5.423 | 6.617 | 7.132 |
+| Automotive | 1.872 | 2.91 | 3.957 | 6.004 |
+| QTL | 5.306 | 5.572 | 5.582 | 5.556 |
+| QSI | 0.028 | 0.018 | 0 | 0 |
+| Difference to reported total (calculated) | 0.104 | 0.176 | 0.335 | 0.356 |
+
+FY2026 consolidated revenue includes $476 million from nonreportable segments and a negative $120 million in unallocated revenue. [FY2026 Form 10-K, Note 8](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)
 
 ### Consolidated results for individual quarters
 

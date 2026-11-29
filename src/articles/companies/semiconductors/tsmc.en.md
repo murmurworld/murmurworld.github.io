@@ -92,7 +92,7 @@ In 2025, customer A accounted for 19% of net revenue and customer B for 17%. The
 | 0.25 micron and above | 17.813 | 15.869 | 19.405 |
 | 20nm | 10.359 | 4.077 | 4.305 |
 
-Amounts are estimates calculated from disclosed mix percentages and can differ through rounding.
+TSMC reports wafer revenue by process node directly in its consolidated revenue note. The table shows those amounts in NT$ billions. [FY2025 consolidated financial statements, Note 21](https://investor.tsmc.com/sites/ir/financial-report/2025/TSMC%202025Q4%20Consolidated%20Financial%20Statements_E.pdf#page=56)
 
 ### Consolidated results for individual quarters
 

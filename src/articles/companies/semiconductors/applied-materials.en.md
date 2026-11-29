@@ -14,7 +14,7 @@ Applied Materials makes and services equipment that deposits, removes, modifies 
 | Principal office | Santa Clara, California |
 | Operations | Equipment engineering, manufacturing and field service at customer sites |
 | Listing and symbol | Nasdaq · AMAT |
-| Reported business lines | Semiconductor Systems · Applied Global Services · Corporate and Reconciling Items |
+| Reportable segments | Semiconductor Systems · Applied Global Services (AGS) |
 | Annual reporting date | 2026-10-25 |
 | Annual consolidated revenue | 2026-10-25 · 34.446 USD billion |
 | Shares outstanding | 793,597,443 · 2026-07-26 · [Filing](https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm) |
@@ -69,7 +69,9 @@ Two unnamed customers contributed approximately 20% and 14% of revenue for the n
 | --- | --- | --- | --- |
 | Semiconductor Systems | 19.698 | 19.911 | 20.798 |
 | Applied Global Services | 5.732 | 6.225 | 6.385 |
-| Corporate and Reconciling Items | 1.087 | 1.04 | 1.185 |
+| Corporate and Other (includes Display) | 1.087 | 1.04 | 1.185 |
+
+Applied Materials grouped Display under Corporate and Other in FY2025 and recast prior-year amounts on the same basis. [FY2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm)
 
 ### Consolidated results for individual quarters
 

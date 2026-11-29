@@ -40,6 +40,8 @@ NVIDIA’s H200 uses Micron’s 24 GB HBM3E stack, built from eight DRAM dies. F
 
 Memory is sold to electronics and system manufacturers, hyperscalers and distributors. Direct end-market categories and reportable units can change between years.
 
+On December 3, 2025, Micron announced it would exit the Crucial consumer business. It said it would ship to consumer channels through February 2026 and continue warranty service and support. [Micron announcement](https://investors.micron.com/node/49841/pdf)
+
 No individual customer reached 10% of FY2026 revenue. [10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
 ### Revenue by geography

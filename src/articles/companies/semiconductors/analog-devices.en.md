@@ -18,7 +18,7 @@ Analog Devices makes chips that convert physical measurements to digital informa
 | Annual reporting date | 2026-10-31 |
 | Annual consolidated revenue | 2026-10-31 · 15.179 USD billion |
 | Shares outstanding | 484,565,465 · 2026-08-01 · [Filing](https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/adi-20260801.htm) |
-| Filing | [10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm) |
+| Filing | [FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm) |
 
 ## What it sells
 
@@ -40,12 +40,13 @@ Third-party distributors handled about 56% of sales in the year ended November 1
 
 ### Sales channels
 
-| USD billion | 2023-10-28 | 2024-11-02 | 2025-11-01 |
-| --- | --- | --- | --- |
-| Sales Channel Through Intermediary | 7.535 | 5.5 | 6.1 |
-| Sales Channel Directly to Consumer | 4.603 | 3.773 | 4.719 |
-| Sales Channel Other | 0.167 | 0.148 | 0.156 |
-| Difference to reported total (calculated) | 0 | 0.006 | 0.045 |
+| USD billion | 2023-10-28 | 2024-11-02 | 2025-11-01 | 2026-10-31 |
+| --- | --- | --- | --- | --- |
+| Distributors | 7.535 | 5.506 | 6.145 | 8.669 |
+| Direct customers | 4.603 | 3.773 | 4.719 | 6.265 |
+| Other channels | 0.167 | 0.148 | 0.156 | 0.245 |
+
+Amounts are rounded to three decimal places. [FY2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/adi-20251101.htm) · [FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)
 
 ### Revenue by geography
 

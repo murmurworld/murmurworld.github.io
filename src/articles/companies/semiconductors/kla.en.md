@@ -38,7 +38,7 @@ KLA supplies tools that find wafer defects and measure features during productio
 
 Semiconductor and electronics manufacturers buy tools to detect defects, measure features and manage yields.
 
-KLA identifies TSMC in its table of customers exceeding 10% of FY2026 revenue, primarily from Semiconductor Process Control. [10-K](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
+TSMC accounted for about 19% of KLA’s total revenue in both FY2026 and FY2025 and about 13% in FY2024. Most of that business was in Semiconductor Process Control. [FY2026 Form 10-K, business description and Note 17](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
 
 ### Revenue by geography
 
@@ -83,6 +83,8 @@ KLA identifies TSMC in its table of customers exceeding 10% of FY2026 revenue, p
 | PCB and Component Inspection | 0.291 | 0.356 | 0.46 |
 | Other Revenue | 0.333 | 0.205 | 0.153 |
 | Service | 2.33 | 2.683 | 3.126 |
+
+Patterning is a product revenue category in the filing. The table does not give a separate revenue figure for metrology tools that measure dimensions or overlay. [FY2026 Form 10-K, revenue by product](https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm)
 
 ### Consolidated results for individual quarters
 
