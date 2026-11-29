@@ -60,9 +60,13 @@ When I sat down, the Leel felt even softer than our bed. I got curious and looke
 
 ## The pen mark that sold me on ivory
 
-I worried ivory would show dirt. In the showroom, the salesperson drew a line on the faux leather with a pen, then wiped it off right in front of us. Once I saw the ink come off, I felt comfortable choosing ivory.
+I worried ivory would show dirt. In the showroom, the salesperson drew a line on the vegan leather with a pen, then wiped it off right in front of us. Once I saw the ink come off, I felt comfortable choosing ivory.
 
-The salesperson said it was a new faux leather, also used on the Loyce, and that it held up well to cat and dog claws. Genuine leather tends to be the prized option here in Korea, and we could have ordered it on the Leel. The salesperson thought this material would be easier to look after. After seeing the ink wipe off, I was happy to go with it.
+We ordered the Leel with **vegan leather upholstery**. The showroom described it as a new, eco-friendly material and said the Loyce uses it too. They also told us it holds up well to cat and dog claws.
+
+They said the upholstery meets **OEKO-TEX Product Class 2**. OEKO-TEX STANDARD 100 tests textiles for harmful substances. Class 2 applies to materials that come into direct contact with the skin, like bedding. [Official OEKO-TEX guide](https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100)
+
+I love animals, and it felt good to choose upholstery made without animal hide for a sofa we use every day.
 
 <div class="sofa-figures">
   <figure class="guide-photo">
@@ -113,7 +117,7 @@ I fell for the black Leel in the showroom and put an ivory one by our window. Iâ
 
 <figure class="guide-photo">
   <img src="/media/monocus-sofa/leel-at-home-detail.webp" width="1440" height="900" alt="A closer view of our ivory Leel by the window, with a knot cushion on the left arm." loading="lazy" decoding="async">
-  <figcaption>The knot cushion sits on the left arm. The three big back cushions came with the sofa, in the same ivory faux leather.</figcaption>
+  <figcaption>The knot cushion sits on the left arm. The three big back cushions came with the sofa, in the same ivory vegan leather.</figcaption>
 </figure>
 
 ### Living with the Leel
