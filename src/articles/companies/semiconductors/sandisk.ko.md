@@ -70,8 +70,9 @@ NAND 플래시 기반 SSD·내장 저장장치·메모리 카드·USB 드라이�
 | 2020년 제품 | 112층 | (자료에 없음) |
 | 6세대(2022년 제품) | 162층 | 셀 아래에 회로를 두고 웨이퍼 한 장으로 만든다 |
 | 8세대 | 218층 | 회로 웨이퍼와 셀 웨이퍼를 따로 만들어 붙인다(CBA) |
-| 10세대 | (자료에 없음) | CBA. 2026년 7월 기타카미 공장에서 생산 시작 |
+| 10세대 | 332층 | CBA. 낸드 입출력 속도 4.8Gb/s. 2026년 7월 기타카미 공장에서 생산 시작 |
 
+- 10세대의 332층과 4.8Gb/s는 키옥시아 기술 연혁에 있다(2025년 발표). 두 회사의 생산 시작 발표문에는 층수가 없다.
 - 8세대는 앞 세대들보다 비트 밀도가 50% 넘게 높다고 샌디스크는 적었다.
 - 샌디스크가 UltraQLC라고 부르는 기술의 QLC 칩은 하나에 2Tb를 담는다.
 
@@ -127,7 +128,6 @@ Flash Ventures는 샌디스크가 키옥시아와의 합작 법인들을 묶어 
 ### 공시에 없는 것
 
 - 2026년 10월 2일 끝난 분기에 매출의 12%씩을 차지한 두 고객의 이름
-- 10세대 낸드의 층수. 두 회사의 생산 시작 발표문에 없다
 - 분기 실적 발표문에는 비트 출하량과 평균 판매가격의 값이 없다
 
 ### 확인 문제
@@ -146,6 +146,7 @@ Flash Ventures는 샌디스크가 키옥시아와의 합작 법인들을 묶어 
 - [키옥시아 · 멀티 레벨 셀 기술](https://www.kioxia.com/en-jp/rd/technology/multi-level-cell.html)
 - [키옥시아 · 3D 플래시 메모리 BiCS FLASH](https://www.kioxia.com/en-jp/rd/technology/bics-flash.html)
 - [키옥시아 · CBA 기술](https://www.kioxia.com/en-jp/rd/technology/cba.html)
+- [키옥시아 · 기술 연혁(10세대 332층)](https://www.kioxia.com/en-jp/rd/technology/history.html)
 - [키옥시아 · 샌디스크 공동 발표 · 기타카미 K2에서 10세대 생산 시작(2026-07-03)](https://www.kioxia.com/en-jp/about/news/2026/20260703-2.html)
 - [키옥시아 · 샌디스크 공동 발표 · 일본 투자 계획(2026-08-27)](https://www.kioxia.com/en-jp/about/news/2026/20260827-3.html)
 - [키옥시아홀딩스 · 2025년 경영전략 설명회 원고(합작 구조)](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/event/asset/Kioxia-Corporate-Strategy-Meeting-2025-script-en.pdf)

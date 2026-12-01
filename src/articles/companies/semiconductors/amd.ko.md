@@ -52,8 +52,12 @@ study:
 
 | 제품 | 회사 자료의 수치 |
 | --- | --- |
-| 에픽 9005 시리즈 | 코어 최대 192개(Zen 5 또는 Zen 5c), 메모리 DDR5-6400까지 |
-| 에픽 9965 | 코어 192개, 열 설계 전력(TDP) 500W |
+| 6세대 에픽('Venice') | Zen 6 구조, TSMC 2nm 공정. 2026-05에 양산을 시작하고 2026-11-10에 일반 공급에 들어갔다 |
+| 에픽 9996(6세대) | 코어 256개, 기본 CPU 전력 600W |
+| 에픽 9005 시리즈(5세대) | 코어 최대 192개(Zen 5 또는 Zen 5c), 메모리 DDR5-6400까지 |
+| 에픽 9965(5세대) | 코어 192개, 열 설계 전력(TDP) 500W |
+
+AMD는 Venice를 TSMC 2nm 공정에서 양산에 들어간 업계 첫 HPC 제품이라고 적었다.
 
 **어려운 까닭.**
 
@@ -64,17 +68,25 @@ study:
 
 **한 줄.** AI 학습과 추론에 쓰는 데이터센터용 GPU다.
 
-**원리.** 인스팅트는 AMD의 CDNA 구조로 만든 GPU다. 소프트웨어는 ROCm이 맡는다. ROCm은 AMD GPU용 컴파일러, 라이브러리, 실행 환경을 묶은 공개 소프트웨어다. HIPIFY라는 도구는 CUDA로 짠 코드를 옮기는 일을 돕는다. AMD는 CPU, GPU, 네트워킹 제품을 한 랙에 넣은 Helios 설계도 미리 공개했다.
+**원리.** 인스팅트는 AMD의 CDNA 구조로 만든 GPU다. 소프트웨어는 ROCm이 맡는다. ROCm은 AMD GPU용 컴파일러, 라이브러리, 실행 환경을 묶은 공개 소프트웨어다. HIPIFY라는 도구는 CUDA로 짠 코드를 옮기는 일을 돕는다.
+
+AMD는 2026-07-23 인스팅트 MI400 시리즈와 Helios 랙을 내놓았다. Helios는 AMD의 첫 랙 단위 AI 제품이다. CPU, GPU, 네트워킹 제품을 한 랙에 넣는다.
 
 **수치.**
 
-| 항목 | 인스팅트 MI355X |
+| 항목 | 인스팅트 MI355X(2025) |
 | --- | --- |
 | 메모리 | 288GB(HBM3E) |
 | 메모리 대역폭 | 8TB/s |
 | 보드 전력 | 1,400W |
 | 공정 | TSMC 3nm와 6nm |
 | 트랜지스터 수 | 1,850억 개 |
+
+| 항목 | Helios 랙 한 대(2026) |
+| --- | --- |
+| GPU | 인스팅트 MI455X 72개(GPU 4개짜리 연산 트레이) |
+| 메모리 | HBM4 31TB |
+| 메모리 대역폭 | 1.7PB/s |
 
 **어려운 까닭.**
 
@@ -131,7 +143,11 @@ AMD는 모든 제품의 웨이퍼를 외부 파운드리에서 만든다. 12nm�
 ### 이 절의 출처
 
 - [AMD 2025년 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)
+- [AMD · 6세대 에픽 일반 공급(2026-11-10)](https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing)
+- [AMD · Venice 양산 시작(2026-05)](https://www.amd.com/en/newsroom/press-releases/2026-5-20-amd-announces-production-ramp-of-next-generation-a.html)
 - [AMD · 에픽 9005 시리즈](https://www.amd.com/en/products/processors/server/epyc/9005-series.html)
+- [AMD · Advancing AI 2026 발표(2026-07-23)](https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era)
+- [AMD · Helios 설명](https://newsroom.amd.com/news/aai-2026-helios-update/)
 - [AMD · 인스팅트 MI355X](https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html)
 - [AMD · ROCm](https://www.amd.com/en/products/software/rocm.html)
 - [AMD · FPGA](https://www.amd.com/en/products/adaptive-socs-and-fpgas/fpga.html)

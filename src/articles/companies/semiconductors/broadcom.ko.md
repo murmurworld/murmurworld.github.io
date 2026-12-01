@@ -85,6 +85,12 @@ AI 학습의 통신에는 크고 종류가 적은 흐름이 많다. Tomahawk는 
 - Tomahawk 5에는 100G 고속 송수신 회로(SerDes)가 512개 들어간다.
 - Tomahawk 6은 2단 구성으로 XPU 10만 개 넘게 잇는다. 이때 링크 하나의 속도는 200Gbps다.
 
+| 제품 | 때 | 회사 자료의 내용 |
+| --- | --- | --- |
+| Tomahawk 6 | 2025-06 출하 시작, 2026-03 양산 물량 출하 | 위 표의 102.4Tb/s 칩 |
+| Tomahawk Ultra | 2025-07 출하 | 51.2Tbps를 다 쓸 때 스위치 지연 250ns |
+| Tomahawk 6 – Davisson | 2025-10 출하 | 광 연결을 스위치와 한 패키지에 넣은 브로드컴 3세대 CPO(광학 일체형) 이더넷 스위치. 광 연결을 포함해 102.4Tb/s. 광 엔진은 TSMC COUPE 기술로 만든다 |
+
 ### 인프라 소프트웨어
 
 **한 줄.** 기업이 자기 서버를 클라우드처럼 쓰게 하는 VMware 같은 소프트웨어다.
@@ -133,6 +139,10 @@ AI 학습의 통신에는 크고 종류가 적은 흐름이 많다. Tomahawk는 
 - [브로드컴 · 3.5D XDSiP 발표 자료](https://docs.broadcom.com/doc/3-5d-xdsip-platform-technology)
 - [브로드컴 · Tomahawk 5(BCM78900)](https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs/bcm78900-series)
 - [브로드컴 · Tomahawk 6(BCM78910)](https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs/bcm78910-series)
+- [브로드컴 · Tomahawk 6 출하(2025-06-03)](https://www.broadcom.com/company/news/product-releases/63146)
+- [브로드컴 · Tomahawk Ultra(2025-07-15)](https://www.broadcom.com/company/news/product-releases/63341)
+- [브로드컴 · Tomahawk 6 – Davisson 출하(2025-10-08)](https://www.broadcom.com/company/news/product-releases/63626)
+- [브로드컴 · Tomahawk 6 양산 물량 출하(2026-03-12)](https://www.broadcom.com/company/news/product-releases/64031)
 - [브로드컴 · VMware Cloud Foundation 9.1 발표](https://www.broadcom.com/company/news/product-releases/64326)
 - [브로드컴 · VMware Cloud Foundation 발표(2024)](https://www.broadcom.com/company/news/releases/vmware-explore-2024-barcelona-vmware-cloud-foundation)
 - [브로드컴 · 회사 소개](https://www.broadcom.com/company/about-us)

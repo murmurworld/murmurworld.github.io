@@ -51,6 +51,8 @@ Snapdragon 등 칩 플랫폼을 휴대전화·자동차·IoT용으로 팔고, �
 | NPU | Hexagon | AI 추론. 전력을 적게 쓰도록 설계했다 |
 | 모뎀 | Qualcomm X85 등 | 이동통신망으로 음성과 데이터 주고받기 |
 
+2026-09-22에 퀄컴은 다음 세대 Snapdragon 8 Elite Extreme Gen 6과 Snapdragon 8 Elite Gen 6을 발표했다. 둘 다 2nm 공정이다. 아래 모뎀 절의 클럭과 통신 속도는 한 세대 전 Gen 5의 값이다. Gen 6 발표문에는 이 값이 없다.
+
 퀄컴은 SoC 곁에 붙는 칩도 함께 판다. 전파를 보내고 받는 RF 트랜시버, 전력 관리 칩, 오디오 칩이다. 퀄컴은 이 묶음으로 얇고 전력을 덜 쓰는 기기를 만든다고 설명한다.
 
 ### 모뎀
@@ -63,7 +65,7 @@ Snapdragon 등 칩 플랫폼을 휴대전화·자동차·IoT용으로 팔고, �
 
 | 제품 | 회사 자료의 수치 |
 | --- | --- |
-| Snapdragon 8 Elite Gen 5의 CPU | 최고 4.74GHz |
+| Snapdragon 8 Elite Gen 5(한 세대 전)의 CPU | 최고 4.74GHz |
 | 같은 플랫폼의 Qualcomm X85 모뎀 | 내려받기 최대 12.5Gbps, 올리기 최대 3.7Gbps |
 | 퀄컴 5G 모뎀-RF 제품군 | 내려받기 최대 14.8Gbps, 올리기 최대 4.2Gbps |
 
@@ -96,10 +98,10 @@ Snapdragon 등 칩 플랫폼을 휴대전화·자동차·IoT용으로 팔고, �
 
 ### 돈이 생기는 구조
 
-| 길 | 값을 받는 단위 | 지금 글의 숫자(2025-09-28) | 10-K의 2026 회계연도 |
-| --- | --- | --- | --- |
-| QCT · 칩 판매 | 칩 한 개 | 38.367 십억 달러 | 37,208백만 달러, 세전이익률 27% |
-| QTL · 특허 사용료 | 단말기 한 대의 도매가 × 요율 | 5.582 십억 달러 | 5,556백만 달러, 세전이익률 72% |
+| 길 | 값을 받는 단위 | 2026 회계연도(2026-09-27에 끝남) |
+| --- | --- | --- |
+| QCT · 칩 판매 | 칩 한 개 | 37,208백만 달러, 세전이익률 27% |
+| QTL · 특허 사용료 | 단말기 한 대의 도매가 × 요율 | 5,556백만 달러, 세전이익률 72% |
 
 QCT 매출은 칩을 넘기는 시점에 잡는다. QTL 매출은 제조사가 단말기를 판 기간에 추정해서 잡는다. QCT의 원가에는 파운드리에서 사는 웨이퍼 값과 조립·검사 값이 들어간다.
 
@@ -127,6 +129,7 @@ QCT 매출은 칩을 넘기는 시점에 잡는다. QTL 매출은 제조사가 �
 ### 이 절의 출처
 
 - [퀄컴 2026 회계연도 10-K(회사 IR 사이트에 올라온 사본)](https://d18rn0p25nwr6d.cloudfront.net/CIK-0000804328/36ad1e5a-b536-4dd6-90f5-02dc98656590.html)
+- [퀄컴 · Snapdragon 8 Elite Gen 6 발표(2026-09-22)](https://www.qualcomm.com/news/releases/2026/09/snapdragon-leads-the-agentic-ai-age-with-two-of-the-world-s-fast)
 - [퀄컴 · Snapdragon 8 Elite Gen 5](https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-gen-5)
 - [퀄컴 · 모뎀](https://www.qualcomm.com/modems)
 

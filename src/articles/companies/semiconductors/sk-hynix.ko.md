@@ -82,6 +82,7 @@ HBM의 성능은 대역폭으로 잰다. 대역폭은 HBM 패키지 하나가 1�
 
 | 세대 | 단수 · 용량 | 입출력 단자 | 단자 속도 | 대역폭 |
 | --- | --- | --- | --- | --- |
+| HBM2E (3세대) | 8단 16GB | 1,024개 | 3.6Gbps | 460GB/s 이상 (2019년 8월 개발 발표) |
 | HBM3 (4세대) | 12단 24GB, 그리고 16GB | (자료에 없음) | (자료에 없음) | 819GB/s |
 | HBM3E (5세대) | 8단 24GB, 12단 36GB | 1,024개 `계산` | 9.6Gbps (12단) | 1.18TB/s (2024년 3월 발표) |
 | HBM4 (6세대) | 12단 36GB, 16단 48GB | 2,048개 | 10Gbps 이상 | 앞 세대의 2배, 2,560GB/s 이상 `계산` |
@@ -170,6 +171,7 @@ CoWoS는 연산 칩과 HBM을 인터포저라는 기판 위에 나란히 올려 
 - [SK하이닉스 · 12단 HBM3E 양산(2024-09-26)](https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-the-world-first-12-layer-hbm3e/)
 - [SK하이닉스 · HBM3E 양산(2024-03-19)](https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-industry-first-hbm3e/)
 - [SK하이닉스 · HBM3 개발(2021-10-20)](https://news.skhynix.com/en/sk-hynix-announces-development-of-hbm3-dram/)
+- [SK하이닉스 · HBM2E 개발(2019-08-12)](https://news.skhynix.com/en/sk-hynix-develops-worlds-fastest-high-bandwidth-memory-hbm2e/)
 - [SK하이닉스 · TSMC와 HBM4 협력(2024-04-19)](https://news.skhynix.com/sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership/)
 - [SK하이닉스 · TSMC OIP 콘퍼런스 2026](https://news.skhynix.com/en/tsmc-oip-conference-2026/)
 - [SK하이닉스 · TSMC 기술 심포지엄 2026](https://news.skhynix.com/en/tsmc-technology-symposium-2026/)

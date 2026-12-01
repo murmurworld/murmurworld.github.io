@@ -65,13 +65,15 @@ AI 학습·추론용 데이터센터 컴퓨팅·네트워킹 제품과 게이밍
 
 **수치.**
 
-| 항목 | H100 SXM | H200 SXM | B200 SXM |
-| --- | --- | --- | --- |
-| GPU 한 개의 메모리(모델을 올려 두는 공간) | 80GB(HBM3) | 141GB(HBM3E) | 180GB(HBM3E) |
-| 메모리 대역폭(1초에 읽고 쓰는 양) | 3.35TB/s | 4.8TB/s | 최대 8TB/s |
-| GPU 8개 묶음의 메모리 | 640GB | 1.1TB | 1.44TB |
-| GPU끼리 잇는 속도(NVLink) | 900GB/s | 900GB/s | 1,800GB/s |
-| GPU 한 개의 최대 전력 | (자료에 없음) | 최대 700W | 최대 1kW |
+| 항목 | H100 SXM | H200 SXM | B200 SXM | Rubin GPU |
+| --- | --- | --- | --- | --- |
+| GPU 한 개의 메모리(모델을 올려 두는 공간) | 80GB(HBM3) | 141GB(HBM3E) | 180GB(HBM3E) | 288GB(HBM4) |
+| 메모리 대역폭(1초에 읽고 쓰는 양) | 3.35TB/s | 4.8TB/s | 최대 8TB/s | 19.2TB/s |
+| GPU 8개 묶음의 메모리 | 640GB | 1.1TB | 1.44TB | 2.3TB `계산` |
+| GPU끼리 잇는 속도(NVLink) | 900GB/s | 900GB/s | 1,800GB/s | 6세대(아래 표) |
+| GPU 한 개의 최대 전력 | (자료에 없음) | 최대 700W | 최대 1kW | (자료에 없음) |
+
+Rubin GPU는 2026-01-05에 발표한 Rubin 플랫폼의 GPU다. 엔비디아는 2026-10-25에 끝난 분기(2027 회계연도 3분기)에 Vera Rubin NVL72의 양산과 출하를 시작했다. 랙 하나에 Rubin GPU 72개와 Vera CPU 36개가 들어가고, 랙 전체의 HBM4는 20.7TB다. 회사는 CoreWeave, 구글 클라우드, 마이크로소프트 Azure, 오라클 클라우드, Nebius 등에서 이 랙이 돈다고 적었다.
 
 표의 최대 대역폭을 계속 낸다고 놓으면 H200의 141GB를 읽는 데 141 ÷ 4,800 ≈ 0.029초가 걸린다 `계산`. 실제 읽기 시간은 데이터에 접근하는 방식과 다른 작업이 쓰는 대역폭에 따라 달라진다.
 
@@ -160,6 +162,9 @@ AI 학습·추론용 데이터센터 컴퓨팅·네트워킹 제품과 게이밍
 - [엔비디아 · H200 GPU](https://www.nvidia.com/en-us/data-center/h200/)
 - [엔비디아 · NVLink와 NVLink Switch](https://www.nvidia.com/en-us/data-center/nvlink/)
 - [엔비디아 · GB200 NVL72](https://www.nvidia.com/en-us/data-center/gb200-nvl72/)
+- [엔비디아 · Vera Rubin NVL72](https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/)
+- [엔비디아 · Rubin 플랫폼 발표(2026-01-05)](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
+- [엔비디아 · 2027 회계연도 3분기 실적 발표](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [엔비디아 · CUDA](https://developer.nvidia.com/cuda)
 - [엔비디아 · Spectrum-X 이더넷](https://www.nvidia.com/en-us/networking/spectrumx/)
 - [엔비디아 블로그 · CPU와 GPU의 차이](https://blogs.nvidia.com/blog/whats-the-difference-between-a-cpu-and-a-gpu/)
