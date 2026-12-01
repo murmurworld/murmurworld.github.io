@@ -47,6 +47,11 @@ jobs:
             test -f "$source"
             cp -- "$source" "$template"
           done
+      - name: Add the everyday study articles
+        shell: bash
+        run: |
+          mkdir -p site/src/articles/everyday-study
+          cp -- src/articles/everyday-study/*.md site/src/articles/everyday-study/
       - name: Refresh headline dates and publishers
         env:
           TRIGGER: ${{ github.event_name }}
