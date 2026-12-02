@@ -35,9 +35,10 @@ studyCase:
 </div>
 <nav class="semiconductor-guide-nav" aria-label="반도체·장비 글 목차">
 <a href="#h-overview">반도체 13종 한눈에 보기</a>
+<a href="#h-process-branches">공통 공정과 갈라지는 곳</a>
+<a href="#h-business-peers">사업부별 순위와 공급망 병목</a>
 <a href="#h-rack">AI 서버 속 반도체</a>
 <a href="#h-process">모래에서 칩까지</a>
-<a href="#h-types">종류별 제품·공시</a>
 <a href="#h-roster">기업별 글</a>
 </nav>
 <div>
