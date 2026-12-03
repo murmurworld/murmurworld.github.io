@@ -150,3 +150,15 @@ description: "코튼 소파를 보러 다니다 용산에서 검은 모노커스
 내 눈엔 이렇게 닦아 쓰는 게 패브릭보다 더 깔끔해 보인다. 
 처음엔 예뻐서 골랐는데, 쓰다 보니 이런 점이 더 마음에 든다.
 긴 것과 짧은 것은 나누어져 있으므로 분리해서 이동가능하다.
+
+<section class="guide-panel showroom-card" aria-labelledby="monocus-yongsan">
+  <h2 id="monocus-yongsan">모노커스 용산점</h2>
+  <p class="showroom-address">용산 아이파크몰 리빙파크 · 서울 용산구 한강대로23길 55</p>
+  <ul class="showroom-links" role="list">
+    <li><a class="showroom-link" data-service="naver" href="https://map.naver.com/p/entry/place/2093725587" target="_blank" rel="noopener noreferrer"><span class="showroom-mark" aria-hidden="true">N</span><span>네이버 지도</span><span class="showroom-arrow" aria-hidden="true">↗</span></a></li>
+    <li><a class="showroom-link" data-service="kakao" href="https://place.map.kakao.com/1186930907" target="_blank" rel="noopener noreferrer"><span class="showroom-mark" aria-hidden="true">K</span><span>카카오맵</span><span class="showroom-arrow" aria-hidden="true">↗</span></a></li>
+    <li><a class="showroom-link" data-service="google" href="https://www.google.com/maps/search/?api=1&amp;query=I%27Park%20Mall%20Yongsan%2C%2055%20Hangang-daero%2023-gil%2C%20Seoul" target="_blank" rel="noopener noreferrer"><span class="showroom-mark" aria-hidden="true">G</span><span>구글 지도<small>용산 아이파크몰</small></span><span class="showroom-arrow" aria-hidden="true">↗</span></a></li>
+    <li><a class="showroom-link" data-service="instagram" href="https://www.instagram.com/monocus_official/" target="_blank" rel="noopener noreferrer"><span class="showroom-mark" aria-hidden="true"></span><span>인스타그램<small>@monocus_official</small></span><span class="showroom-arrow" aria-hidden="true">↗</span></a></li>
+  </ul>
+  <p class="showroom-directory"><a href="https://gw.iparkmall.co.kr/shop/store/dtl.do?chnlNo=002817" target="_blank" rel="noopener noreferrer">아이파크몰 매장 안내 <span aria-hidden="true">↗</span></a></p>
+</section>

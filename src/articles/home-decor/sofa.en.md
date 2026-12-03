@@ -125,3 +125,15 @@ I fell for the black Leel in the showroom and put an ivory one by our window. I�
 Some nights I toss and turn in bed and end up sleeping on the sofa. That’s when I’m glad we made the window side longer.
 
 If I spill something on it, I wipe the spot with a little alcohol. So far I haven’t noticed any stains on the ivory. A sofa I can wipe clean just feels fresher to me than a fabric one. I picked the Leel for its looks. These days I appreciate the easy cleanup even more. The long and short sections come apart, too, so we can move them separately.
+
+<section class="guide-panel showroom-card" aria-labelledby="monocus-yongsan">
+  <h2 id="monocus-yongsan">Monocus Yongsan Showroom</h2>
+  <p class="showroom-address">Living Park, Yongsan I’Park Mall · 55 Hangang-daero 23-gil, Yongsan-gu, Seoul</p>
+  <ul class="showroom-links" role="list">
+    <li><a class="showroom-link" data-service="naver" href="https://map.naver.com/p/entry/place/2093725587" target="_blank" rel="noopener noreferrer"><span class="showroom-mark" aria-hidden="true">N</span><span>Naver Map</span><span class="showroom-arrow" aria-hidden="true">↗</span></a></li>
+    <li><a class="showroom-link" data-service="kakao" href="https://place.map.kakao.com/1186930907" target="_blank" rel="noopener noreferrer"><span class="showroom-mark" aria-hidden="true">K</span><span>KakaoMap</span><span class="showroom-arrow" aria-hidden="true">↗</span></a></li>
+    <li><a class="showroom-link" data-service="google" href="https://www.google.com/maps/search/?api=1&amp;query=I%27Park%20Mall%20Yongsan%2C%2055%20Hangang-daero%2023-gil%2C%20Seoul" target="_blank" rel="noopener noreferrer"><span class="showroom-mark" aria-hidden="true">G</span><span>Google Maps<small>Yongsan I’Park Mall</small></span><span class="showroom-arrow" aria-hidden="true">↗</span></a></li>
+    <li><a class="showroom-link" data-service="instagram" href="https://www.instagram.com/monocus_official/" target="_blank" rel="noopener noreferrer"><span class="showroom-mark" aria-hidden="true"></span><span>Instagram<small>@monocus_official</small></span><span class="showroom-arrow" aria-hidden="true">↗</span></a></li>
+  </ul>
+  <p class="showroom-directory"><a href="https://gw.iparkmall.co.kr/shop/store/dtl.do?chnlNo=002817" target="_blank" rel="noopener noreferrer">I’Park Mall store directory <span aria-hidden="true">↗</span></a></p>
+</section>
