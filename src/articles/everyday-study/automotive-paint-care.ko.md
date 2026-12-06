@@ -206,18 +206,18 @@ description: "자동차 도장의 층과 반사 원리를 살피고, 유광 메�
 </section>
 <section aria-labelledby="h-three-cars" class="paint-wide" id="three-cars">
 <h2 id="h-three-cars">제조사별 도장과 관리 비교</h2>
-<p>제조사 세 곳이 실제로 제공한 마감을 한 종류씩 골랐다. A·B·C를 <strong>어느 층에서 빛이 달라지는지, 세차할 때 뭘 조심하는지, 보수 뒤 무엇을 맞추는지</strong>로 비교했다. 같은 제조사 안에서도 다른 마감에는 다른 관리법이 적용된다.</p>
+<p>제조사 세 곳이 실제로 제공한 마감을 한 종류씩 골랐다. B·H·R를 <strong>어느 층에서 빛이 달라지는지, 세차할 때 뭘 조심하는지, 보수 뒤 무엇을 맞추는지</strong>로 비교했다. 같은 제조사 안에서도 다른 마감에는 다른 관리법이 적용된다.</p>
 <div class="paint-car-grid">
 <div>
-<h3>제조사 A · 유광 메탈릭</h3>
+<h3>제조사 B · 유광 메탈릭</h3>
 <p>색층에 들어간 금속 조각은 보는 각도에 따라 밝기가 달라진다. 그 위의 매끈한 투명층은 주변 풍경을 비춘다. 세차 잔흠집이 쌓이면 반사가 흐려진다.</p>
 </div>
 <div>
-<h3>제조사 B · 공장 무광</h3>
+<h3>제조사 H · 공장 무광</h3>
 <p>투명층의 미세한 요철이 빛을 여러 방향으로 퍼뜨린다. 지저분해 보이는 곳만 세게 문지르면 그 부분이 평탄해져 국소적으로 더 반짝일 수 있다.</p>
 </div>
 <div>
-<h3>제조사 C · 효과 입자가 든 투명층</h3>
+<h3>제조사 R · 효과 입자가 든 투명층</h3>
 <p>투명층 안의 효과 입자까지 반사에 관여한다. 보수를 할 때 정면에서 색이 비슷해 보여도 옆에서 보면 반짝임이 다를 수 있다.</p>
 </div>
 </div>
@@ -225,9 +225,9 @@ description: "자동차 도장의 층과 반사 원리를 살피고, 유광 메�
 <table role="table">
 <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">사례</th><th role="columnheader" scope="col">평소 세차</th><th role="columnheader" scope="col">흠집이 남으면</th><th role="columnheader" scope="col">보수 후 확인</th></tr></thead>
 <tbody role="rowgroup">
-<tr role="row"><th role="rowheader" scope="row">A · 유광 메탈릭</th><td data-label="평소 세차" role="cell">먼지를 먼저 물로 흘려보내고 부드러운 도구로 세척</td><td data-label="흠집이 남으면" role="cell">오염과 손상을 구분한 뒤 얕은 투명층 자국만 연마 여부 판단</td><td data-label="보수 후 확인" role="cell">유광 반사의 선명도와 각도별 밝기</td></tr>
-<tr role="row"><th role="rowheader" scope="row">B · 공장 무광</th><td data-label="평소 세차" role="cell">무광용 세정제와 깨끗한 타월 사용. 유광 왁스와 연마제는 피함</td><td data-label="흠집이 남으면" role="cell">그 자리만 광택이 달라질 수 있어 패널 보수 범위를 상담</td><td data-label="보수 후 확인" role="cell">주변과 고르게 이어지는 낮은 광택</td></tr>
-<tr role="row"><th role="rowheader" scope="row">C · 효과 투명층</th><td data-label="평소 세차" role="cell">마감에 맞는 세정제를 쓰고 닦기 전에 오염을 충분히 헹굼</td><td data-label="흠집이 남으면" role="cell">표면만 상했는지 효과 입자가 든 층까지 닿았는지 확인</td><td data-label="보수 후 확인" role="cell">여러 각도에서 색·광택·반짝임이 주변과 이어지는지</td></tr>
+<tr role="row"><th role="rowheader" scope="row">B · 유광 메탈릭</th><td data-label="평소 세차" role="cell">먼지를 먼저 물로 흘려보내고 부드러운 도구로 세척</td><td data-label="흠집이 남으면" role="cell">오염과 손상을 구분한 뒤 얕은 투명층 자국만 연마 여부 판단</td><td data-label="보수 후 확인" role="cell">유광 반사의 선명도와 각도별 밝기</td></tr>
+<tr role="row"><th role="rowheader" scope="row">H · 공장 무광</th><td data-label="평소 세차" role="cell">무광용 세정제와 깨끗한 타월 사용. 유광 왁스와 연마제는 피함</td><td data-label="흠집이 남으면" role="cell">그 자리만 광택이 달라질 수 있어 패널 보수 범위를 상담</td><td data-label="보수 후 확인" role="cell">주변과 고르게 이어지는 낮은 광택</td></tr>
+<tr role="row"><th role="rowheader" scope="row">R · 효과 투명층</th><td data-label="평소 세차" role="cell">마감에 맞는 세정제를 쓰고 닦기 전에 오염을 충분히 헹굼</td><td data-label="흠집이 남으면" role="cell">표면만 상했는지 효과 입자가 든 층까지 닿았는지 확인</td><td data-label="보수 후 확인" role="cell">여러 각도에서 색·광택·반짝임이 주변과 이어지는지</td></tr>
 </tbody>
 </table>
 </div>
@@ -281,5 +281,5 @@ description: "자동차 도장의 층과 반사 원리를 살피고, 유광 메�
 <section class="paint-wide">
 <h2 id="h-method">차를 닦기 전에 하나만 더 본다면</h2>
 <p>세차용품을 고를 때는 내 차가 유광인지 무광인지, 지금 남은 자국이 표면 위에 있는지 표면 자체가 바뀐 건지 먼저 생각하게 된다. 검정 광택을 살리는 연마가 무광을 망칠 수 있고, 물을 잘 튕기는 코팅만으로는 돌 맞는 자리까지 막기 어렵다. 차값이 달라도 공통으로 할 수 있는 일은 식은 차체의 먼지를 먼저 흘려보내고, 붙은 오염을 오래 놔두지 않는 것이다.</p>
-<details class="paint-method"><summary>도해와 수치의 기준</summary><p>완성차 자료와 도료 기술자료, 표면 연구를 대조했다. 공개 글의 비교 사례는 제조사 A·B·C로 표기했다. 각 사례는 고른 도장 사양의 특성을 보여 준다. 그림은 크기와 굴곡을 이해하도록 강조한 개념도다. 도막에 쓰이는 재료·두께와 세부 공정은 공장, 색, 연식과 보수 작업에 따라 달라진다. 수치 예에는 가정이나 제품명을 함께 적었다.</p></details>
+<details class="paint-method"><summary>도해와 수치의 기준</summary><p>완성차 자료와 도료 기술자료, 표면 연구를 대조했다. 공개 글에서는 제조사 이름의 영문 첫 글자만 썼다. 각 사례는 고른 도장 사양의 특성을 보여 준다. 그림은 크기와 굴곡을 이해하도록 강조한 개념도다. 도막에 쓰이는 재료·두께와 세부 공정은 공장, 색, 연식과 보수 작업에 따라 달라진다. 수치 예에는 가정이나 제품명을 함께 적었다.</p></details>
 </section>
