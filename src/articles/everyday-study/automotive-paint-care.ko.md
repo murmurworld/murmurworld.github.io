@@ -1,17 +1,17 @@
 ---
-title: "BMW 5시리즈로 읽는 자동차 도장과 세차의 화학"
-description: "BMW 520i(G60)의 차체를 출발점으로 전착도장, 메탈릭 안료와 클리어코트, 물때와 흠집의 원리를 살폈다. 아이오닉 5 N 무광과 롤스로이스 팬텀의 비스포크 도장까지 같은 기준으로 비교했다."
+title: "자동차 도장과 세차의 화학"
+description: "자동차 도장의 층과 반사 원리를 살피고, 유광 메탈릭·공장 무광·효과 투명층의 세차와 흠집 보수를 제조사 세 곳의 사례로 비교했다."
 ---
 
 <div class="paint-opening">
 <h2 id="h-summary">하얀 자국부터 구분하면 세차가 쉬워진다</h2>
-<p class="lead">내 차 BMW 520i(G60)를 기준으로 자동차 도장을 들여다봤다. 보닛 위 하얀 자국은 다 비슷해 보인다. 물이 마르며 남긴 광물일 수도 있고, 세차할 때 생긴 잔흠집이나 돌에 맞아 색층까지 떨어진 자리일 수도 있다. 셋은 손대야 하는 깊이가 다르다. 물때에 광택제를 쓰면 멀쩡한 투명층을 깎고, 바탕까지 팬 자국에 왁스만 바르면 색과 방청층은 돌아오지 않는다.</p>
+<p class="lead">보닛 위 하얀 자국은 다 비슷해 보인다. 물이 마르며 남긴 광물일 수도 있고, 세차할 때 생긴 잔흠집이나 돌에 맞아 색층까지 떨어진 자리일 수도 있다. 셋은 손대야 하는 깊이가 다르다. 물때에 광택제를 쓰면 멀쩡한 투명층을 깎고, 바탕까지 팬 자국에 왁스만 바르면 색과 방청층은 돌아오지 않는다.</p>
 <div aria-label="이 글에서 볼 내용" class="paint-index">
 <a href="#layers">도장의 단면</a>
 <a href="#optics">유광과 무광</a>
 <a href="#damage">자국과 흠집</a>
-<a href="#three-cars">세 차 비교</a>
-<a href="#wash">BMW 관리 순서</a>
+<a href="#three-cars">제조사별 비교</a>
+<a href="#wash">세차 순서</a>
 <a href="#protection">왁스·코팅·PPF</a>
 <a href="#calculations">숫자로 읽기</a>
 </div>
@@ -23,7 +23,7 @@ description: "BMW 520i(G60)의 차체를 출발점으로 전착도장, 메탈릭
 </div>
 <section class="paint-wide">
 <h2 id="layers">차에 보이는 색 아래에 무엇이 있나</h2>
-<p>세차할 때 천이 닿는 곳은 차체 맨 바깥의 도막이다. 전형적인 금속 차체에서는 밑에서부터 전처리, 전착 하도, 중도, 색층, 투명층으로 역할을 나눈다. BMW가 공개한 딩골핑 공장 영상에서는 5시리즈가 도장 공정을 통과하는 모습이 나온다. 아래 단면은 공정을 읽는 데 쓰는 모식도다. 공장에 따라 중도를 다른 층에 통합하기도 하고, 플라스틱 범퍼는 금속 차체와 다른 전처리와 하도를 거칠 수 있다.</p>
+<p>세차할 때 천이 닿는 곳은 차체 맨 바깥의 도막이다. 전형적인 금속 차체에서는 밑에서부터 전처리, 전착 하도, 중도, 색층, 투명층으로 역할을 나눈다. 아래 단면은 공정을 읽는 데 쓰는 모식도다. 공장에 따라 중도를 다른 층에 통합하기도 하고, 플라스틱 범퍼는 금속 차체와 다른 전처리와 하도를 거칠 수 있다.</p>
 <figure aria-labelledby="paint-layers-caption" class="map">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));align-items:center;gap:.6rem 1.3rem">
 <svg aria-labelledby="paint-layers-svg-title paint-layers-svg-desc" role="img" style="display:block;width:100%;max-width:28rem;height:auto;margin-inline:auto;font-family:inherit" viewbox="0 0 340 236">
@@ -77,7 +77,7 @@ description: "BMW 520i(G60)의 차체를 출발점으로 전착도장, 메탈릭
 </table>
 </div>
 <p>어느 정도 얇은지 감을 잡으려면 KCC의 예를 볼 만하다. KCC가 안내하는 일반적인 클리어코트 두께는 35~45µm, 베이스코트는 15~20µm다. 45µm는 0.045mm다. 이 수치는 한 도료 제조사가 소개한 범위이며 내 차의 도막 두께는 같은 값으로 가정할 수 없다.</p>
-<p class="src"><a href="https://www.press.bmwgroup.com/global/tv-footage/detail/PF0009485/production-of-the-bmw-5-series-at-bmw-group-plant-dingolfing">BMW 5시리즈 딩골핑 생산 영상</a> · <a href="https://www.press.bmwgroup.com/deutschland/article/detail/T0390353DE/60-millionen-euro-fuer-nachhaltigere-lackiererei">BMW 공장의 전착·통합 도장 공정</a> · <a href="https://www.kccworld.co.kr/paints/automotive.do">KCC 자동차 도료의 층과 두께</a> · <a href="https://www.hyundai.com/kr/ko/brand/business-network/korea/factory/asan-factory">현대차 아산공장 도장 공정</a></p>
+<p class="src"><a href="https://www.kccworld.co.kr/paints/automotive.do">KCC 자동차 도료의 층과 두께</a> · <a href="https://www.ppg.com/en-US/autocoatings/ppg-coatings-services/coating-services/electrocoating/e-coat-process-specifics">PPG 전착 공정 자료</a></p>
 </section>
 <section>
 <h2 id="e-coat">물을 쓰는 전착도료가 왜 물에 안 씻길까</h2>
@@ -98,8 +98,8 @@ description: "BMW 520i(G60)의 차체를 출발점으로 전착도장, 메탈릭
 </div>
 <figcaption>분자에 이런 반응 자리가 여러 개 있으면 사슬 사이에 그물이 생긴다. 식은 결합 하나를 표시했다. 구체적인 도료 배합은 제조사와 공정에 따라 달라진다.</figcaption>
 </figure>
-<p>열 조건도 제품 사양이다. 현대차그룹이 공개한 연구에서는 비교 대상으로 든 공정이 140℃에서 20분, 저온 경화 개발 사례가 90℃에서 20분이었다. 공장에서 정한 경화 조건을 가정에서 흠집을 지우는 열처리에 옮겨 쓰면 안 된다. 가교된 막에서 재료가 떨어져 나갔다면 열로 가려진 색층이 새로 채워지지 않는다.</p>
-<p class="src"><a href="https://doi.org/10.1021/acs.iecr.4c04162">아크릴–멜라민 클리어 표면 분석 연구</a> · <a href="https://www.basf.com/us/en/products/dispersions-resins-additives/products/basonol/basonol-ac-2120-w">BASF의 2액형 우레탄 수지 사례</a> · <a href="https://spsamhwa.com/newsletter/car-color-report">SP삼화 자동차 보수용 2액형 클리어</a> · <a href="https://www.hyundaimotorgroup.com/ko/news/CONT0000000000107747">현대차그룹 저온 경화 개발 사례</a></p>
+<p>도막을 굽는 온도와 시간은 수지와 경화제 조합에 맞춰 정한다. 공장에서 열을 쓰는 목적은 도포한 수지를 반응시켜 새 막을 만드는 데 있다. 굳은 도막이 돌에 맞아 떨어졌다면 색을 보충하고 도막을 다시 만드는 보수 작업이 필요하다.</p>
+<p class="src"><a href="https://doi.org/10.1021/acs.iecr.4c04162">아크릴–멜라민 클리어 표면 분석 연구</a> · <a href="https://www.basf.com/us/en/products/dispersions-resins-additives/products/basonol/basonol-ac-2120-w">BASF의 2액형 우레탄 수지 사례</a> · <a href="https://spsamhwa.com/newsletter/car-color-report">SP삼화 자동차 보수용 2액형 클리어</a></p>
 </section>
 <section class="paint-wide">
 <h2 id="optics">빛이 색층에서 돌아오고, 표면에서 흩어진다</h2>
@@ -129,8 +129,8 @@ description: "BMW 520i(G60)의 차체를 출발점으로 전착도장, 메탈릭
 </div>
 <figcaption>표면 반사의 차이를 확대했다. 실제 심도와 거칠기는 축척과 다르다. 색층 안에서 생기는 금속·펄 효과와 표면의 유광·무광은 따로 볼 특성이다.</figcaption>
 </figure>
-<p>그래서 무광 메탈릭도 가능하다. 아래 안료는 각도에 따라 반짝이고, 위의 무광 표면은 가로등이나 창문의 반사상을 흐트러뜨린다. BMW Individual의 Frozen 마감 안내는 투명층의 규산염 계열 물질을 무광 효과에 쓰는 예다. 같은 회색이어도 유광과 무광에 같은 광택제를 쓸 수 없는 까닭이 여기 있다.</p>
-<p class="src"><a href="https://www.nist.gov/publications/optical-reflectance-metallic-coatings-effect-aluminum-flake-orientation">NIST 알루미늄 플레이트 방향과 반사 측정</a> · <a href="https://faq.bmwusa.com/s/article/What-are-the-different-BMW-Individual-paint-finishes-mMiwN?language=en_US">BMW Individual 마감별 안료와 Frozen</a> · <a href="https://doi.org/10.7467/KSAE.2019.27.12.983">한국자동차공학회의 무광 보수 조색 연구</a> · <a href="https://www.byk-instruments.com/support/knowledge/white-papers/appearance/orange-peel">BYK 광택과 반사상의 선명도</a></p>
+<p>그래서 무광 메탈릭도 가능하다. 아래 안료는 각도에 따라 반짝이고, 위의 무광 표면은 가로등이나 창문의 반사상을 흐트러뜨린다. 투명층에 실리카 같은 소광제를 넣어 낮은 광택을 내는 공법도 있다. 같은 회색이어도 유광과 무광에 같은 광택제를 쓸 수 없는 까닭이 여기 있다.</p>
+<p class="src"><a href="https://www.nist.gov/publications/optical-reflectance-metallic-coatings-effect-aluminum-flake-orientation">NIST 알루미늄 플레이트 방향과 반사 측정</a> · <a href="https://automotive.evonik.com/en/our-competencies/we-create-surfaces">Evonik의 표면 광택과 소광제 자료</a> · <a href="https://doi.org/10.7467/KSAE.2019.27.12.983">한국자동차공학회의 무광 보수 조색 연구</a> · <a href="https://www.byk-instruments.com/support/knowledge/white-papers/appearance/orange-peel">BYK 광택과 반사상의 선명도</a></p>
 </section>
 <section class="paint-wide">
 <h2 id="damage">물때인지, 클리어 흠집인지, 돌에 찍힌 건지</h2>
@@ -205,20 +205,37 @@ description: "BMW 520i(G60)의 차체를 출발점으로 전착도장, 메탈릭
 <p class="src"><a href="https://www.usgs.gov/water-science-school/science/hardness-water">USGS의 물 경도와 광물질 잔류</a> · <a href="https://doi.org/10.1016/j.porgcoat.2009.08.003">새 배설물이 시험편에 준 손상 연구</a> · <a href="https://www.nist.gov/news-events/news/2018/09/improve-auto-coatings-new-tests-do-more-scratch-surface">NIST 자동차 클리어 흠집 시험</a> · <a href="https://secure.axalta.com/content/dam/NA/HQ/Public/GeneralIndustrial/Documents/Product/Paint%20Defects%20Manual.pdf">Axalta 도막 결함 구분</a></p>
 </section>
 <section aria-labelledby="h-three-cars" class="paint-wide" id="three-cars">
-<h2 id="h-three-cars">세 차로 보면 관리가 왜 달라질까</h2><div class="paint-car-grid"><div><h3>BMW 520i · 유광 도장이면 반사를 고르게</h3><p>내 BMW 520i부터 보면, 세차 메뉴를 고르기 전에 5시리즈의 도장 종류부터 구분할 만하다. 이 세대에는 유광 메탈릭도 있고, BMW Individual의 프로즌처럼 빛을 퍼뜨리는 무광 사양도 있다. 유광 메탈릭을 예로 들면, 색층의 알루미늄 조각이 빛을 받아 반짝이고 그 위의 매끈한 클리어가 주변 풍경을 비춘다. 빛을 비췄을 때 보이는 가는 세차 흠집은 색층이 그대로여도 클리어 표면에서 빛을 흩뜨려 눈에 띈다. </p><p>그늘에서 먼지를 물로 먼저 헹구고 깨끗한 세차 장갑으로 씻는다. 세차 뒤에도 남는 자국은 오염이 붙은 건지, 표면이 실제로 파였는지부터 본다. 연마제는 얕은 흠집 주변을 깎아 반사를 고르게 하므로 잔흠집이 보일 때마다 쓸수록 남은 클리어가 줄어든다.</p><p class="src"><a href="https://www.press.bmwgroup.com/usa/article/detail/T0418778EN_US/the-all-new-2024-bmw-5-series?showMedia=photo">BMW 5시리즈 도장 선택지</a> · <a href="https://faq.bmwusa.com/s/article/What-are-the-different-BMW-Individual-paint-finishes-mMiwN?language=en_US">BMW Individual 도장 설명</a> · <a href="https://www.bmw.com/content/dam/bmw/marketAU/bmw_com/topics/offers-and-services/bmw_accessories/Product_Care/2019_Seal_and_Protect-Terms_and_Conditions.pdf.asset.1554170960144.pdf#page=1">BMW 도장 실런트 관리 지침</a></p></div><div><h3>아이오닉 5 N · 퍼포먼스 블루 매트는 표면 결을 유지</h3><p>무광은 맨 위 도막이 빛을 여러 방향으로 흩뜨려 만든다. 흠집 주변을 매끈하게 만들면 그 자리만 반짝일 수 있으니, 유광에서 쓰던 컴파운드를 그대로 들고 가면 곤란하다. </p><p>현대차 설명서는 흙이나 모래를 물로 먼저 제거하고 부드러운 재질로 씻어 극세사 타월로 물기를 제거하라고 안내한다. 이 차의 무광 사양에는 자동·스팀세차와 왁스 마감, 연마제를 피하도록 명시한다. 깊게 긁혔다면 작은 자국만 메워도 빛을 받았을 때 경계가 드러날 수 있다. 설명서가 손상 부품 전체의 보수를 안내하는 이유다.</p><p class="src"><a href="https://www.hyundai.com/contents/repn-car/catalog/ioniq5-n-catalog.pdf#page=21">아이오닉 5 N 카탈로그</a> · <a href="https://ownersmanual.hyundai.com/full_webhelp/ne1n/2025/ko_kr/idf1505af5127.html">현대자동차 외장 손질</a> · <a href="https://www.ppg.com/en-GB/automotive-refinish/matte-finish-care-guide">PPG 무광 관리 가이드</a></p></div><div><h3>롤스로이스 팬텀 센테너리 · 투명층 속 반짝임까지 관리</h3><p>팬텀 100주년 프라이빗 컬렉션은 차체 옆면을 흰색으로, 윗부분을 검은색으로 칠했다. 두 색 위에는 잘게 부순 샴페인색 유리 입자를 섞은 클리어를 올렸다. 맨 위 도막 자체가 빛을 받는 모습에 관여하는 경우다. </p><p>평소에는 제조사가 승인한 세정제를 쓴다. 관리 책자에서는 신나나 알코올이 든 세정제를 피하라고 안내한다. 흠집이 생기면 어느 층까지 닿았는지, 수리한 곳의 색과 광택, 보는 각도에 따른 반짝임을 주변 패널에 맞출 수 있는지를 먼저 살필 일이다. 이런 마감에서 정면으로 색만 맞추면 옆에서 빛을 받았을 때 차이가 보일 수 있다. 보수 도장용 측색기도 색을 여러 각도에서 재는 이유다. 손상이 남으면 이 마감을 다루는 공식 보수점에 도장 범위부터 묻는 편이 좋다.</p><p class="src"><a href="https://newsroom.rolls-roycemotorcars.com/rolls-royce-motor-cars-presents-the-phantom-centenary-private-collection--a-defining-statement-100-years-in-the-making">롤스로이스 팬텀 센테너리 발표</a> · <a href="https://www.rolls-roycemotorcars.com/content/dam/rrmc/marketUK/rollsroycemotorcars_com/5-5-ownership-services/your-motor-car/components/RR_MY2025_MaintenanceAndWarranty_2024-10-31_final.pdf#page=21">롤스로이스 차량 관리 책자</a> · <a href="https://ir.axalta.com/news/press-releases/detail/579/what-color-is-that-how-axalta-can-identify-colors-accurately">Axalta 보수 도장 다각도 측색</a></p></div></div>
-<div class="tw paint-table"><table class="wide" role="table">
-<caption>세 가지 마감의 세차와 흠집 대처 비교</caption>
-<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">사례</th><th role="columnheader" scope="col">세차할 때</th><th role="columnheader" scope="col">흠집이 남으면</th></tr></thead>
+<h2 id="h-three-cars">제조사별 도장과 관리 비교</h2>
+<p>제조사 세 곳이 실제로 제공한 마감을 한 종류씩 골랐다. A·B·C를 <strong>어느 층에서 빛이 달라지는지, 세차할 때 뭘 조심하는지, 보수 뒤 무엇을 맞추는지</strong>로 비교했다. 같은 제조사 안에서도 다른 마감에는 다른 관리법이 적용된다.</p>
+<div class="paint-car-grid">
+<div>
+<h3>제조사 A · 유광 메탈릭</h3>
+<p>색층에 들어간 금속 조각은 보는 각도에 따라 밝기가 달라진다. 그 위의 매끈한 투명층은 주변 풍경을 비춘다. 세차 잔흠집이 쌓이면 반사가 흐려진다.</p>
+</div>
+<div>
+<h3>제조사 B · 공장 무광</h3>
+<p>투명층의 미세한 요철이 빛을 여러 방향으로 퍼뜨린다. 지저분해 보이는 곳만 세게 문지르면 그 부분이 평탄해져 국소적으로 더 반짝일 수 있다.</p>
+</div>
+<div>
+<h3>제조사 C · 효과 입자가 든 투명층</h3>
+<p>투명층 안의 효과 입자까지 반사에 관여한다. 보수를 할 때 정면에서 색이 비슷해 보여도 옆에서 보면 반짝임이 다를 수 있다.</p>
+</div>
+</div>
+<div class="paint-table tw">
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">사례</th><th role="columnheader" scope="col">평소 세차</th><th role="columnheader" scope="col">흠집이 남으면</th><th role="columnheader" scope="col">보수 후 확인</th></tr></thead>
 <tbody role="rowgroup">
-<tr role="row"><th role="rowheader" scope="row">BMW 5시리즈 유광 메탈릭 예시</th><td data-label="세차할 때" role="cell">물을 먼저 뿌려 먼지를 떼고 부드럽게 씻기</td><td data-label="흠집이 남으면" role="cell">오염과 손상을 구분한 뒤 유광 클리어 연마 여부 판단</td></tr>
-<tr role="row"><th role="rowheader" scope="row">아이오닉 5 N 블루 매트</th><td data-label="세차할 때" role="cell">부드러운 손세차와 극세사 건조</td><td data-label="흠집이 남으면" role="cell">연마하면 국소 광택이 남기 쉬워 손상 부품 보수 상담</td></tr>
-<tr role="row"><th role="rowheader" scope="row">팬텀 센테너리</th><td data-label="세차할 때" role="cell">제조사가 승인한 세정제 사용</td><td data-label="흠집이 남으면" role="cell">특수 상도의 색과 광택, 각도별 반사까지 맞추는 수리 상담</td></tr>
+<tr role="row"><th role="rowheader" scope="row">A · 유광 메탈릭</th><td data-label="평소 세차" role="cell">먼지를 먼저 물로 흘려보내고 부드러운 도구로 세척</td><td data-label="흠집이 남으면" role="cell">오염과 손상을 구분한 뒤 얕은 투명층 자국만 연마 여부 판단</td><td data-label="보수 후 확인" role="cell">유광 반사의 선명도와 각도별 밝기</td></tr>
+<tr role="row"><th role="rowheader" scope="row">B · 공장 무광</th><td data-label="평소 세차" role="cell">무광용 세정제와 깨끗한 타월 사용. 유광 왁스와 연마제는 피함</td><td data-label="흠집이 남으면" role="cell">그 자리만 광택이 달라질 수 있어 패널 보수 범위를 상담</td><td data-label="보수 후 확인" role="cell">주변과 고르게 이어지는 낮은 광택</td></tr>
+<tr role="row"><th role="rowheader" scope="row">C · 효과 투명층</th><td data-label="평소 세차" role="cell">마감에 맞는 세정제를 쓰고 닦기 전에 오염을 충분히 헹굼</td><td data-label="흠집이 남으면" role="cell">표면만 상했는지 효과 입자가 든 층까지 닿았는지 확인</td><td data-label="보수 후 확인" role="cell">여러 각도에서 색·광택·반짝임이 주변과 이어지는지</td></tr>
 </tbody>
-</table></div>
+</table>
+</div>
+<p class="src"><a href="https://www.nist.gov/publications/optical-reflectance-metallic-coatings-effect-aluminum-flake-orientation">NIST 금속 안료의 방향과 반사</a> · <a href="https://www.ppg.com/en-GB/automotive-refinish/matte-finish-care-guide">PPG 무광 도장 손질</a> · <a href="https://doi.org/10.7467/KSAE.2019.27.12.983">한국자동차공학회 무광 보수 조색 연구</a> · <a href="https://www.byk-instruments.com/en-GB/support/knowledge/white-papers/color/effect-finishes">BYK 각도별 색과 반짝임 측정</a></p>
 </section>
 <section>
-<h2 id="wash">BMW 520i라면 세차를 어떤 순서로 할까</h2>
-<p>먼저 내 차의 마감을 확인한다. BMW 5시리즈는 색과 연식에 따라 마감이 다르다. 어떤 제품을 살지보다 iDrive의 <strong>내 차량 → 사용자 설명서</strong>나 My BMW에서 외장 손질 항목을 먼저 보는 편이 낫다. 이미 보호필름이나 코팅을 했다면 시공한 제품의 설명도 같이 본다.</p>
+<h2 id="wash">내 차는 어떤 순서로 세차할까</h2>
+<p>먼저 유광인지 무광인지 확인한다. 같은 차종도 출고 색과 선택 사양에 따라 관리법이 달라진다. 차량 설명서의 외장 손질 항목에 맞추고, 보호필름이나 코팅을 했다면 시공 제품의 관리 지침도 같이 본다.</p>
 <ol class="paint-steps">
 <li><strong>그늘에서 차체를 식히고 물부터 뿌린다.</strong> 눈에 보이는 모래를 흘려보내야 다음 단계에서 도구가 그것을 끌고 다니지 않는다. 고압수는 거리와 사용 부위를 해당 설명서대로 지킨다. 찍힌 곳, 고무 실링, 필름 가장자리에는 직접 겨누지 않는다.</li>
 <li><strong>차량용 샴푸로 위에서 아래로 씻는다.</strong> 계면활성제의 친수성 부분은 물 쪽으로, 소수성 부분은 기름 쪽으로 향한다. 기름때를 물과 함께 떼어내기 쉬워진다. 도구는 자주 헹구고, 분진이 많은 휠과 하부에는 차체용과 다른 도구를 쓴다.</li>
@@ -226,14 +243,14 @@ description: "BMW 520i(G60)의 차체를 출발점으로 전착도장, 메탈릭
 <li><strong>남은 자국만 따로 본다.</strong> 새 배설물이나 수액은 평소 세차 날짜까지 기다리지 않고 젖은 상태에서 부드럽게 제거한다. 깨끗이 씻고도 남아 있는 얼룩은 더 세게 문지르기 전에 표면 상태부터 확인한다.</li>
 </ol>
 <p>샴푸의 pH 숫자는 단서 하나다. 실제로 어떤 계면활성제와 용제가 들어 있는지, 얼마 동안 묻는지, 물로 충분히 헹궜는지가 함께 작용한다. 특히 세제나 물이 빨리 마르는 한낮의 뜨거운 보닛은 세척보다 건조가 앞서기 쉽다.</p>
-<p class="src"><a href="https://www.bmw.co.kr/ko/digital-services/bmw-idrive.html">BMW 코리아 사용자 설명서 찾는 법</a> · <a href="https://www.bmw.com/content/dam/bmw/marketAU/bmw_com/topics/offers-and-services/bmw_accessories/Product_Care/2019_Seal_and_Protect-Terms_and_Conditions.pdf.asset.1554170960144.pdf#page=1">BMW 보호 처리 후 관리 지침</a> · <a href="https://www.xpel.com/product-care">XPEL 제품별 관리 지침</a></p>
+<p class="src"><a href="https://www.ppg.com/en-GB/automotive-refinish/matte-finish-care-guide">PPG 무광 도장 관리 지침</a> · <a href="https://www.xpel.com/product-care">XPEL 제품별 관리 지침</a></p>
 </section>
 <section>
 <h2 id="polish">광택을 낸다는 건 표면을 조금 깎는 일이다</h2>
 <p>연마제가 든 컴파운드로 묵은 흠집을 교정할 때는 골을 채우는 대신 골 주변의 높은 부분을 낮춘다. 투명층의 경계가 고르게 돌아오면 빛도 덜 흩어진다. 단, 코팅이나 글레이즈를 발라 잠깐 흠집을 덜 보이게 하는 작업과는 다르다. 색층과 하도까지 내려간 흠집을 평평하게 하려고 계속 깎으면 멀쩡한 주변 클리어까지 줄어든다.</p>
 <p>도막 측정기로 읽는 값도 조심해서 해석해야 한다. 금속 위 전체 도막 두께를 알려 주는 장비는 그 안의 전착층, 색층, 클리어를 자동으로 나눠 재지 않는다. 철과 알루미늄에 같은 원리의 센서를 쓰는지도 봐야 하고, 플라스틱은 금속용 방식으로 측정하기 어렵다. 정비에서는 재질에 맞는 장비로 여러 지점을 비교하고, 모서리나 기존 보수 이력이 있는 부분의 연마를 신중하게 결정한다.</p>
 <div class="paint-react-note"><strong>세차 자국 하나를 보더라도</strong><p>무광의 균일한 거칠기는 마감의 일부다. 문질러 평탄해진 구역은 더 깨끗해 보이기보다 특정 각도에서 밝은 반점을 만들 수 있다.</p></div>
-<p class="src"><a href="https://icarfmtest.rts.i-car.com/crn-1184.html">I-CAR 클리어 제거와 자외선 내구성</a> · <a href="https://www.defelsko.com/resources/automotive-paint-inspection-paint-meters">DeFelsko 자동차 도막 측정</a> · <a href="https://www.youtube.com/watch?v=kdgXAXhsh0k">BMW Frozen 도장 세정 안내 영상</a></p>
+<p class="src"><a href="https://icarfmtest.rts.i-car.com/crn-1184.html">I-CAR 클리어 제거와 자외선 내구성</a> · <a href="https://www.defelsko.com/resources/automotive-paint-inspection-paint-meters">DeFelsko 자동차 도막 측정</a></p>
 </section>
 <section class="paint-wide">
 <h2 id="protection">왁스, 세라믹 코팅, PPF가 각각 막아 주는 것</h2>
@@ -264,5 +281,5 @@ description: "BMW 520i(G60)의 차체를 출발점으로 전착도장, 메탈릭
 <section class="paint-wide">
 <h2 id="h-method">차를 닦기 전에 하나만 더 본다면</h2>
 <p>세차용품을 고를 때는 내 차가 유광인지 무광인지, 지금 남은 자국이 표면 위에 있는지 표면 자체가 바뀐 건지 먼저 생각하게 된다. 검정 광택을 살리는 연마가 무광을 망칠 수 있고, 물을 잘 튕기는 코팅만으로는 돌 맞는 자리까지 막기 어렵다. 차값이 달라도 공통으로 할 수 있는 일은 식은 차체의 먼지를 먼저 흘려보내고, 붙은 오염을 오래 놔두지 않는 것이다.</p>
-<details class="paint-method"><summary>도해와 수치의 기준</summary><p>5시리즈 제조 영상과 국내외 도료 기술자료, 완성차 사용설명서, 표면 연구를 대조했다. 그림은 크기와 굴곡을 이해하도록 강조한 개념도다. 도막에 쓰이는 재료·두께와 세부 공정은 공장, 색, 연식과 보수 작업에 따라 달라진다. 수치 예에는 가정이나 제품명을 함께 적었다.</p></details>
+<details class="paint-method"><summary>도해와 수치의 기준</summary><p>완성차 자료와 도료 기술자료, 표면 연구를 대조했다. 공개 글의 비교 사례는 제조사 A·B·C로 표기했다. 각 사례는 고른 도장 사양의 특성을 보여 준다. 그림은 크기와 굴곡을 이해하도록 강조한 개념도다. 도막에 쓰이는 재료·두께와 세부 공정은 공장, 색, 연식과 보수 작업에 따라 달라진다. 수치 예에는 가정이나 제품명을 함께 적었다.</p></details>
 </section>
