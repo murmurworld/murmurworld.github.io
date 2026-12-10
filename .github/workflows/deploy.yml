@@ -4,16 +4,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  workflow_call:
-    inputs:
-      revision:
-        required: true
-        type: string
-    secrets:
-      MURMURWORLD_OWNER_ROUTE:
-        required: false
-  schedule:
-    - cron: '17 21 * * *'
 
 permissions:
   contents: read
@@ -29,20 +19,28 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-          ref: ${{ inputs.revision || github.sha }}
       - name: Extract the site template
         run: python3 -m zipfile -e murmurworld-source.zip site
-      - name: Install published company filings and fund holdings
+      - name: Check that the public template excludes private stocks material
         run: |
-          mkdir -p site/public/data/company-reports
-          cp public/data/company-reports/*.json site/public/data/company-reports/
-          cp public/data/etf-holdings.json site/src/site/etf-holdings.json
+          for prefix in src/articles public/media; do
+            case "$prefix" in
+              src/articles) blocked=(companies funds) ;;
+              public/media) blocked=(company-marks semi-process state-guides stock-map) ;;
+            esac
+            for name in "${blocked[@]}"; do test ! -e "site/$prefix/$name"; done
+          done
+          for prefix in src/pages/blog src/pages/en/blog; do
+            test ! -e "site/$prefix/companies"
+            test ! -e "site/$prefix/funds"
+          done
+          test ! -e site/src/pages/data
+          test ! -e site/public/data
       - name: Add the latest article files
         shell: bash
         run: |
           shopt -s nullglob
-          for template in site/src/articles/{home-decor,outside,companies,funds}/*.{ko,en}.md \
-                          site/src/articles/{companies,funds}/*/*.{ko,en}.md; do
+          for template in site/src/articles/{home-decor,outside}/*.{ko,en}.md; do
             source="${template#site/}"
             test -f "$source"
             cp -- "$source" "$template"
@@ -52,24 +50,11 @@ jobs:
         run: |
           mkdir -p site/src/articles/everyday-study
           cp -- src/articles/everyday-study/*.md site/src/articles/everyday-study/
-      - name: Add the chipmaking process photos
-        shell: bash
-        run: |
-          mkdir -p site/public/media/semi-process
-          cp -- public/media/semi-process/*.webp site/public/media/semi-process/
-      - name: Refresh headline dates and publishers
-        env:
-          TRIGGER: ${{ github.event_name }}
-        run: |
-          if [ "$TRIGGER" = "push" ]; then
-            python3 site/scripts/refresh-market-news.py --site site --published-cache --cache-only
-          else
-            python3 site/scripts/refresh-market-news.py --site site --published-cache
-          fi
       - uses: withastro/action@v6
         env:
           MURMURWORLD_OWNER_ROUTE: ${{ secrets.MURMURWORLD_OWNER_ROUTE }}
           PUBLIC_CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.PUBLIC_CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
+          PUBLIC_PRIVATE_STOCKS_URL: ${{ vars.PUBLIC_PRIVATE_STOCKS_URL }}
         with:
           path: site
           node-version: 24
