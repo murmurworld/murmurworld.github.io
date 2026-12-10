@@ -54,7 +54,7 @@ jobs:
         env:
           MURMURWORLD_OWNER_ROUTE: ${{ secrets.MURMURWORLD_OWNER_ROUTE }}
           PUBLIC_CLOUDFLARE_WEB_ANALYTICS_TOKEN: ${{ vars.PUBLIC_CLOUDFLARE_WEB_ANALYTICS_TOKEN }}
-          PUBLIC_PRIVATE_STOCKS_URL: ${{ vars.PUBLIC_PRIVATE_STOCKS_URL }}
+          PUBLIC_PRIVATE_STOCKS_URL: ${{ vars.PUBLIC_PRIVATE_STOCKS_URL || 'https://murmurworld-stock-private.murmurworld-5fc678.workers.dev' }}
         with:
           path: site
           node-version: 24
